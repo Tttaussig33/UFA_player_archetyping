@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-07",
+  "saved_points": 5059,
+  "known_stages_reconciled_to_both_raw_goal_streams": 4994,
+  "raw_lineup_comparisons_reconciled": 1470,
+  "raw_previous_point_throw_counts_reconciled": 4524,
+  "timeout_masks_checked": 5059,
+  "result_sha256": "bab8f083bfd3026c4c0ffc3705b618e5fdea11b0c17ebce2cac00c922037db8f",
+  "script_sha256": "693a9fb8bfe23de2b7c5944c821b992d5a63f9950a681f190d7840928224067d",
+  "limitations": [
+    "Raw lineup coding has not been validated against video.",
+    "No weather join or historical-season export was completed."
+  ]
+}

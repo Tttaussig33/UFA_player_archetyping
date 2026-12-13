@@ -1,0 +1,502 @@
+{
+  "executed_at_utc": "2026-12-07T02:51:52.513427+00:00",
+  "protocol_sha256": "e10eb3387be4e45749edddba20dbd5a44d99a87126d395c3c128e37a7ceada44",
+  "script_sha256": "5c0ef03856753c891b4de42ba5ce4b5a49af2a5ca8017dbcf8187e2bfaf80813",
+  "scope": {
+    "scheduled_final_regular_season_games": 132,
+    "preserved_game_logs": 131,
+    "score_reconciled_games": 127,
+    "matched_regulation_points": 5462,
+    "scored_points": 5059,
+    "unscored_points_censored": 403,
+    "excluded_regulation_contexts": 84,
+    "observed_breaks": 1688,
+    "adjacent_scored_pairs": 4524,
+    "pair_games": 127,
+    "post_break_pairs": 1501
+  },
+  "break_after_break_vs_hold": {
+    "group_1": {
+      "n": 1501,
+      "breaks": 595,
+      "rate": 0.39640239840106595,
+      "games": 127,
+      "ci95_rate": [
+        0.3671595439444276,
+        0.4249330196207449
+      ]
+    },
+    "group_0": {
+      "n": 3023,
+      "breaks": 925,
+      "rate": 0.30598742970559045,
+      "games": 127,
+      "ci95_rate": [
+        0.28888146298487966,
+        0.32378069030998047
+      ]
+    },
+    "difference_pp": 9.041496869547549,
+    "ci95_pp": [
+      5.589728768630996,
+      12.391276203992375
+    ]
+  },
+  "exclude_final_60_seconds": {
+    "group_1": {
+      "n": 1414,
+      "breaks": 569,
+      "rate": 0.4024045261669024,
+      "games": 127,
+      "ci95_rate": [
+        0.37280243752373027,
+        0.4318350199556947
+      ]
+    },
+    "group_0": {
+      "n": 2836,
+      "breaks": 879,
+      "rate": 0.3099435825105783,
+      "games": 127,
+      "ci95_rate": [
+        0.29245266674511955,
+        0.32823954791021354
+      ]
+    },
+    "difference_pp": 9.246094365632413,
+    "ci95_pp": [
+      5.672381714901475,
+      12.733609620972683
+    ]
+  },
+  "exact_clock_agreement_sensitivity": {
+    "group_1": {
+      "n": 890,
+      "breaks": 337,
+      "rate": 0.37865168539325844,
+      "games": 110,
+      "ci95_rate": [
+        0.3441243540963996,
+        0.41383223277587705
+      ]
+    },
+    "group_0": {
+      "n": 1828,
+      "breaks": 560,
+      "rate": 0.3063457330415755,
+      "games": 115,
+      "ci95_rate": [
+        0.2837688536953243,
+        0.32967142857142856
+      ]
+    },
+    "difference_pp": 7.2305952351682965,
+    "ci95_pp": [
+      2.833842384441373,
+      11.581514606179825
+    ]
+  },
+  "lineups": {
+    "o_unchanged_seven": {
+      "n": 85,
+      "breaks": 33,
+      "rate": 0.38823529411764707,
+      "games": 57
+    },
+    "d_unchanged_seven": {
+      "n": 46,
+      "breaks": 14,
+      "rate": 0.30434782608695654,
+      "games": 39
+    },
+    "o_unknown": 8,
+    "d_unknown": 13,
+    "o_same_vs_changed": {
+      "group_1": {
+        "n": 85,
+        "breaks": 33,
+        "rate": 0.38823529411764707,
+        "games": 57,
+        "ci95_rate": [
+          0.27160052910052906,
+          0.5
+        ]
+      },
+      "group_0": {
+        "n": 1408,
+        "breaks": 560,
+        "rate": 0.3977272727272727,
+        "games": 127,
+        "ci95_rate": [
+          0.3690216661267255,
+          0.4260931295861821
+        ]
+      },
+      "difference_pp": -0.949197860962564,
+      "ci95_pp": [
+        -12.112235681824695,
+        9.897388386408025
+      ]
+    },
+    "d_same_vs_changed": {
+      "group_1": {
+        "n": 46,
+        "breaks": 14,
+        "rate": 0.30434782608695654,
+        "games": 39,
+        "ci95_rate": [
+          0.16,
+          0.4523921832884095
+        ]
+      },
+      "group_0": {
+        "n": 1442,
+        "breaks": 575,
+        "rate": 0.39875173370319,
+        "games": 127,
+        "ci95_rate": [
+          0.36838050289709035,
+          0.4287645134459202
+        ]
+      },
+      "difference_pp": -9.440390761623346,
+      "ci95_pp": [
+        -24.12928861892322,
+        5.879998801695326
+      ]
+    },
+    "overlap_distribution": [
+      {
+        "line": "Previously broken receiving line",
+        "returning_players": 0,
+        "n": 805,
+        "breaks": 322,
+        "rate": 0.4,
+        "games": 124
+      },
+      {
+        "line": "Previously broken receiving line",
+        "returning_players": 1,
+        "n": 222,
+        "breaks": 92,
+        "rate": 0.4144144144144144,
+        "games": 101
+      },
+      {
+        "line": "Previously broken receiving line",
+        "returning_players": 2,
+        "n": 93,
+        "breaks": 37,
+        "rate": 0.3978494623655914,
+        "games": 50
+      },
+      {
+        "line": "Previously broken receiving line",
+        "returning_players": 3,
+        "n": 71,
+        "breaks": 33,
+        "rate": 0.4647887323943662,
+        "games": 42
+      },
+      {
+        "line": "Previously broken receiving line",
+        "returning_players": 4,
+        "n": 44,
+        "breaks": 12,
+        "rate": 0.2727272727272727,
+        "games": 32
+      },
+      {
+        "line": "Previously broken receiving line",
+        "returning_players": 5,
+        "n": 78,
+        "breaks": 28,
+        "rate": 0.358974358974359,
+        "games": 45
+      },
+      {
+        "line": "Previously broken receiving line",
+        "returning_players": 6,
+        "n": 95,
+        "breaks": 36,
+        "rate": 0.37894736842105264,
+        "games": 57
+      },
+      {
+        "line": "Previously broken receiving line",
+        "returning_players": 7,
+        "n": 85,
+        "breaks": 33,
+        "rate": 0.38823529411764707,
+        "games": 57
+      },
+      {
+        "line": "Previously broken receiving line",
+        "returning_players": null,
+        "n": 8,
+        "breaks": 2,
+        "rate": 0.25,
+        "games": 4
+      },
+      {
+        "line": "Previous scoring defensive line",
+        "returning_players": 0,
+        "n": 435,
+        "breaks": 169,
+        "rate": 0.38850574712643676,
+        "games": 121
+      },
+      {
+        "line": "Previous scoring defensive line",
+        "returning_players": 1,
+        "n": 432,
+        "breaks": 171,
+        "rate": 0.3958333333333333,
+        "games": 122
+      },
+      {
+        "line": "Previous scoring defensive line",
+        "returning_players": 2,
+        "n": 262,
+        "breaks": 119,
+        "rate": 0.4541984732824427,
+        "games": 96
+      },
+      {
+        "line": "Previous scoring defensive line",
+        "returning_players": 3,
+        "n": 167,
+        "breaks": 60,
+        "rate": 0.3592814371257485,
+        "games": 75
+      },
+      {
+        "line": "Previous scoring defensive line",
+        "returning_players": 4,
+        "n": 62,
+        "breaks": 26,
+        "rate": 0.41935483870967744,
+        "games": 43
+      },
+      {
+        "line": "Previous scoring defensive line",
+        "returning_players": 5,
+        "n": 49,
+        "breaks": 20,
+        "rate": 0.40816326530612246,
+        "games": 41
+      },
+      {
+        "line": "Previous scoring defensive line",
+        "returning_players": 6,
+        "n": 35,
+        "breaks": 10,
+        "rate": 0.2857142857142857,
+        "games": 29
+      },
+      {
+        "line": "Previous scoring defensive line",
+        "returning_players": 7,
+        "n": 46,
+        "breaks": 14,
+        "rate": 0.30434782608695654,
+        "games": 39
+      },
+      {
+        "line": "Previous scoring defensive line",
+        "returning_players": null,
+        "n": 13,
+        "breaks": 6,
+        "rate": 0.46153846153846156,
+        "games": 8
+      }
+    ],
+    "opening_seven_o_unchanged_n": 152,
+    "opening_seven_d_unchanged_n": 54
+  },
+  "timeouts_after_break": {
+    "between_points": {
+      "n": 0,
+      "breaks": 0,
+      "rate": null,
+      "games": 0
+    },
+    "before_first_action": {
+      "n": 13,
+      "breaks": 2,
+      "rate": 0.15384615384615385,
+      "games": 10
+    },
+    "any_in_next_point": {
+      "n": 156,
+      "breaks": 102,
+      "rate": 0.6538461538461539,
+      "games": 92
+    },
+    "no_marker_in_next_point": {
+      "n": 1345,
+      "breaks": 493,
+      "rate": 0.36654275092936806,
+      "games": 127
+    },
+    "interpretation": "In-point timeouts may follow a turnover; these groups cannot estimate the effect of calling timeout to stop a run. Between-point/early coding needs film validation."
+  },
+  "direction_proxy": {
+    "post_break_other_half_supported_n": 166,
+    "previous_break_harder_vs_easier": {
+      "group_1": {
+        "n": 84,
+        "breaks": 35,
+        "rate": 0.4166666666666667,
+        "games": 20,
+        "ci95_rate": [
+          0.28378378378378377,
+          0.5196078431372549
+        ]
+      },
+      "group_0": {
+        "n": 82,
+        "breaks": 43,
+        "rate": 0.524390243902439,
+        "games": 20,
+        "ci95_rate": [
+          0.40789473684210525,
+          0.6265060240963856
+        ]
+      },
+      "difference_pp": -10.772357723577237,
+      "ci95_pp": [
+        -27.182270745356547,
+        1.91410563121089
+      ]
+    },
+    "gap_at_least_10pp": {
+      "group_1": {
+        "n": 30,
+        "breaks": 8,
+        "rate": 0.26666666666666666,
+        "games": 9,
+        "ci95_rate": [
+          0.14285714285714285,
+          0.3888888888888889
+        ]
+      },
+      "group_0": {
+        "n": 27,
+        "breaks": 13,
+        "rate": 0.48148148148148145,
+        "games": 9,
+        "ci95_rate": [
+          0.2727272727272727,
+          0.6363636363636364
+        ]
+      },
+      "difference_pp": -21.48148148148148,
+      "ci95_pp": [
+        -46.28671775223499,
+        2.9764610389610353
+      ]
+    },
+    "second_half_only": {
+      "group_1": {
+        "n": 52,
+        "breaks": 22,
+        "rate": 0.4230769230769231,
+        "games": 15,
+        "ci95_rate": [
+          0.28888888888888886,
+          0.5454545454545454
+        ]
+      },
+      "group_0": {
+        "n": 50,
+        "breaks": 19,
+        "rate": 0.38,
+        "games": 15,
+        "ci95_rate": [
+          0.23997826086956522,
+          0.5106382978723404
+        ]
+      },
+      "difference_pp": 4.307692307692307,
+      "ci95_pp": [
+        -9.936898050270145,
+        15.49348441794056
+      ]
+    },
+    "games_with_two_halves": 127,
+    "halves_signed_rate_correlation": 0.14675535873382292,
+    "halves_same_harder_end_n": 66,
+    "weather_verified_games": 0
+  },
+  "permutation_exchangeable_breaks": {
+    "quarters": 463,
+    "games": 126,
+    "transitions": 4199,
+    "counts": [
+      543,
+      1390,
+      868,
+      2809
+    ],
+    "observed_difference_pp": 8.164071804144434,
+    "mean_null_difference_pp": 2.1577773525855517,
+    "observed_minus_null_pp": 6.006294451558883,
+    "null_95_percent_range_pp": [
+      -0.4755874481038631,
+      4.813742702683847
+    ],
+    "upper_tail_p": 0.0001999600079984003,
+    "draws": 5000,
+    "strata": "game \u00d7 quarter",
+    "warning": "Exchangeable break outcomes within quarter: addresses finite-sequence bias for this restricted null. It does not control changing pulling teams, directions, lineups or timeouts."
+  },
+  "state_simulation": [
+    {
+      "shrinkage_pseudo_points": 10,
+      "draws": 5000,
+      "observed_difference_pp": 8.164071804144434,
+      "mean_null_difference_pp": 5.340951702889557,
+      "observed_minus_null_pp": 2.8231201012548777,
+      "simulation_95_percent_range_pp": [
+        2.177637642255112,
+        8.413483102004255
+      ],
+      "observed_break_rate": 0.33354783354783357,
+      "mean_simulated_break_rate": 0.33256958386958385,
+      "warning": "Fitted descriptive null with game/team/end heterogeneity. Probabilities estimated on this same cohort; intervals are simulation ranges, not confidence intervals, and no inferential p-value is claimed. Lineups and timeouts are not modeled."
+    },
+    {
+      "shrinkage_pseudo_points": 20,
+      "draws": 5000,
+      "observed_difference_pp": 8.164071804144434,
+      "mean_null_difference_pp": 3.2852829782308532,
+      "observed_minus_null_pp": 4.878788825913581,
+      "simulation_95_percent_range_pp": [
+        0.22480770333781322,
+        6.336038637066178
+      ],
+      "observed_break_rate": 0.33354783354783357,
+      "mean_simulated_break_rate": 0.3322159159159159,
+      "warning": "Fitted descriptive null with game/team/end heterogeneity. Probabilities estimated on this same cohort; intervals are simulation ranges, not confidence intervals, and no inferential p-value is claimed. Lineups and timeouts are not modeled."
+    },
+    {
+      "shrinkage_pseudo_points": 40,
+      "draws": 5000,
+      "observed_difference_pp": 8.164071804144434,
+      "mean_null_difference_pp": 1.7566658001009623,
+      "observed_minus_null_pp": 6.407406004043472,
+      "simulation_95_percent_range_pp": [
+        -1.2474783981090698,
+        4.899162090416007
+      ],
+      "observed_break_rate": 0.33354783354783357,
+      "mean_simulated_break_rate": 0.3322979407979408,
+      "warning": "Fitted descriptive null with game/team/end heterogeneity. Probabilities estimated on this same cohort; intervals are simulation ranges, not confidence intervals, and no inferential p-value is claimed. Lineups and timeouts are not modeled."
+    }
+  ],
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  }
+}

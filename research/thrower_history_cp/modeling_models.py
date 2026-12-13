@@ -11,6 +11,16 @@ from scipy.special import expit, logsumexp, roots_hermitenorm
 LOGIT_EPS = 1e-6
 
 
+def normal_quadrature(order):
+    """Normal-expectation nodes and log weights, including underflowed zero tails."""
+    nodes, weights = roots_hermitenorm(order)
+    # At high orders extreme tail weights round to zero in float64. Their
+    # contribution is zero; -inf represents that without taking log(0).
+    log_weights = np.full_like(weights, -np.inf)
+    np.log(weights, out=log_weights, where=weights > 0)
+    return nodes, log_weights - 0.5 * np.log(2 * np.pi)
+
+
 def log_odds(probabilities):
     p = np.clip(np.asarray(probabilities, dtype=float), LOGIT_EPS, 1 - LOGIT_EPS)
     return np.log(p) - np.log1p(-p)
@@ -72,9 +82,9 @@ class PlayerLikelihood:
         known = frame.loc[frame.research_player_id.ne('')].sort_values('research_player_id')
         ids = known.research_player_id.to_numpy()
         starts = np.r_[0, np.flatnonzero(ids[1:] != ids[:-1]) + 1]
-        nodes, weights = roots_hermitenorm(order)
+        nodes, log_weights = normal_quadrature(order)
         return cls(log_odds(known.cp), known.research_y.to_numpy(float), starts,
-                   nodes, np.log(weights) - 0.5 * np.log(2 * np.pi))
+                   nodes, log_weights)
 
     def objective(self, parameters):
         a, b, tau = parameters
@@ -132,9 +142,8 @@ def fit_c2(frame, b_coefficients, orders=(81, 161, 321), tolerance=1e-7):
 def predict_c2_online(frame, parameters, order, b_predictions, prediction_split='validation'):
     """Replay dates, predicting before updating any player with that day's results."""
     a, b, tau = parameters
-    nodes, weights = roots_hermitenorm(order)
+    nodes, prior = normal_quadrature(order)
     adjustments = tau * nodes
-    prior = np.log(weights) - 0.5 * np.log(2 * np.pi)
     state, counts = {}, {}
     out = np.full(len(frame), np.nan)
     b_predictions = np.asarray(b_predictions)

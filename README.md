@@ -6,6 +6,16 @@ long throws on matching fields, with attempt counts and completion rates. Origin
 Shown Space aEC and lag contribution remain in expandable season stats. The
 original field-zone map and passing connections remain available for all 22 teams.
 
+## Current research: UFA break runs
+
+The active coaching question is: **after a team gets broken, who should play its
+next offensive point, and in which situations?** The [break-run study](research/break_runs/README.md)
+now describes first, second and later breaks, substitution counts, team baselines
+and previous-point workload in a reproducible 127-game 2026 pilot. The December 7
+call follow-up puts these descriptions before modeling. Wind, optimal substitution
+choices and residual momentum have not yet been established. The earlier
+thrower-history xCP work remains available under `research/thrower_history_cp/`.
+
 ## Terminology
 
 Use **throwing location** or **throwing locations**, rather than “release

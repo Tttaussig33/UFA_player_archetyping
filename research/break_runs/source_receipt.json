@@ -1,0 +1,34 @@
+{
+  "live_inspection": {
+    "date_local": "2026-12-06",
+    "timezone": "America/New_York",
+    "access": "Read-only SELECT statements through the existing DBeaver PostgreSQL connection; results visually read and transcribed",
+    "relation": "prod.game_events_raw",
+    "query_file": "database_checks.sql",
+    "coverage": [
+      {"season": 2021, "events": 106354, "games": 134, "point_starts_both_streams": 11785, "timeout_markers_both_streams": 1366},
+      {"season": 2022, "events": 126390, "games": 160, "point_starts_both_streams": 14404, "timeout_markers_both_streams": 1598},
+      {"season": 2023, "events": 123190, "games": 155, "point_starts_both_streams": 13146, "timeout_markers_both_streams": 1515},
+      {"season": 2024, "events": 123746, "games": 155, "point_starts_both_streams": 13008, "timeout_markers_both_streams": 1470},
+      {"season": 2025, "events": 123291, "games": 155, "point_starts_both_streams": 13234, "timeout_markers_both_streams": 1546},
+      {"season": 2026, "events": 33769, "games": 42, "point_starts_both_streams": 3606, "timeout_markers_both_streams": 373}
+    ],
+    "columns": ["GameID", "source_side", "source_side_idx", "source_event_type", "source_timestamp", "source_time", "source_event_json", "sort_timestamp_imputed", "global_event_seq", "event_sig_id", "derived_sort_timestamp", "insert_timestamp"],
+    "json_keys_2026": {"defender":828,"line":4134,"puller":1803,"pullMs":1667,"pullX":1667,"pullY":1667,"receiver":21737,"receiverX":21737,"receiverY":21737,"thrower":23086,"throwerX":23086,"throwerY":23086,"time":4134,"timestamp":30112,"turnoverX":1331,"turnoverY":1331,"type":33769},
+    "limits": ["Point starts and timeout markers can appear in both team streams and must not be counted as unique points/timeouts.", "2021-2025 coverage is an inventory, not an audited analytical cohort.", "No weather or physical compass-direction key was found in the inspected 2026 raw-event JSON. This does not establish that no external weather source exists."]
+  },
+  "pilot_inputs": {
+    "schedule": "data/database-exports/2026-10-12/games.csv",
+    "schedule_source": "User-exported ShownSpace PostgreSQL data through DBeaver, October 12, 2026",
+    "event_logs": "research/dead_disc_study/raw_events/",
+    "event_capture": "Existing public UFA gameEvents API captures, November 5, 2026 UTC",
+    "hashes": "audit.json includes the schedule hash, source-receipt hash and every verified raw-game hash",
+    "freshness": "Pilot uses preserved inputs; the live database was inspected separately and was not substituted for the larger preserved 2026 cohort."
+  },
+  "references": [
+    {"title":"UFA Rule Book 2026, version 14.0", "url":"https://watchufa.com/sites/default/files/UFA%20Rule%20Book%202026.pdf", "sections":["5.3.3: reverse original position/possession decisions each quarter", "6.1.2: scoring team pulls from the side where it scored", "14.1: team timeouts and substitutions"]},
+    {"title":"Miller and Sanjurjo (2018), Surprised by the Hot Hand Fallacy? A Truth in the Law of Small Numbers", "url":"https://arxiv.org/pdf/1902.01265", "sections":["Section 3.3: permutation tests", "Appendix C.2: null and finite-sequence conditioning"]},
+    {"title":"ShownSpace metric catalog", "url":"https://shownspace.com/about"},
+    {"title":"ShownSpace Game Center", "url":"https://shownspace.com/game-center/hub"}
+  ]
+}

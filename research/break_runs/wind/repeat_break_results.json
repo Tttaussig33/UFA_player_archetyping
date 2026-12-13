@@ -1,0 +1,115 @@
+{
+  "audited_games": 821,
+  "franchises": 27,
+  "matched_outdoor": 597,
+  "reviewed_outdoor_fields": 31,
+  "teams_with_outdoor_home": 27,
+  "teams_with_outdoor_away": 27,
+  "rates": {
+    "calm": {
+      "games": 209,
+      "games_with_chances": 209,
+      "chances": 1082,
+      "second_breaks": 338,
+      "rate": 0.3123844731977819
+    },
+    "other": {
+      "games": 352,
+      "games_with_chances": 352,
+      "chances": 1677,
+      "second_breaks": 517,
+      "rate": 0.308288610614192
+    },
+    "strong": {
+      "games": 36,
+      "games_with_chances": 36,
+      "chances": 167,
+      "second_breaks": 65,
+      "rate": 0.38922155688622756
+    },
+    "indoor": {
+      "games": 20,
+      "games_with_chances": 20,
+      "chances": 115,
+      "second_breaks": 30,
+      "rate": 0.2608695652173913
+    },
+    "unknown": {
+      "games": 204,
+      "games_with_chances": 203,
+      "chances": 966,
+      "second_breaks": 305,
+      "rate": 0.31573498964803315
+    }
+  },
+  "raw_strong_minus_calm": {
+    "higher_stage": "strong",
+    "reference_stage": "calm",
+    "difference_pp": 7.683708368844567,
+    "se_pp": 4.602910845141917,
+    "ci95_pp": [
+      -1.3414567895235878,
+      16.91010526645797
+    ],
+    "p_value": 0.09633742450994623,
+    "cluster_games": 245,
+    "degrees_freedom": 244
+  },
+  "adjusted_strong_minus_calm": {
+    "term": "strong",
+    "risk_difference_pp": 5.168119806503826,
+    "se_pp": 4.716858613523081,
+    "ci95_pp": [
+      -4.095565343412648,
+      14.431804956420303
+    ],
+    "p_value": 0.2736658236307251,
+    "diagnostics": {
+      "n": 2926,
+      "parameters": 96,
+      "rank": 96,
+      "games": 597,
+      "df": 596,
+      "normal_equation_error": 7.652545264136279e-11,
+      "prediction_below_zero": 34,
+      "prediction_above_one": 0
+    }
+  },
+  "including_timeouts": {
+    "calm": {
+      "games": 209,
+      "games_with_chances": 209,
+      "chances": 1549,
+      "second_breaks": 535,
+      "rate": 0.34538411878631375
+    },
+    "other": {
+      "games": 352,
+      "games_with_chances": 352,
+      "chances": 2562,
+      "second_breaks": 884,
+      "rate": 0.3450429352068696
+    },
+    "strong": {
+      "games": 36,
+      "games_with_chances": 36,
+      "chances": 245,
+      "second_breaks": 102,
+      "rate": 0.4163265306122449
+    },
+    "indoor": {
+      "games": 20,
+      "games_with_chances": 20,
+      "chances": 168,
+      "second_breaks": 53,
+      "rate": 0.31547619047619047
+    },
+    "unknown": {
+      "games": 204,
+      "games_with_chances": 204,
+      "chances": 1478,
+      "second_breaks": 502,
+      "rate": 0.33964817320703655
+    }
+  }
+}

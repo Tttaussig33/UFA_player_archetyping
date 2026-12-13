@@ -1,0 +1,2947 @@
+[
+  {
+    "game": "2026-05-02-CHI-MIN",
+    "quarter": 1,
+    "consecutive_breaks": 8,
+    "team": "windchill",
+    "start_home_away_score": [
+      1,
+      3
+    ],
+    "end_home_away_score": [
+      9,
+      3
+    ],
+    "first_point_elapsed_home": 259,
+    "first_point_elapsed_away": 259,
+    "point_ids": [
+      "2026-05-02-CHI-MIN|Q1|1-3",
+      "2026-05-02-CHI-MIN|Q1|2-3",
+      "2026-05-02-CHI-MIN|Q1|3-3",
+      "2026-05-02-CHI-MIN|Q1|4-3",
+      "2026-05-02-CHI-MIN|Q1|5-3",
+      "2026-05-02-CHI-MIN|Q1|6-3",
+      "2026-05-02-CHI-MIN|Q1|7-3",
+      "2026-05-02-CHI-MIN|Q1|8-3"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-11-PIT-IND",
+    "quarter": 1,
+    "consecutive_breaks": 7,
+    "team": "alleycats",
+    "start_home_away_score": [
+      1,
+      1
+    ],
+    "end_home_away_score": [
+      8,
+      1
+    ],
+    "first_point_elapsed_home": 122,
+    "first_point_elapsed_away": 129,
+    "point_ids": [
+      "2026-07-11-PIT-IND|Q1|1-1",
+      "2026-07-11-PIT-IND|Q1|2-1",
+      "2026-07-11-PIT-IND|Q1|3-1",
+      "2026-07-11-PIT-IND|Q1|4-1",
+      "2026-07-11-PIT-IND|Q1|5-1",
+      "2026-07-11-PIT-IND|Q1|6-1",
+      "2026-07-11-PIT-IND|Q1|7-1"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-16-LV-ATX",
+    "quarter": 1,
+    "consecutive_breaks": 6,
+    "team": "sol",
+    "start_home_away_score": [
+      0,
+      0
+    ],
+    "end_home_away_score": [
+      6,
+      0
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-05-16-LV-ATX|Q1|0-0",
+      "2026-05-16-LV-ATX|Q1|1-0",
+      "2026-05-16-LV-ATX|Q1|2-0",
+      "2026-05-16-LV-ATX|Q1|3-0",
+      "2026-05-16-LV-ATX|Q1|4-0",
+      "2026-05-16-LV-ATX|Q1|5-0"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-24-PHI-BOS",
+    "quarter": 3,
+    "consecutive_breaks": 6,
+    "team": "glory",
+    "start_home_away_score": [
+      12,
+      8
+    ],
+    "end_home_away_score": [
+      18,
+      8
+    ],
+    "first_point_elapsed_home": 323,
+    "first_point_elapsed_away": 239,
+    "point_ids": [
+      "2026-05-24-PHI-BOS|Q3|12-8",
+      "2026-05-24-PHI-BOS|Q3|13-8",
+      "2026-05-24-PHI-BOS|Q3|14-8",
+      "2026-05-24-PHI-BOS|Q3|15-8",
+      "2026-05-24-PHI-BOS|Q3|16-8",
+      "2026-05-24-PHI-BOS|Q3|17-8"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-30-DC-MTL",
+    "quarter": 4,
+    "consecutive_breaks": 6,
+    "team": "breeze",
+    "start_home_away_score": [
+      17,
+      17
+    ],
+    "end_home_away_score": [
+      17,
+      23
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-05-30-DC-MTL|Q4|17-17",
+      "2026-05-30-DC-MTL|Q4|17-18",
+      "2026-05-30-DC-MTL|Q4|17-19",
+      "2026-05-30-DC-MTL|Q4|17-20",
+      "2026-05-30-DC-MTL|Q4|17-21",
+      "2026-05-30-DC-MTL|Q4|17-22"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-06-CAR-PIT",
+    "quarter": 4,
+    "consecutive_breaks": 6,
+    "team": "flyers",
+    "start_home_away_score": [
+      15,
+      23
+    ],
+    "end_home_away_score": [
+      15,
+      29
+    ],
+    "first_point_elapsed_home": 142,
+    "first_point_elapsed_away": 142,
+    "point_ids": [
+      "2026-06-06-CAR-PIT|Q4|15-23",
+      "2026-06-06-CAR-PIT|Q4|15-24",
+      "2026-06-06-CAR-PIT|Q4|15-25",
+      "2026-06-06-CAR-PIT|Q4|15-26",
+      "2026-06-06-CAR-PIT|Q4|15-27",
+      "2026-06-06-CAR-PIT|Q4|15-28"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-12-SLC-ORE",
+    "quarter": 4,
+    "consecutive_breaks": 6,
+    "team": "shred",
+    "start_home_away_score": [
+      17,
+      18
+    ],
+    "end_home_away_score": [
+      17,
+      24
+    ],
+    "first_point_elapsed_home": 30,
+    "first_point_elapsed_away": 28,
+    "point_ids": [
+      "2026-06-12-SLC-ORE|Q4|17-18",
+      "2026-06-12-SLC-ORE|Q4|17-19",
+      "2026-06-12-SLC-ORE|Q4|17-20",
+      "2026-06-12-SLC-ORE|Q4|17-21",
+      "2026-06-12-SLC-ORE|Q4|17-22",
+      "2026-06-12-SLC-ORE|Q4|17-23"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-20-PHI-BOS",
+    "quarter": 2,
+    "consecutive_breaks": 6,
+    "team": "glory",
+    "start_home_away_score": [
+      10,
+      9
+    ],
+    "end_home_away_score": [
+      16,
+      9
+    ],
+    "first_point_elapsed_home": 284,
+    "first_point_elapsed_away": 288,
+    "point_ids": [
+      "2026-06-20-PHI-BOS|Q2|10-9",
+      "2026-06-20-PHI-BOS|Q2|11-9",
+      "2026-06-20-PHI-BOS|Q2|12-9",
+      "2026-06-20-PHI-BOS|Q2|13-9",
+      "2026-06-20-PHI-BOS|Q2|14-9",
+      "2026-06-20-PHI-BOS|Q2|15-9"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-18-IND-TOR",
+    "quarter": 2,
+    "consecutive_breaks": 6,
+    "team": "rush",
+    "start_home_away_score": [
+      9,
+      6
+    ],
+    "end_home_away_score": [
+      15,
+      6
+    ],
+    "first_point_elapsed_home": 184,
+    "first_point_elapsed_away": 184,
+    "point_ids": [
+      "2026-07-18-IND-TOR|Q2|9-6",
+      "2026-07-18-IND-TOR|Q2|10-6",
+      "2026-07-18-IND-TOR|Q2|11-6",
+      "2026-07-18-IND-TOR|Q2|12-6",
+      "2026-07-18-IND-TOR|Q2|13-6",
+      "2026-07-18-IND-TOR|Q2|14-6"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-18-LV-SD",
+    "quarter": 1,
+    "consecutive_breaks": 6,
+    "team": "growlers",
+    "start_home_away_score": [
+      0,
+      0
+    ],
+    "end_home_away_score": [
+      6,
+      0
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-07-18-LV-SD|Q1|0-0",
+      "2026-07-18-LV-SD|Q1|1-0",
+      "2026-07-18-LV-SD|Q1|2-0",
+      "2026-07-18-LV-SD|Q1|3-0",
+      "2026-07-18-LV-SD|Q1|4-0",
+      "2026-07-18-LV-SD|Q1|5-0"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-19-MAD-MIN",
+    "quarter": 2,
+    "consecutive_breaks": 6,
+    "team": "windchill",
+    "start_home_away_score": [
+      8,
+      5
+    ],
+    "end_home_away_score": [
+      14,
+      5
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-07-19-MAD-MIN|Q2|8-5",
+      "2026-07-19-MAD-MIN|Q2|9-5",
+      "2026-07-19-MAD-MIN|Q2|10-5",
+      "2026-07-19-MAD-MIN|Q2|11-5",
+      "2026-07-19-MAD-MIN|Q2|12-5",
+      "2026-07-19-MAD-MIN|Q2|13-5"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-02-SLC-OAK",
+    "quarter": 2,
+    "consecutive_breaks": 5,
+    "team": "spiders",
+    "start_home_away_score": [
+      9,
+      5
+    ],
+    "end_home_away_score": [
+      14,
+      5
+    ],
+    "first_point_elapsed_home": 288,
+    "first_point_elapsed_away": 304,
+    "point_ids": [
+      "2026-05-02-SLC-OAK|Q2|9-5",
+      "2026-05-02-SLC-OAK|Q2|10-5",
+      "2026-05-02-SLC-OAK|Q2|11-5",
+      "2026-05-02-SLC-OAK|Q2|12-5",
+      "2026-05-02-SLC-OAK|Q2|13-5"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-09-HTX-ATX",
+    "quarter": 3,
+    "consecutive_breaks": 5,
+    "team": "sol",
+    "start_home_away_score": [
+      15,
+      10
+    ],
+    "end_home_away_score": [
+      20,
+      10
+    ],
+    "first_point_elapsed_home": 142,
+    "first_point_elapsed_away": 142,
+    "point_ids": [
+      "2026-05-09-HTX-ATX|Q3|15-10",
+      "2026-05-09-HTX-ATX|Q3|16-10",
+      "2026-05-09-HTX-ATX|Q3|17-10",
+      "2026-05-09-HTX-ATX|Q3|18-10",
+      "2026-05-09-HTX-ATX|Q3|19-10"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-09-OAK-SEA",
+    "quarter": 3,
+    "consecutive_breaks": 5,
+    "team": "spiders",
+    "start_home_away_score": [
+      13,
+      15
+    ],
+    "end_home_away_score": [
+      13,
+      20
+    ],
+    "first_point_elapsed_home": 277,
+    "first_point_elapsed_away": 277,
+    "point_ids": [
+      "2026-05-09-OAK-SEA|Q3|13-15",
+      "2026-05-09-OAK-SEA|Q3|13-16",
+      "2026-05-09-OAK-SEA|Q3|13-17",
+      "2026-05-09-OAK-SEA|Q3|13-18",
+      "2026-05-09-OAK-SEA|Q3|13-19"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-15-COL-DC",
+    "quarter": 4,
+    "consecutive_breaks": 5,
+    "team": "breeze",
+    "start_home_away_score": [
+      25,
+      15
+    ],
+    "end_home_away_score": [
+      30,
+      15
+    ],
+    "first_point_elapsed_home": 177,
+    "first_point_elapsed_away": 177,
+    "point_ids": [
+      "2026-05-15-COL-DC|Q4|25-15",
+      "2026-05-15-COL-DC|Q4|26-15",
+      "2026-05-15-COL-DC|Q4|27-15",
+      "2026-05-15-COL-DC|Q4|28-15",
+      "2026-05-15-COL-DC|Q4|29-15"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-16-LV-ATX",
+    "quarter": 2,
+    "consecutive_breaks": 5,
+    "team": "sol",
+    "start_home_away_score": [
+      8,
+      1
+    ],
+    "end_home_away_score": [
+      13,
+      1
+    ],
+    "first_point_elapsed_home": 85,
+    "first_point_elapsed_away": 85,
+    "point_ids": [
+      "2026-05-16-LV-ATX|Q2|8-1",
+      "2026-05-16-LV-ATX|Q2|9-1",
+      "2026-05-16-LV-ATX|Q2|10-1",
+      "2026-05-16-LV-ATX|Q2|11-1",
+      "2026-05-16-LV-ATX|Q2|12-1"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-29-PIT-NY",
+    "quarter": 1,
+    "consecutive_breaks": 5,
+    "team": "empire",
+    "start_home_away_score": [
+      1,
+      0
+    ],
+    "end_home_away_score": [
+      6,
+      0
+    ],
+    "first_point_elapsed_home": 56,
+    "first_point_elapsed_away": 342,
+    "point_ids": [
+      "2026-05-29-PIT-NY|Q1|1-0",
+      "2026-05-29-PIT-NY|Q1|2-0",
+      "2026-05-29-PIT-NY|Q1|3-0",
+      "2026-05-29-PIT-NY|Q1|4-0",
+      "2026-05-29-PIT-NY|Q1|5-0"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-31-SEA-ATX",
+    "quarter": 3,
+    "consecutive_breaks": 5,
+    "team": "sol",
+    "start_home_away_score": [
+      13,
+      14
+    ],
+    "end_home_away_score": [
+      18,
+      14
+    ],
+    "first_point_elapsed_home": 20,
+    "first_point_elapsed_away": 20,
+    "point_ids": [
+      "2026-05-31-SEA-ATX|Q3|13-14",
+      "2026-05-31-SEA-ATX|Q3|14-14",
+      "2026-05-31-SEA-ATX|Q3|15-14",
+      "2026-05-31-SEA-ATX|Q3|16-14",
+      "2026-05-31-SEA-ATX|Q3|17-14"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-06-ATX-LV",
+    "quarter": 1,
+    "consecutive_breaks": 5,
+    "team": "sol",
+    "start_home_away_score": [
+      0,
+      1
+    ],
+    "end_home_away_score": [
+      0,
+      6
+    ],
+    "first_point_elapsed_home": 43,
+    "first_point_elapsed_away": 43,
+    "point_ids": [
+      "2026-06-06-ATX-LV|Q1|0-1",
+      "2026-06-06-ATX-LV|Q1|0-2",
+      "2026-06-06-ATX-LV|Q1|0-3",
+      "2026-06-06-ATX-LV|Q1|0-4",
+      "2026-06-06-ATX-LV|Q1|0-5"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-13-MIN-LV",
+    "quarter": 1,
+    "consecutive_breaks": 5,
+    "team": "windchill",
+    "start_home_away_score": [
+      1,
+      1
+    ],
+    "end_home_away_score": [
+      1,
+      6
+    ],
+    "first_point_elapsed_home": 86,
+    "first_point_elapsed_away": 86,
+    "point_ids": [
+      "2026-06-13-MIN-LV|Q1|1-1",
+      "2026-06-13-MIN-LV|Q1|1-2",
+      "2026-06-13-MIN-LV|Q1|1-3",
+      "2026-06-13-MIN-LV|Q1|1-4",
+      "2026-06-13-MIN-LV|Q1|1-5"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-01-NY-PHI",
+    "quarter": 2,
+    "consecutive_breaks": 5,
+    "team": "empire",
+    "start_home_away_score": [
+      7,
+      9
+    ],
+    "end_home_away_score": [
+      7,
+      14
+    ],
+    "first_point_elapsed_home": 432,
+    "first_point_elapsed_away": 432,
+    "point_ids": [
+      "2026-07-01-NY-PHI|Q2|7-9",
+      "2026-07-01-NY-PHI|Q2|7-10",
+      "2026-07-01-NY-PHI|Q2|7-11",
+      "2026-07-01-NY-PHI|Q2|7-12",
+      "2026-07-01-NY-PHI|Q2|7-13"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-04-LV-SD",
+    "quarter": 3,
+    "consecutive_breaks": 5,
+    "team": "growlers",
+    "start_home_away_score": [
+      11,
+      10
+    ],
+    "end_home_away_score": [
+      16,
+      10
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-07-04-LV-SD|Q3|11-10",
+      "2026-07-04-LV-SD|Q3|12-10",
+      "2026-07-04-LV-SD|Q3|13-10",
+      "2026-07-04-LV-SD|Q3|14-10",
+      "2026-07-04-LV-SD|Q3|15-10"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-18-LV-SD",
+    "quarter": 1,
+    "consecutive_breaks": 5,
+    "team": "growlers",
+    "start_home_away_score": [
+      7,
+      1
+    ],
+    "end_home_away_score": [
+      12,
+      1
+    ],
+    "first_point_elapsed_home": 410,
+    "first_point_elapsed_away": 410,
+    "point_ids": [
+      "2026-07-18-LV-SD|Q1|7-1",
+      "2026-07-18-LV-SD|Q1|8-1",
+      "2026-07-18-LV-SD|Q1|9-1",
+      "2026-07-18-LV-SD|Q1|10-1",
+      "2026-07-18-LV-SD|Q1|11-1"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-04-24-ATL-HTX",
+    "quarter": 2,
+    "consecutive_breaks": 4,
+    "team": "hustle",
+    "start_home_away_score": [
+      9,
+      13
+    ],
+    "end_home_away_score": [
+      9,
+      17
+    ],
+    "first_point_elapsed_home": 464,
+    "first_point_elapsed_away": 464,
+    "point_ids": [
+      "2026-04-24-ATL-HTX|Q2|9-13",
+      "2026-04-24-ATL-HTX|Q2|9-14",
+      "2026-04-24-ATL-HTX|Q2|9-15",
+      "2026-04-24-ATL-HTX|Q2|9-16"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-04-24-ATL-HTX",
+    "quarter": 3,
+    "consecutive_breaks": 4,
+    "team": "hustle",
+    "start_home_away_score": [
+      9,
+      18
+    ],
+    "end_home_away_score": [
+      9,
+      22
+    ],
+    "first_point_elapsed_home": 63,
+    "first_point_elapsed_away": 63,
+    "point_ids": [
+      "2026-04-24-ATL-HTX|Q3|9-18",
+      "2026-04-24-ATL-HTX|Q3|9-19",
+      "2026-04-24-ATL-HTX|Q3|9-20",
+      "2026-04-24-ATL-HTX|Q3|9-21"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-04-24-ATL-HTX",
+    "quarter": 4,
+    "consecutive_breaks": 4,
+    "team": "hustle",
+    "start_home_away_score": [
+      12,
+      25
+    ],
+    "end_home_away_score": [
+      12,
+      29
+    ],
+    "first_point_elapsed_home": 163,
+    "first_point_elapsed_away": 163,
+    "point_ids": [
+      "2026-04-24-ATL-HTX|Q4|12-25",
+      "2026-04-24-ATL-HTX|Q4|12-26",
+      "2026-04-24-ATL-HTX|Q4|12-27",
+      "2026-04-24-ATL-HTX|Q4|12-28"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-04-26-ORE-OAK",
+    "quarter": 4,
+    "consecutive_breaks": 4,
+    "team": "spiders",
+    "start_home_away_score": [
+      29,
+      10
+    ],
+    "end_home_away_score": [
+      33,
+      10
+    ],
+    "first_point_elapsed_home": 356,
+    "first_point_elapsed_away": 361,
+    "point_ids": [
+      "2026-04-26-ORE-OAK|Q4|29-10",
+      "2026-04-26-ORE-OAK|Q4|30-10",
+      "2026-04-26-ORE-OAK|Q4|31-10",
+      "2026-04-26-ORE-OAK|Q4|32-10"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-08-ATL-LV",
+    "quarter": 1,
+    "consecutive_breaks": 4,
+    "team": "hustle",
+    "start_home_away_score": [
+      0,
+      1
+    ],
+    "end_home_away_score": [
+      0,
+      5
+    ],
+    "first_point_elapsed_home": 68,
+    "first_point_elapsed_away": 68,
+    "point_ids": [
+      "2026-05-08-ATL-LV|Q1|0-1",
+      "2026-05-08-ATL-LV|Q1|0-2",
+      "2026-05-08-ATL-LV|Q1|0-3",
+      "2026-05-08-ATL-LV|Q1|0-4"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-08-ATL-LV",
+    "quarter": 3,
+    "consecutive_breaks": 4,
+    "team": "hustle",
+    "start_home_away_score": [
+      7,
+      20
+    ],
+    "end_home_away_score": [
+      7,
+      24
+    ],
+    "first_point_elapsed_home": 34,
+    "first_point_elapsed_away": 114,
+    "point_ids": [
+      "2026-05-08-ATL-LV|Q3|7-20",
+      "2026-05-08-ATL-LV|Q3|7-21",
+      "2026-05-08-ATL-LV|Q3|7-22",
+      "2026-05-08-ATL-LV|Q3|7-23"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-09-OAK-SEA",
+    "quarter": 1,
+    "consecutive_breaks": 4,
+    "team": "spiders",
+    "start_home_away_score": [
+      1,
+      1
+    ],
+    "end_home_away_score": [
+      1,
+      5
+    ],
+    "first_point_elapsed_home": 119,
+    "first_point_elapsed_away": 82,
+    "point_ids": [
+      "2026-05-09-OAK-SEA|Q1|1-1",
+      "2026-05-09-OAK-SEA|Q1|1-2",
+      "2026-05-09-OAK-SEA|Q1|1-3",
+      "2026-05-09-OAK-SEA|Q1|1-4"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-09-PHI-CAR",
+    "quarter": 3,
+    "consecutive_breaks": 4,
+    "team": "flyers",
+    "start_home_away_score": [
+      18,
+      8
+    ],
+    "end_home_away_score": [
+      22,
+      8
+    ],
+    "first_point_elapsed_home": 28,
+    "first_point_elapsed_away": 29,
+    "point_ids": [
+      "2026-05-09-PHI-CAR|Q3|18-8",
+      "2026-05-09-PHI-CAR|Q3|19-8",
+      "2026-05-09-PHI-CAR|Q3|20-8",
+      "2026-05-09-PHI-CAR|Q3|21-8"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-09-SLC-COL",
+    "quarter": 4,
+    "consecutive_breaks": 4,
+    "team": "shred",
+    "start_home_away_score": [
+      14,
+      20
+    ],
+    "end_home_away_score": [
+      14,
+      24
+    ],
+    "first_point_elapsed_home": 155,
+    "first_point_elapsed_away": 155,
+    "point_ids": [
+      "2026-05-09-SLC-COL|Q4|14-20",
+      "2026-05-09-SLC-COL|Q4|14-21",
+      "2026-05-09-SLC-COL|Q4|14-22",
+      "2026-05-09-SLC-COL|Q4|14-23"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-10-OAK-ORE",
+    "quarter": 2,
+    "consecutive_breaks": 4,
+    "team": "spiders",
+    "start_home_away_score": [
+      6,
+      8
+    ],
+    "end_home_away_score": [
+      6,
+      12
+    ],
+    "first_point_elapsed_home": 80,
+    "first_point_elapsed_away": 81,
+    "point_ids": [
+      "2026-05-10-OAK-ORE|Q2|6-8",
+      "2026-05-10-OAK-ORE|Q2|6-9",
+      "2026-05-10-OAK-ORE|Q2|6-10",
+      "2026-05-10-OAK-ORE|Q2|6-11"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-10-OAK-ORE",
+    "quarter": 3,
+    "consecutive_breaks": 4,
+    "team": "spiders",
+    "start_home_away_score": [
+      9,
+      15
+    ],
+    "end_home_away_score": [
+      9,
+      19
+    ],
+    "first_point_elapsed_home": 118,
+    "first_point_elapsed_away": 118,
+    "point_ids": [
+      "2026-05-10-OAK-ORE|Q3|9-15",
+      "2026-05-10-OAK-ORE|Q3|9-16",
+      "2026-05-10-OAK-ORE|Q3|9-17",
+      "2026-05-10-OAK-ORE|Q3|9-18"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-23-SD-LV",
+    "quarter": 1,
+    "consecutive_breaks": 4,
+    "team": "growlers",
+    "start_home_away_score": [
+      0,
+      0
+    ],
+    "end_home_away_score": [
+      0,
+      4
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-05-23-SD-LV|Q1|0-0",
+      "2026-05-23-SD-LV|Q1|0-1",
+      "2026-05-23-SD-LV|Q1|0-2",
+      "2026-05-23-SD-LV|Q1|0-3"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-24-PHI-BOS",
+    "quarter": 4,
+    "consecutive_breaks": 4,
+    "team": "glory",
+    "start_home_away_score": [
+      24,
+      11
+    ],
+    "end_home_away_score": [
+      28,
+      11
+    ],
+    "first_point_elapsed_home": 639,
+    "first_point_elapsed_away": 639,
+    "point_ids": [
+      "2026-05-24-PHI-BOS|Q4|24-11",
+      "2026-05-24-PHI-BOS|Q4|25-11",
+      "2026-05-24-PHI-BOS|Q4|26-11",
+      "2026-05-24-PHI-BOS|Q4|27-11"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-06-COL-OAK",
+    "quarter": 1,
+    "consecutive_breaks": 4,
+    "team": "spiders",
+    "start_home_away_score": [
+      3,
+      2
+    ],
+    "end_home_away_score": [
+      7,
+      2
+    ],
+    "first_point_elapsed_home": 274,
+    "first_point_elapsed_away": 274,
+    "point_ids": [
+      "2026-06-06-COL-OAK|Q1|3-2",
+      "2026-06-06-COL-OAK|Q1|4-2",
+      "2026-06-06-COL-OAK|Q1|5-2",
+      "2026-06-06-COL-OAK|Q1|6-2"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-13-HTX-CAR",
+    "quarter": 3,
+    "consecutive_breaks": 4,
+    "team": "flyers",
+    "start_home_away_score": [
+      20,
+      8
+    ],
+    "end_home_away_score": [
+      24,
+      8
+    ],
+    "first_point_elapsed_home": 317,
+    "first_point_elapsed_away": 315,
+    "point_ids": [
+      "2026-06-13-HTX-CAR|Q3|20-8",
+      "2026-06-13-HTX-CAR|Q3|21-8",
+      "2026-06-13-HTX-CAR|Q3|22-8",
+      "2026-06-13-HTX-CAR|Q3|23-8"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-13-MIN-LV",
+    "quarter": 2,
+    "consecutive_breaks": 4,
+    "team": "windchill",
+    "start_home_away_score": [
+      4,
+      12
+    ],
+    "end_home_away_score": [
+      4,
+      16
+    ],
+    "first_point_elapsed_home": 245,
+    "first_point_elapsed_away": 245,
+    "point_ids": [
+      "2026-06-13-MIN-LV|Q2|4-12",
+      "2026-06-13-MIN-LV|Q2|4-13",
+      "2026-06-13-MIN-LV|Q2|4-14",
+      "2026-06-13-MIN-LV|Q2|4-15"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-13-MIN-LV",
+    "quarter": 4,
+    "consecutive_breaks": 4,
+    "team": "windchill",
+    "start_home_away_score": [
+      9,
+      26
+    ],
+    "end_home_away_score": [
+      9,
+      30
+    ],
+    "first_point_elapsed_home": 123,
+    "first_point_elapsed_away": 123,
+    "point_ids": [
+      "2026-06-13-MIN-LV|Q4|9-26",
+      "2026-06-13-MIN-LV|Q4|9-27",
+      "2026-06-13-MIN-LV|Q4|9-28",
+      "2026-06-13-MIN-LV|Q4|9-29"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-13-PIT-TOR",
+    "quarter": 1,
+    "consecutive_breaks": 4,
+    "team": "rush",
+    "start_home_away_score": [
+      1,
+      0
+    ],
+    "end_home_away_score": [
+      5,
+      0
+    ],
+    "first_point_elapsed_home": 42,
+    "first_point_elapsed_away": 92,
+    "point_ids": [
+      "2026-06-13-PIT-TOR|Q1|1-0",
+      "2026-06-13-PIT-TOR|Q1|2-0",
+      "2026-06-13-PIT-TOR|Q1|3-0",
+      "2026-06-13-PIT-TOR|Q1|4-0"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-13-PIT-TOR",
+    "quarter": 2,
+    "consecutive_breaks": 4,
+    "team": "rush",
+    "start_home_away_score": [
+      13,
+      4
+    ],
+    "end_home_away_score": [
+      17,
+      4
+    ],
+    "first_point_elapsed_home": 513,
+    "first_point_elapsed_away": 570,
+    "point_ids": [
+      "2026-06-13-PIT-TOR|Q2|13-4",
+      "2026-06-13-PIT-TOR|Q2|14-4",
+      "2026-06-13-PIT-TOR|Q2|15-4",
+      "2026-06-13-PIT-TOR|Q2|16-4"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-27-HTX-SD",
+    "quarter": 2,
+    "consecutive_breaks": 4,
+    "team": "growlers",
+    "start_home_away_score": [
+      7,
+      8
+    ],
+    "end_home_away_score": [
+      11,
+      8
+    ],
+    "first_point_elapsed_home": 288,
+    "first_point_elapsed_away": 352,
+    "point_ids": [
+      "2026-06-27-HTX-SD|Q2|7-8",
+      "2026-06-27-HTX-SD|Q2|8-8",
+      "2026-06-27-HTX-SD|Q2|9-8",
+      "2026-06-27-HTX-SD|Q2|10-8"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-27-OAK-SLC",
+    "quarter": 1,
+    "consecutive_breaks": 4,
+    "team": "spiders",
+    "start_home_away_score": [
+      0,
+      1
+    ],
+    "end_home_away_score": [
+      0,
+      5
+    ],
+    "first_point_elapsed_home": 75,
+    "first_point_elapsed_away": 75,
+    "point_ids": [
+      "2026-06-27-OAK-SLC|Q1|0-1",
+      "2026-06-27-OAK-SLC|Q1|0-2",
+      "2026-06-27-OAK-SLC|Q1|0-3",
+      "2026-06-27-OAK-SLC|Q1|0-4"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-01-NY-PHI",
+    "quarter": 4,
+    "consecutive_breaks": 4,
+    "team": "empire",
+    "start_home_away_score": [
+      14,
+      21
+    ],
+    "end_home_away_score": [
+      14,
+      25
+    ],
+    "first_point_elapsed_home": 98,
+    "first_point_elapsed_away": 98,
+    "point_ids": [
+      "2026-07-01-NY-PHI|Q4|14-21",
+      "2026-07-01-NY-PHI|Q4|14-22",
+      "2026-07-01-NY-PHI|Q4|14-23",
+      "2026-07-01-NY-PHI|Q4|14-24"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-10-PIT-MAD",
+    "quarter": 3,
+    "consecutive_breaks": 4,
+    "team": "radicals",
+    "start_home_away_score": [
+      19,
+      11
+    ],
+    "end_home_away_score": [
+      23,
+      11
+    ],
+    "first_point_elapsed_home": 399,
+    "first_point_elapsed_away": 410,
+    "point_ids": [
+      "2026-07-10-PIT-MAD|Q3|19-11",
+      "2026-07-10-PIT-MAD|Q3|20-11",
+      "2026-07-10-PIT-MAD|Q3|21-11",
+      "2026-07-10-PIT-MAD|Q3|22-11"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-11-PHI-DC",
+    "quarter": 1,
+    "consecutive_breaks": 4,
+    "team": "breeze",
+    "start_home_away_score": [
+      5,
+      4
+    ],
+    "end_home_away_score": [
+      9,
+      4
+    ],
+    "first_point_elapsed_home": 381,
+    "first_point_elapsed_away": 384,
+    "point_ids": [
+      "2026-07-11-PHI-DC|Q1|5-4",
+      "2026-07-11-PHI-DC|Q1|6-4",
+      "2026-07-11-PHI-DC|Q1|7-4",
+      "2026-07-11-PHI-DC|Q1|8-4"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-17-ATX-HTX",
+    "quarter": 4,
+    "consecutive_breaks": 4,
+    "team": "sol",
+    "start_home_away_score": [
+      13,
+      16
+    ],
+    "end_home_away_score": [
+      13,
+      20
+    ],
+    "first_point_elapsed_home": 50,
+    "first_point_elapsed_away": 50,
+    "point_ids": [
+      "2026-07-17-ATX-HTX|Q4|13-16",
+      "2026-07-17-ATX-HTX|Q4|13-17",
+      "2026-07-17-ATX-HTX|Q4|13-18",
+      "2026-07-17-ATX-HTX|Q4|13-19"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-04-25-ATL-ATX",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "hustle",
+    "start_home_away_score": [
+      7,
+      7
+    ],
+    "end_home_away_score": [
+      7,
+      10
+    ],
+    "first_point_elapsed_home": 44,
+    "first_point_elapsed_away": 44,
+    "point_ids": [
+      "2026-04-25-ATL-ATX|Q2|7-7",
+      "2026-04-25-ATL-ATX|Q2|7-8",
+      "2026-04-25-ATL-ATX|Q2|7-9"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-04-25-CAR-LV",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "flyers",
+    "start_home_away_score": [
+      5,
+      12
+    ],
+    "end_home_away_score": [
+      5,
+      15
+    ],
+    "first_point_elapsed_home": 363,
+    "first_point_elapsed_away": 363,
+    "point_ids": [
+      "2026-04-25-CAR-LV|Q3|5-12",
+      "2026-04-25-CAR-LV|Q3|5-13",
+      "2026-04-25-CAR-LV|Q3|5-14"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-04-25-CAR-LV",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "flyers",
+    "start_home_away_score": [
+      9,
+      20
+    ],
+    "end_home_away_score": [
+      9,
+      23
+    ],
+    "first_point_elapsed_home": 117,
+    "first_point_elapsed_away": 117,
+    "point_ids": [
+      "2026-04-25-CAR-LV|Q4|9-20",
+      "2026-04-25-CAR-LV|Q4|9-21",
+      "2026-04-25-CAR-LV|Q4|9-22"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-04-25-DC-BOS",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "glory",
+    "start_home_away_score": [
+      2,
+      1
+    ],
+    "end_home_away_score": [
+      5,
+      1
+    ],
+    "first_point_elapsed_home": 170,
+    "first_point_elapsed_away": 171,
+    "point_ids": [
+      "2026-04-25-DC-BOS|Q1|2-1",
+      "2026-04-25-DC-BOS|Q1|3-1",
+      "2026-04-25-DC-BOS|Q1|4-1"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-04-25-DC-BOS",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "breeze",
+    "start_home_away_score": [
+      14,
+      8
+    ],
+    "end_home_away_score": [
+      14,
+      11
+    ],
+    "first_point_elapsed_home": 169,
+    "first_point_elapsed_away": 168,
+    "point_ids": [
+      "2026-04-25-DC-BOS|Q3|14-8",
+      "2026-04-25-DC-BOS|Q3|14-9",
+      "2026-04-25-DC-BOS|Q3|14-10"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-04-26-ORE-OAK",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "spiders",
+    "start_home_away_score": [
+      13,
+      5
+    ],
+    "end_home_away_score": [
+      16,
+      5
+    ],
+    "first_point_elapsed_home": 451,
+    "first_point_elapsed_away": 451,
+    "point_ids": [
+      "2026-04-26-ORE-OAK|Q2|13-5",
+      "2026-04-26-ORE-OAK|Q2|14-5",
+      "2026-04-26-ORE-OAK|Q2|15-5"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-01-ORE-SLC",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "shred",
+    "start_home_away_score": [
+      4,
+      2
+    ],
+    "end_home_away_score": [
+      7,
+      2
+    ],
+    "first_point_elapsed_home": 427,
+    "first_point_elapsed_away": 427,
+    "point_ids": [
+      "2026-05-01-ORE-SLC|Q1|4-2",
+      "2026-05-01-ORE-SLC|Q1|5-2",
+      "2026-05-01-ORE-SLC|Q1|6-2"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-01-ORE-SLC",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "shred",
+    "start_home_away_score": [
+      18,
+      12
+    ],
+    "end_home_away_score": [
+      21,
+      12
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-05-01-ORE-SLC|Q4|18-12",
+      "2026-05-01-ORE-SLC|Q4|19-12",
+      "2026-05-01-ORE-SLC|Q4|20-12"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-02-ATX-HTX",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "sol",
+    "start_home_away_score": [
+      11,
+      7
+    ],
+    "end_home_away_score": [
+      11,
+      10
+    ],
+    "first_point_elapsed_home": 82,
+    "first_point_elapsed_away": 82,
+    "point_ids": [
+      "2026-05-02-ATX-HTX|Q3|11-7",
+      "2026-05-02-ATX-HTX|Q3|11-8",
+      "2026-05-02-ATX-HTX|Q3|11-9"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-02-MTL-BOS",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "glory",
+    "start_home_away_score": [
+      18,
+      14
+    ],
+    "end_home_away_score": [
+      21,
+      14
+    ],
+    "first_point_elapsed_home": 720,
+    "first_point_elapsed_away": 200,
+    "point_ids": [
+      "2026-05-02-MTL-BOS|Q4|18-14",
+      "2026-05-02-MTL-BOS|Q4|19-14",
+      "2026-05-02-MTL-BOS|Q4|20-14"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-02-SLC-OAK",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "spiders",
+    "start_home_away_score": [
+      2,
+      1
+    ],
+    "end_home_away_score": [
+      5,
+      1
+    ],
+    "first_point_elapsed_home": 290,
+    "first_point_elapsed_away": 294,
+    "point_ids": [
+      "2026-05-02-SLC-OAK|Q1|2-1",
+      "2026-05-02-SLC-OAK|Q1|3-1",
+      "2026-05-02-SLC-OAK|Q1|4-1"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-03-COL-ORE",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "steel",
+    "start_home_away_score": [
+      10,
+      12
+    ],
+    "end_home_away_score": [
+      13,
+      12
+    ],
+    "first_point_elapsed_home": 216,
+    "first_point_elapsed_away": 216,
+    "point_ids": [
+      "2026-05-03-COL-ORE|Q3|10-12",
+      "2026-05-03-COL-ORE|Q3|11-12",
+      "2026-05-03-COL-ORE|Q3|12-12"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-03-MTL-DC",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "breeze",
+    "start_home_away_score": [
+      17,
+      17
+    ],
+    "end_home_away_score": [
+      20,
+      17
+    ],
+    "first_point_elapsed_home": 314,
+    "first_point_elapsed_away": 314,
+    "point_ids": [
+      "2026-05-03-MTL-DC|Q4|17-17",
+      "2026-05-03-MTL-DC|Q4|18-17",
+      "2026-05-03-MTL-DC|Q4|19-17"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-09-ATL-SD",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "growlers",
+    "start_home_away_score": [
+      0,
+      0
+    ],
+    "end_home_away_score": [
+      3,
+      0
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-05-09-ATL-SD|Q1|0-0",
+      "2026-05-09-ATL-SD|Q1|1-0",
+      "2026-05-09-ATL-SD|Q1|2-0"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-09-HTX-ATX",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "sol",
+    "start_home_away_score": [
+      8,
+      5
+    ],
+    "end_home_away_score": [
+      11,
+      5
+    ],
+    "first_point_elapsed_home": 171,
+    "first_point_elapsed_away": 171,
+    "point_ids": [
+      "2026-05-09-HTX-ATX|Q2|8-5",
+      "2026-05-09-HTX-ATX|Q2|9-5",
+      "2026-05-09-HTX-ATX|Q2|10-5"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-09-MTL-TOR",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "royal",
+    "start_home_away_score": [
+      0,
+      0
+    ],
+    "end_home_away_score": [
+      0,
+      3
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-05-09-MTL-TOR|Q1|0-0",
+      "2026-05-09-MTL-TOR|Q1|0-1",
+      "2026-05-09-MTL-TOR|Q1|0-2"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-10-DC-NY",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "breeze",
+    "start_home_away_score": [
+      16,
+      14
+    ],
+    "end_home_away_score": [
+      16,
+      17
+    ],
+    "first_point_elapsed_home": 423,
+    "first_point_elapsed_away": 423,
+    "point_ids": [
+      "2026-05-10-DC-NY|Q3|16-14",
+      "2026-05-10-DC-NY|Q3|16-15",
+      "2026-05-10-DC-NY|Q3|16-16"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-10-MTL-PIT",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "royal",
+    "start_home_away_score": [
+      15,
+      18
+    ],
+    "end_home_away_score": [
+      15,
+      21
+    ],
+    "first_point_elapsed_home": 290,
+    "first_point_elapsed_away": 290,
+    "point_ids": [
+      "2026-05-10-MTL-PIT|Q3|15-18",
+      "2026-05-10-MTL-PIT|Q3|15-19",
+      "2026-05-10-MTL-PIT|Q3|15-20"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-15-MIN-IND",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "windchill",
+    "start_home_away_score": [
+      4,
+      4
+    ],
+    "end_home_away_score": [
+      4,
+      7
+    ],
+    "first_point_elapsed_home": 467,
+    "first_point_elapsed_away": 467,
+    "point_ids": [
+      "2026-05-15-MIN-IND|Q1|4-4",
+      "2026-05-15-MIN-IND|Q1|4-5",
+      "2026-05-15-MIN-IND|Q1|4-6"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-15-MIN-IND",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "windchill",
+    "start_home_away_score": [
+      4,
+      8
+    ],
+    "end_home_away_score": [
+      4,
+      11
+    ],
+    "first_point_elapsed_home": 71,
+    "first_point_elapsed_away": 71,
+    "point_ids": [
+      "2026-05-15-MIN-IND|Q2|4-8",
+      "2026-05-15-MIN-IND|Q2|4-9",
+      "2026-05-15-MIN-IND|Q2|4-10"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-16-BOS-MTL",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "glory",
+    "start_home_away_score": [
+      1,
+      2
+    ],
+    "end_home_away_score": [
+      1,
+      5
+    ],
+    "first_point_elapsed_home": 308,
+    "first_point_elapsed_away": 308,
+    "point_ids": [
+      "2026-05-16-BOS-MTL|Q1|1-2",
+      "2026-05-16-BOS-MTL|Q1|1-3",
+      "2026-05-16-BOS-MTL|Q1|1-4"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-16-BOS-MTL",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "royal",
+    "start_home_away_score": [
+      14,
+      17
+    ],
+    "end_home_away_score": [
+      17,
+      17
+    ],
+    "first_point_elapsed_home": 358,
+    "first_point_elapsed_away": 358,
+    "point_ids": [
+      "2026-05-16-BOS-MTL|Q4|14-17",
+      "2026-05-16-BOS-MTL|Q4|15-17",
+      "2026-05-16-BOS-MTL|Q4|16-17"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-16-COL-NY",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "empire",
+    "start_home_away_score": [
+      28,
+      14
+    ],
+    "end_home_away_score": [
+      31,
+      14
+    ],
+    "first_point_elapsed_home": 588,
+    "first_point_elapsed_away": 586,
+    "point_ids": [
+      "2026-05-16-COL-NY|Q4|28-14",
+      "2026-05-16-COL-NY|Q4|29-14",
+      "2026-05-16-COL-NY|Q4|30-14"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-16-LV-ATX",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "sol",
+    "start_home_away_score": [
+      21,
+      6
+    ],
+    "end_home_away_score": [
+      24,
+      6
+    ],
+    "first_point_elapsed_home": 217,
+    "first_point_elapsed_away": 217,
+    "point_ids": [
+      "2026-05-16-LV-ATX|Q4|21-6",
+      "2026-05-16-LV-ATX|Q4|22-6",
+      "2026-05-16-LV-ATX|Q4|23-6"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-16-SEA-ORE",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "cascades",
+    "start_home_away_score": [
+      1,
+      1
+    ],
+    "end_home_away_score": [
+      1,
+      4
+    ],
+    "first_point_elapsed_home": 196,
+    "first_point_elapsed_away": 192,
+    "point_ids": [
+      "2026-05-16-SEA-ORE|Q1|1-1",
+      "2026-05-16-SEA-ORE|Q1|1-2",
+      "2026-05-16-SEA-ORE|Q1|1-3"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-23-ATL-CAR",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "flyers",
+    "start_home_away_score": [
+      7,
+      5
+    ],
+    "end_home_away_score": [
+      10,
+      5
+    ],
+    "first_point_elapsed_home": 301,
+    "first_point_elapsed_away": 301,
+    "point_ids": [
+      "2026-05-23-ATL-CAR|Q2|7-5",
+      "2026-05-23-ATL-CAR|Q2|8-5",
+      "2026-05-23-ATL-CAR|Q2|9-5"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-23-SD-LV",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "growlers",
+    "start_home_away_score": [
+      13,
+      17
+    ],
+    "end_home_away_score": [
+      13,
+      20
+    ],
+    "first_point_elapsed_home": 445,
+    "first_point_elapsed_away": 445,
+    "point_ids": [
+      "2026-05-23-SD-LV|Q3|13-17",
+      "2026-05-23-SD-LV|Q3|13-18",
+      "2026-05-23-SD-LV|Q3|13-19"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-23-TOR-MTL",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "rush",
+    "start_home_away_score": [
+      16,
+      18
+    ],
+    "end_home_away_score": [
+      16,
+      21
+    ],
+    "first_point_elapsed_home": 387,
+    "first_point_elapsed_away": 387,
+    "point_ids": [
+      "2026-05-23-TOR-MTL|Q4|16-18",
+      "2026-05-23-TOR-MTL|Q4|16-19",
+      "2026-05-23-TOR-MTL|Q4|16-20"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-24-PHI-BOS",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "glory",
+    "start_home_away_score": [
+      1,
+      0
+    ],
+    "end_home_away_score": [
+      4,
+      0
+    ],
+    "first_point_elapsed_home": 194,
+    "first_point_elapsed_away": 165,
+    "point_ids": [
+      "2026-05-24-PHI-BOS|Q1|1-0",
+      "2026-05-24-PHI-BOS|Q1|2-0",
+      "2026-05-24-PHI-BOS|Q1|3-0"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-24-PHI-BOS",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "phoenix",
+    "start_home_away_score": [
+      8,
+      3
+    ],
+    "end_home_away_score": [
+      8,
+      6
+    ],
+    "first_point_elapsed_home": 363,
+    "first_point_elapsed_away": 360,
+    "point_ids": [
+      "2026-05-24-PHI-BOS|Q2|8-3",
+      "2026-05-24-PHI-BOS|Q2|8-4",
+      "2026-05-24-PHI-BOS|Q2|8-5"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-29-DC-TOR",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "breeze",
+    "start_home_away_score": [
+      7,
+      4
+    ],
+    "end_home_away_score": [
+      7,
+      7
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-05-29-DC-TOR|Q2|7-4",
+      "2026-05-29-DC-TOR|Q2|7-5",
+      "2026-05-29-DC-TOR|Q2|7-6"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-29-ORE-COL",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "steel",
+    "start_home_away_score": [
+      8,
+      4
+    ],
+    "end_home_away_score": [
+      8,
+      7
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-05-29-ORE-COL|Q2|8-4",
+      "2026-05-29-ORE-COL|Q2|8-5",
+      "2026-05-29-ORE-COL|Q2|8-6"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-30-CAR-ATL",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "flyers",
+    "start_home_away_score": [
+      7,
+      10
+    ],
+    "end_home_away_score": [
+      7,
+      13
+    ],
+    "first_point_elapsed_home": 419,
+    "first_point_elapsed_away": 419,
+    "point_ids": [
+      "2026-05-30-CAR-ATL|Q2|7-10",
+      "2026-05-30-CAR-ATL|Q2|7-11",
+      "2026-05-30-CAR-ATL|Q2|7-12"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-30-CAR-ATL",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "hustle",
+    "start_home_away_score": [
+      12,
+      19
+    ],
+    "end_home_away_score": [
+      15,
+      19
+    ],
+    "first_point_elapsed_home": 565,
+    "first_point_elapsed_away": 565,
+    "point_ids": [
+      "2026-05-30-CAR-ATL|Q3|12-19",
+      "2026-05-30-CAR-ATL|Q3|13-19",
+      "2026-05-30-CAR-ATL|Q3|14-19"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-05-30-SEA-HTX",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "cascades",
+    "start_home_away_score": [
+      5,
+      8
+    ],
+    "end_home_away_score": [
+      5,
+      11
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-05-30-SEA-HTX|Q2|5-8",
+      "2026-05-30-SEA-HTX|Q2|5-9",
+      "2026-05-30-SEA-HTX|Q2|5-10"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-05-MAD-CHI",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "union",
+    "start_home_away_score": [
+      3,
+      1
+    ],
+    "end_home_away_score": [
+      6,
+      1
+    ],
+    "first_point_elapsed_home": 211,
+    "first_point_elapsed_away": 197,
+    "point_ids": [
+      "2026-06-05-MAD-CHI|Q1|3-1",
+      "2026-06-05-MAD-CHI|Q1|4-1",
+      "2026-06-05-MAD-CHI|Q1|5-1"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-05-NY-BOS",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "empire",
+    "start_home_away_score": [
+      1,
+      2
+    ],
+    "end_home_away_score": [
+      1,
+      5
+    ],
+    "first_point_elapsed_home": 234,
+    "first_point_elapsed_away": 234,
+    "point_ids": [
+      "2026-06-05-NY-BOS|Q1|1-2",
+      "2026-06-05-NY-BOS|Q1|1-3",
+      "2026-06-05-NY-BOS|Q1|1-4"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-06-COL-OAK",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "spiders",
+    "start_home_away_score": [
+      19,
+      12
+    ],
+    "end_home_away_score": [
+      22,
+      12
+    ],
+    "first_point_elapsed_home": 331,
+    "first_point_elapsed_away": 331,
+    "point_ids": [
+      "2026-06-06-COL-OAK|Q4|19-12",
+      "2026-06-06-COL-OAK|Q4|20-12",
+      "2026-06-06-COL-OAK|Q4|21-12"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-06-IND-MIN",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "windchill",
+    "start_home_away_score": [
+      14,
+      11
+    ],
+    "end_home_away_score": [
+      17,
+      11
+    ],
+    "first_point_elapsed_home": 185,
+    "first_point_elapsed_away": 185,
+    "point_ids": [
+      "2026-06-06-IND-MIN|Q3|14-11",
+      "2026-06-06-IND-MIN|Q3|15-11",
+      "2026-06-06-IND-MIN|Q3|16-11"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-12-HTX-ATL",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "hustle",
+    "start_home_away_score": [
+      1,
+      1
+    ],
+    "end_home_away_score": [
+      4,
+      1
+    ],
+    "first_point_elapsed_home": 130,
+    "first_point_elapsed_away": 130,
+    "point_ids": [
+      "2026-06-12-HTX-ATL|Q1|1-1",
+      "2026-06-12-HTX-ATL|Q1|2-1",
+      "2026-06-12-HTX-ATL|Q1|3-1"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-12-HTX-ATL",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "hustle",
+    "start_home_away_score": [
+      5,
+      2
+    ],
+    "end_home_away_score": [
+      8,
+      2
+    ],
+    "first_point_elapsed_home": 489,
+    "first_point_elapsed_away": 489,
+    "point_ids": [
+      "2026-06-12-HTX-ATL|Q1|5-2",
+      "2026-06-12-HTX-ATL|Q1|6-2",
+      "2026-06-12-HTX-ATL|Q1|7-2"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-12-HTX-ATL",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "hustle",
+    "start_home_away_score": [
+      26,
+      14
+    ],
+    "end_home_away_score": [
+      29,
+      14
+    ],
+    "first_point_elapsed_home": 535,
+    "first_point_elapsed_away": 535,
+    "point_ids": [
+      "2026-06-12-HTX-ATL|Q4|26-14",
+      "2026-06-12-HTX-ATL|Q4|27-14",
+      "2026-06-12-HTX-ATL|Q4|28-14"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-13-BOS-DC",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "glory",
+    "start_home_away_score": [
+      5,
+      7
+    ],
+    "end_home_away_score": [
+      5,
+      10
+    ],
+    "first_point_elapsed_home": 140,
+    "first_point_elapsed_away": 140,
+    "point_ids": [
+      "2026-06-13-BOS-DC|Q2|5-7",
+      "2026-06-13-BOS-DC|Q2|5-8",
+      "2026-06-13-BOS-DC|Q2|5-9"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-13-HTX-CAR",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "flyers",
+    "start_home_away_score": [
+      10,
+      5
+    ],
+    "end_home_away_score": [
+      13,
+      5
+    ],
+    "first_point_elapsed_home": 237,
+    "first_point_elapsed_away": 295,
+    "point_ids": [
+      "2026-06-13-HTX-CAR|Q2|10-5",
+      "2026-06-13-HTX-CAR|Q2|11-5",
+      "2026-06-13-HTX-CAR|Q2|12-5"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-13-HTX-CAR",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "flyers",
+    "start_home_away_score": [
+      26,
+      10
+    ],
+    "end_home_away_score": [
+      29,
+      10
+    ],
+    "first_point_elapsed_home": 172,
+    "first_point_elapsed_away": 180,
+    "point_ids": [
+      "2026-06-13-HTX-CAR|Q4|26-10",
+      "2026-06-13-HTX-CAR|Q4|27-10",
+      "2026-06-13-HTX-CAR|Q4|28-10"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-13-MIN-LV",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "windchill",
+    "start_home_away_score": [
+      6,
+      20
+    ],
+    "end_home_away_score": [
+      6,
+      23
+    ],
+    "first_point_elapsed_home": 162,
+    "first_point_elapsed_away": 162,
+    "point_ids": [
+      "2026-06-13-MIN-LV|Q3|6-20",
+      "2026-06-13-MIN-LV|Q3|6-21",
+      "2026-06-13-MIN-LV|Q3|6-22"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-13-PIT-TOR",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "rush",
+    "start_home_away_score": [
+      6,
+      1
+    ],
+    "end_home_away_score": [
+      9,
+      1
+    ],
+    "first_point_elapsed_home": 326,
+    "first_point_elapsed_away": 354,
+    "point_ids": [
+      "2026-06-13-PIT-TOR|Q1|6-1",
+      "2026-06-13-PIT-TOR|Q1|7-1",
+      "2026-06-13-PIT-TOR|Q1|8-1"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-13-PIT-TOR",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "rush",
+    "start_home_away_score": [
+      18,
+      4
+    ],
+    "end_home_away_score": [
+      21,
+      4
+    ],
+    "first_point_elapsed_home": 34,
+    "first_point_elapsed_away": 31,
+    "point_ids": [
+      "2026-06-13-PIT-TOR|Q3|18-4",
+      "2026-06-13-PIT-TOR|Q3|19-4",
+      "2026-06-13-PIT-TOR|Q3|20-4"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-13-PIT-TOR",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "rush",
+    "start_home_away_score": [
+      22,
+      5
+    ],
+    "end_home_away_score": [
+      25,
+      5
+    ],
+    "first_point_elapsed_home": 282,
+    "first_point_elapsed_away": 309,
+    "point_ids": [
+      "2026-06-13-PIT-TOR|Q3|22-5",
+      "2026-06-13-PIT-TOR|Q3|23-5",
+      "2026-06-13-PIT-TOR|Q3|24-5"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-14-CHI-PIT",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "union",
+    "start_home_away_score": [
+      5,
+      4
+    ],
+    "end_home_away_score": [
+      5,
+      7
+    ],
+    "first_point_elapsed_home": 131,
+    "first_point_elapsed_away": 131,
+    "point_ids": [
+      "2026-06-14-CHI-PIT|Q2|5-4",
+      "2026-06-14-CHI-PIT|Q2|5-5",
+      "2026-06-14-CHI-PIT|Q2|5-6"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-18-SLC-MAD",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "shred",
+    "start_home_away_score": [
+      11,
+      15
+    ],
+    "end_home_away_score": [
+      11,
+      18
+    ],
+    "first_point_elapsed_home": 139,
+    "first_point_elapsed_away": 139,
+    "point_ids": [
+      "2026-06-18-SLC-MAD|Q3|11-15",
+      "2026-06-18-SLC-MAD|Q3|11-16",
+      "2026-06-18-SLC-MAD|Q3|11-17"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-19-LV-ATL",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "hustle",
+    "start_home_away_score": [
+      23,
+      14
+    ],
+    "end_home_away_score": [
+      26,
+      14
+    ],
+    "first_point_elapsed_home": 38,
+    "first_point_elapsed_away": 38,
+    "point_ids": [
+      "2026-06-19-LV-ATL|Q4|23-14",
+      "2026-06-19-LV-ATL|Q4|24-14",
+      "2026-06-19-LV-ATL|Q4|25-14"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-19-SD-ATX",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "growlers",
+    "start_home_away_score": [
+      18,
+      15
+    ],
+    "end_home_away_score": [
+      18,
+      18
+    ],
+    "first_point_elapsed_home": 234,
+    "first_point_elapsed_away": 234,
+    "point_ids": [
+      "2026-06-19-SD-ATX|Q4|18-15",
+      "2026-06-19-SD-ATX|Q4|18-16",
+      "2026-06-19-SD-ATX|Q4|18-17"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-20-CHI-IND",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "alleycats",
+    "start_home_away_score": [
+      15,
+      13
+    ],
+    "end_home_away_score": [
+      18,
+      13
+    ],
+    "first_point_elapsed_home": 507,
+    "first_point_elapsed_away": 507,
+    "point_ids": [
+      "2026-06-20-CHI-IND|Q4|15-13",
+      "2026-06-20-CHI-IND|Q4|16-13",
+      "2026-06-20-CHI-IND|Q4|17-13"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-20-LV-CAR",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "flyers",
+    "start_home_away_score": [
+      16,
+      9
+    ],
+    "end_home_away_score": [
+      19,
+      9
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-06-20-LV-CAR|Q3|16-9",
+      "2026-06-20-LV-CAR|Q3|17-9",
+      "2026-06-20-LV-CAR|Q3|18-9"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-20-TOR-SEA",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "rush",
+    "start_home_away_score": [
+      6,
+      7
+    ],
+    "end_home_away_score": [
+      6,
+      10
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-06-20-TOR-SEA|Q2|6-7",
+      "2026-06-20-TOR-SEA|Q2|6-8",
+      "2026-06-20-TOR-SEA|Q2|6-9"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-26-OAK-COL",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "spiders",
+    "start_home_away_score": [
+      2,
+      4
+    ],
+    "end_home_away_score": [
+      2,
+      7
+    ],
+    "first_point_elapsed_home": 310,
+    "first_point_elapsed_away": 116,
+    "point_ids": [
+      "2026-06-26-OAK-COL|Q1|2-4",
+      "2026-06-26-OAK-COL|Q1|2-5",
+      "2026-06-26-OAK-COL|Q1|2-6"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-26-OAK-COL",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "spiders",
+    "start_home_away_score": [
+      16,
+      23
+    ],
+    "end_home_away_score": [
+      16,
+      26
+    ],
+    "first_point_elapsed_home": 362,
+    "first_point_elapsed_away": 364,
+    "point_ids": [
+      "2026-06-26-OAK-COL|Q4|16-23",
+      "2026-06-26-OAK-COL|Q4|16-24",
+      "2026-06-26-OAK-COL|Q4|16-25"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-06-27-HTX-SD",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "growlers",
+    "start_home_away_score": [
+      14,
+      10
+    ],
+    "end_home_away_score": [
+      17,
+      10
+    ],
+    "first_point_elapsed_home": 262,
+    "first_point_elapsed_away": 271,
+    "point_ids": [
+      "2026-06-27-HTX-SD|Q3|14-10",
+      "2026-06-27-HTX-SD|Q3|15-10",
+      "2026-06-27-HTX-SD|Q3|16-10"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-03-CHI-MIN",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "windchill",
+    "start_home_away_score": [
+      6,
+      6
+    ],
+    "end_home_away_score": [
+      9,
+      6
+    ],
+    "first_point_elapsed_home": 306,
+    "first_point_elapsed_away": 305,
+    "point_ids": [
+      "2026-07-03-CHI-MIN|Q2|6-6",
+      "2026-07-03-CHI-MIN|Q2|7-6",
+      "2026-07-03-CHI-MIN|Q2|8-6"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-03-IND-MAD",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "alleycats",
+    "start_home_away_score": [
+      9,
+      12
+    ],
+    "end_home_away_score": [
+      9,
+      15
+    ],
+    "first_point_elapsed_home": 405,
+    "first_point_elapsed_away": 407,
+    "point_ids": [
+      "2026-07-03-IND-MAD|Q2|9-12",
+      "2026-07-03-IND-MAD|Q2|9-13",
+      "2026-07-03-IND-MAD|Q2|9-14"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-03-IND-MAD",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "alleycats",
+    "start_home_away_score": [
+      16,
+      24
+    ],
+    "end_home_away_score": [
+      16,
+      27
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-07-03-IND-MAD|Q4|16-24",
+      "2026-07-03-IND-MAD|Q4|16-25",
+      "2026-07-03-IND-MAD|Q4|16-26"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-04-LV-SD",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "bighorns",
+    "start_home_away_score": [
+      2,
+      2
+    ],
+    "end_home_away_score": [
+      2,
+      5
+    ],
+    "first_point_elapsed_home": 213,
+    "first_point_elapsed_away": 210,
+    "point_ids": [
+      "2026-07-04-LV-SD|Q1|2-2",
+      "2026-07-04-LV-SD|Q1|2-3",
+      "2026-07-04-LV-SD|Q1|2-4"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-04-SEA-SLC",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "shred",
+    "start_home_away_score": [
+      7,
+      8
+    ],
+    "end_home_away_score": [
+      10,
+      8
+    ],
+    "first_point_elapsed_home": 538,
+    "first_point_elapsed_away": 538,
+    "point_ids": [
+      "2026-07-04-SEA-SLC|Q2|7-8",
+      "2026-07-04-SEA-SLC|Q2|8-8",
+      "2026-07-04-SEA-SLC|Q2|9-8"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-05-IND-CHI",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "alleycats",
+    "start_home_away_score": [
+      4,
+      3
+    ],
+    "end_home_away_score": [
+      4,
+      6
+    ],
+    "first_point_elapsed_home": 498,
+    "first_point_elapsed_away": 498,
+    "point_ids": [
+      "2026-07-05-IND-CHI|Q1|4-3",
+      "2026-07-05-IND-CHI|Q1|4-4",
+      "2026-07-05-IND-CHI|Q1|4-5"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-05-IND-CHI",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "alleycats",
+    "start_home_away_score": [
+      19,
+      21
+    ],
+    "end_home_away_score": [
+      19,
+      24
+    ],
+    "first_point_elapsed_home": 354,
+    "first_point_elapsed_away": 354,
+    "point_ids": [
+      "2026-07-05-IND-CHI|Q4|19-21",
+      "2026-07-05-IND-CHI|Q4|19-22",
+      "2026-07-05-IND-CHI|Q4|19-23"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-11-ATX-ATL",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "sol",
+    "start_home_away_score": [
+      9,
+      8
+    ],
+    "end_home_away_score": [
+      9,
+      11
+    ],
+    "first_point_elapsed_home": 271,
+    "first_point_elapsed_away": 271,
+    "point_ids": [
+      "2026-07-11-ATX-ATL|Q2|9-8",
+      "2026-07-11-ATX-ATL|Q2|9-9",
+      "2026-07-11-ATX-ATL|Q2|9-10"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-11-PHI-DC",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "breeze",
+    "start_home_away_score": [
+      22,
+      15
+    ],
+    "end_home_away_score": [
+      25,
+      15
+    ],
+    "first_point_elapsed_home": 50,
+    "first_point_elapsed_away": 51,
+    "point_ids": [
+      "2026-07-11-PHI-DC|Q4|22-15",
+      "2026-07-11-PHI-DC|Q4|23-15",
+      "2026-07-11-PHI-DC|Q4|24-15"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-11-PIT-IND",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "alleycats",
+    "start_home_away_score": [
+      9,
+      2
+    ],
+    "end_home_away_score": [
+      12,
+      2
+    ],
+    "first_point_elapsed_home": 48,
+    "first_point_elapsed_away": 47,
+    "point_ids": [
+      "2026-07-11-PIT-IND|Q2|9-2",
+      "2026-07-11-PIT-IND|Q2|10-2",
+      "2026-07-11-PIT-IND|Q2|11-2"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-11-PIT-IND",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "alleycats",
+    "start_home_away_score": [
+      19,
+      10
+    ],
+    "end_home_away_score": [
+      22,
+      10
+    ],
+    "first_point_elapsed_home": 62,
+    "first_point_elapsed_away": 49,
+    "point_ids": [
+      "2026-07-11-PIT-IND|Q4|19-10",
+      "2026-07-11-PIT-IND|Q4|20-10",
+      "2026-07-11-PIT-IND|Q4|21-10"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-12-NY-TOR",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "empire",
+    "start_home_away_score": [
+      7,
+      10
+    ],
+    "end_home_away_score": [
+      7,
+      13
+    ],
+    "first_point_elapsed_home": 115,
+    "first_point_elapsed_away": 114,
+    "point_ids": [
+      "2026-07-12-NY-TOR|Q2|7-10",
+      "2026-07-12-NY-TOR|Q2|7-11",
+      "2026-07-12-NY-TOR|Q2|7-12"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-12-NY-TOR",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "rush",
+    "start_home_away_score": [
+      8,
+      13
+    ],
+    "end_home_away_score": [
+      11,
+      13
+    ],
+    "first_point_elapsed_home": 331,
+    "first_point_elapsed_away": 331,
+    "point_ids": [
+      "2026-07-12-NY-TOR|Q2|8-13",
+      "2026-07-12-NY-TOR|Q2|9-13",
+      "2026-07-12-NY-TOR|Q2|10-13"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-17-CHI-MAD",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "radicals",
+    "start_home_away_score": [
+      14,
+      9
+    ],
+    "end_home_away_score": [
+      17,
+      9
+    ],
+    "first_point_elapsed_home": 437,
+    "first_point_elapsed_away": 437,
+    "point_ids": [
+      "2026-07-17-CHI-MAD|Q3|14-9",
+      "2026-07-17-CHI-MAD|Q3|15-9",
+      "2026-07-17-CHI-MAD|Q3|16-9"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-17-OAK-SLC",
+    "quarter": 2,
+    "consecutive_breaks": 3,
+    "team": "spiders",
+    "start_home_away_score": [
+      5,
+      6
+    ],
+    "end_home_away_score": [
+      5,
+      9
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-07-17-OAK-SLC|Q2|5-6",
+      "2026-07-17-OAK-SLC|Q2|5-7",
+      "2026-07-17-OAK-SLC|Q2|5-8"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-17-OAK-SLC",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "shred",
+    "start_home_away_score": [
+      11,
+      16
+    ],
+    "end_home_away_score": [
+      14,
+      16
+    ],
+    "first_point_elapsed_home": 274,
+    "first_point_elapsed_away": 284,
+    "point_ids": [
+      "2026-07-17-OAK-SLC|Q3|11-16",
+      "2026-07-17-OAK-SLC|Q3|12-16",
+      "2026-07-17-OAK-SLC|Q3|13-16"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-17-PHI-NY",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "empire",
+    "start_home_away_score": [
+      7,
+      2
+    ],
+    "end_home_away_score": [
+      10,
+      2
+    ],
+    "first_point_elapsed_home": 558,
+    "first_point_elapsed_away": 556,
+    "point_ids": [
+      "2026-07-17-PHI-NY|Q1|7-2",
+      "2026-07-17-PHI-NY|Q1|8-2",
+      "2026-07-17-PHI-NY|Q1|9-2"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-17-PHI-NY",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "empire",
+    "start_home_away_score": [
+      31,
+      17
+    ],
+    "end_home_away_score": [
+      34,
+      17
+    ],
+    "first_point_elapsed_home": 300,
+    "first_point_elapsed_away": 300,
+    "point_ids": [
+      "2026-07-17-PHI-NY|Q4|31-17",
+      "2026-07-17-PHI-NY|Q4|32-17",
+      "2026-07-17-PHI-NY|Q4|33-17"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-18-HTX-ATX",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "sol",
+    "start_home_away_score": [
+      1,
+      1
+    ],
+    "end_home_away_score": [
+      4,
+      1
+    ],
+    "first_point_elapsed_home": 141,
+    "first_point_elapsed_away": 141,
+    "point_ids": [
+      "2026-07-18-HTX-ATX|Q1|1-1",
+      "2026-07-18-HTX-ATX|Q1|2-1",
+      "2026-07-18-HTX-ATX|Q1|3-1"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-18-HTX-ATX",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "sol",
+    "start_home_away_score": [
+      11,
+      8
+    ],
+    "end_home_away_score": [
+      14,
+      8
+    ],
+    "first_point_elapsed_home": 55,
+    "first_point_elapsed_away": 55,
+    "point_ids": [
+      "2026-07-18-HTX-ATX|Q3|11-8",
+      "2026-07-18-HTX-ATX|Q3|12-8",
+      "2026-07-18-HTX-ATX|Q3|13-8"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-18-IND-TOR",
+    "quarter": 1,
+    "consecutive_breaks": 3,
+    "team": "rush",
+    "start_home_away_score": [
+      0,
+      0
+    ],
+    "end_home_away_score": [
+      3,
+      0
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-07-18-IND-TOR|Q1|0-0",
+      "2026-07-18-IND-TOR|Q1|1-0",
+      "2026-07-18-IND-TOR|Q1|2-0"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-18-LV-SD",
+    "quarter": 3,
+    "consecutive_breaks": 3,
+    "team": "growlers",
+    "start_home_away_score": [
+      22,
+      7
+    ],
+    "end_home_away_score": [
+      25,
+      7
+    ],
+    "first_point_elapsed_home": 0,
+    "first_point_elapsed_away": 0,
+    "point_ids": [
+      "2026-07-18-LV-SD|Q3|22-7",
+      "2026-07-18-LV-SD|Q3|23-7",
+      "2026-07-18-LV-SD|Q3|24-7"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  },
+  {
+    "game": "2026-07-18-LV-SD",
+    "quarter": 4,
+    "consecutive_breaks": 3,
+    "team": "growlers",
+    "start_home_away_score": [
+      30,
+      11
+    ],
+    "end_home_away_score": [
+      33,
+      11
+    ],
+    "first_point_elapsed_home": 482,
+    "first_point_elapsed_away": 482,
+    "point_ids": [
+      "2026-07-18-LV-SD|Q4|30-11",
+      "2026-07-18-LV-SD|Q4|31-11",
+      "2026-07-18-LV-SD|Q4|32-11"
+    ],
+    "status": "Matched event-log candidate; video/weather not reviewed"
+  }
+]

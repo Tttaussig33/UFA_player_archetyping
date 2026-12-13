@@ -1,0 +1,822 @@
+game_id,venue,scheduled_local,scheduled_utc,roof,weather_status,site_key,latitude,longitude,axis_true_deg,model_wind_mph,model_from_deg,along_field_mph,across_field_mph,tailwind_toward_axis_mph
+2021-06-04-DC-NY,Joseph F. Fosina Field,2021-06-04T19:00:00-04:00,2021-06-04T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,1.6,180,1.4,0.8,-1.4
+2021-06-04-DET-IND,Grand Park,2021-06-04T19:30:00-04:00,2021-06-04T23:30Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2021-06-04-MIN-MAD,Breese Stevens Field,2021-06-04T19:00:00-05:00,2021-06-05T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,11.2,224,11.2,0.2,11.2
+2021-06-04-TB-PHI,South Philadelphia Super Site,2021-06-04T19:30:00-04:00,2021-06-04T23:30Z,outdoor,outdoor_matched,south_phila,39.91264,-75.16629,10,1.7,206,1.7,0.5,1.7
+2021-06-05-BOS-PIT,JC Stone Field,2021-06-05T18:00:00-04:00,2021-06-05T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-06-05-IND-CHI,Langhorst Field,2021-06-05T18:00:00-05:00,2021-06-05T23:00Z,outdoor,outdoor_matched,langhorst,41.89747,-87.9478,90,11.4,223,7.8,8.3,7.8
+2021-06-05-MAD-DET,Grand Rapids Christian HS,2021-06-05T18:00:00-04:00,2021-06-05T22:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,12.8,235,3.3,12.4,3.3
+2021-06-05-RAL-ATL,St Pius HS Field,2021-06-05T19:00:00-04:00,2021-06-05T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-06-05-SD-LA,LA Southwest College,2021-06-05T18:00:00-07:00,2021-06-06T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-06-05-SJ-SEA,Seattle Memorial Stadium,2021-06-05T17:00:00-07:00,2021-06-06T00:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,13.3,234,10.8,7.8,10.8
+2021-06-05-TB-DC,"Carlini Field, Catholic U",2021-06-05T18:00:00-04:00,2021-06-05T22:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,7.4,215,6.4,3.7,6.4
+2021-06-11-ATL-BOS,Hormel Stadium,2021-06-11T20:00:00-04:00,2021-06-12T00:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,7.3,135,0.6,7.3,0.6
+2021-06-12-DAL-AUS,Westlake Chaparral Stadium,2021-06-12T19:00:00-05:00,2021-06-13T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,3.9,149,1.9,3.4,1.9
+2021-06-12-DC-RAL,Durham County Stadium,2021-06-12T18:00:00-04:00,2021-06-12T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,5.8,36,3.8,4.4,-3.8
+2021-06-12-DET-IND,Grand Park,2021-06-12T19:00:00-04:00,2021-06-12T23:00Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2021-06-12-MIN-CHI,Langhorst Field,2021-06-12T18:00:00-05:00,2021-06-12T23:00Z,outdoor,outdoor_matched,langhorst,41.89747,-87.9478,90,4.7,287,4.5,1.4,4.5
+2021-06-12-PIT-TB,Campbell Park,2021-06-12T18:05:00-04:00,2021-06-12T22:05Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-06-12-SEA-SJ,Oakland Technical High School,2021-06-12T18:30:00-07:00,2021-06-13T01:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-06-13-LA-SD,Mission Bay,2021-06-13T12:00:00-07:00,2021-06-13T19:00Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,8.3,264,4.3,7.1,4.3
+2021-06-18-BOS-DC,"Carlini Field, Catholic U",2021-06-18T19:00:00-04:00,2021-06-18T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,5.2,198,3.5,3.8,3.5
+2021-06-18-LA-DAL,John Paul II High School,2021-06-18T19:30:00-05:00,2021-06-19T00:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-06-18-MAD-MIN,Sea Foam Stadium,2021-06-18T19:00:00-05:00,2021-06-19T00:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,10.4,277,1.3,10.3,-1.3
+2021-06-18-NY-PIT,JC Stone Field,2021-06-18T17:30:00-04:00,2021-06-18T21:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-06-18-SD-SJ,Oakland Technical High School,2021-06-18T18:30:00-07:00,2021-06-19T01:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-06-19-ATL-TB,Campbell Park,2021-06-19T18:05:00-04:00,2021-06-19T22:05Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-06-19-BOS-RAL,Durham County Stadium,2021-06-19T18:00:00-04:00,2021-06-19T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,6.7,230,5.5,3.8,5.5
+2021-06-19-CHI-DET,Grand Rapids Christian HS,2021-06-19T18:00:00-04:00,2021-06-19T22:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,1.1,11,0.5,1.0,0.5
+2021-06-19-LA-AUS,Westlake Chaparral Stadium,2021-06-19T19:00:00-05:00,2021-06-20T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,8.2,154,4.6,6.8,4.6
+2021-06-19-PIT-PHI,South Philadelphia Super Site,2021-06-19T18:30:00-04:00,2021-06-19T22:30Z,outdoor,outdoor_matched,south_phila,39.91264,-75.16629,10,5.8,280,0.0,5.8,0.0
+2021-06-20-IND-MAD,Breese Stevens Field,2021-06-20T17:00:00-05:00,2021-06-20T22:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,5.2,97,3.2,4.1,-3.2
+2021-06-20-SD-SEA,Seattle Memorial Stadium,2021-06-20T14:00:00-07:00,2021-06-20T21:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,8.7,348,1.8,8.5,1.8
+2021-06-25-AUS-SEA,Seattle Memorial Stadium,2021-06-25T19:30:00-07:00,2021-06-26T02:30Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,4.0,13,0.9,3.9,-0.9
+2021-06-25-DAL-LA,LA Southwest College,2021-06-25T18:00:00-07:00,2021-06-26T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-06-25-PHI-RAL,Durham County Stadium,2021-06-25T19:00:00-04:00,2021-06-25T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,4.1,81,4.1,0.3,-4.1
+2021-06-25-TB-BOS,Hormel Stadium,2021-06-25T19:00:00-04:00,2021-06-25T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,0.9,135,0.1,0.9,0.1
+2021-06-26-AUS-SJ,Oakland Technical High School,2021-06-26T18:30:00-07:00,2021-06-27T01:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-06-26-CHI-IND,Grand Park,2021-06-26T20:00:00-04:00,2021-06-27T00:00Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2021-06-26-DAL-SD,Torrey Pines HS,2021-06-26T19:00:00-07:00,2021-06-27T02:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-06-26-DET-MIN,Sea Foam Stadium,2021-06-26T18:00:00-05:00,2021-06-26T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,7.7,10,7.6,1.3,-7.6
+2021-06-26-PHI-ATL,St Pius HS Field,2021-06-26T19:00:00-04:00,2021-06-26T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-06-26-TB-NY,Joseph F. Fosina Field,2021-06-26T19:00:00-04:00,2021-06-26T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,8.1,180,7.0,4.0,-7.0
+2021-06-27-DET-MAD,Breese Stevens Field,2021-06-27T17:00:00-05:00,2021-06-27T22:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,3.2,34,3.1,0.6,-3.1
+2021-07-02-MAD-CHI,Langhorst Field,2021-07-02T19:00:00-05:00,2021-07-03T00:00Z,outdoor,outdoor_matched,langhorst,41.89747,-87.9478,90,4.9,43,3.3,3.6,-3.3
+2021-07-02-NY-DC,"Carlini Field, Catholic U",2021-07-02T19:00:00-04:00,2021-07-02T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,6.9,291,4.8,5.0,4.8
+2021-07-02-SEA-AUS,Westlake Chaparral Stadium,2021-07-02T19:00:00-05:00,2021-07-03T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,4.5,110,0.8,4.4,-0.8
+2021-07-03-MAD-IND,Grand Park,2021-07-03T19:00:00-04:00,2021-07-03T23:00Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2021-07-03-PHI-PIT,JC Stone Field,2021-07-03T18:00:00-04:00,2021-07-03T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-07-03-RAL-TB,Campbell Park,2021-07-03T18:05:00-04:00,2021-07-03T22:05Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-07-03-SEA-DAL,John Paul II High School,2021-07-03T19:30:00-05:00,2021-07-04T00:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-07-09-AUS-DAL,John Paul II High School,2021-07-09T19:00:00-05:00,2021-07-10T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-07-09-PHI-NY,Joseph F. Fosina Field,2021-07-09T19:00:00-04:00,2021-07-09T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,4.3,208,2.3,3.6,-2.3
+2021-07-10-AUS-DAL,John Paul II High School,2021-07-10T19:30:00-05:00,2021-07-11T00:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-07-10-CHI-MAD,Breese Stevens Field,2021-07-10T18:00:00-05:00,2021-07-10T23:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,9.0,81,7.3,5.3,-7.3
+2021-07-10-DC-ATL,St Pius HS Field,2021-07-10T19:00:00-04:00,2021-07-10T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-07-10-MIN-IND,Grand Park,2021-07-10T19:00:00-04:00,2021-07-10T23:00Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2021-07-10-PHI-BOS,Hormel Stadium,2021-07-10T19:00:00-04:00,2021-07-10T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,3.7,123,0.5,3.7,-0.5
+2021-07-10-TB-RAL,Durham County Stadium,2021-07-10T18:00:00-04:00,2021-07-10T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,3.6,191,1.0,3.5,1.0
+2021-07-11-MIN-CHI,Langhorst Field,2021-07-11T14:00:00-05:00,2021-07-11T19:00Z,outdoor,outdoor_matched,langhorst,41.89747,-87.9478,90,11.5,44,8.0,8.3,-8.0
+2021-07-16-ATL-PHI,South Philadelphia Super Site,2021-07-16T19:30:00-04:00,2021-07-16T23:30Z,outdoor,outdoor_matched,south_phila,39.91264,-75.16629,10,5.2,211,4.9,1.9,4.9
+2021-07-16-DAL-SEA,Seattle Memorial Stadium,2021-07-16T19:30:00-07:00,2021-07-17T02:30Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,6.4,232,5.1,4.0,5.1
+2021-07-17-ATL-DC,"Carlini Field, Catholic U",2021-07-17T18:00:00-04:00,2021-07-17T22:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,2.3,197,1.5,1.7,1.5
+2021-07-17-AUS-LA,LA Southwest College,2021-07-17T18:00:00-07:00,2021-07-18T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-07-17-DAL-SJ,Oakland Technical High School,2021-07-17T18:30:00-07:00,2021-07-18T01:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-07-17-DET-MIN,Sea Foam Stadium,2021-07-17T18:00:00-05:00,2021-07-17T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,4.8,131,3.1,3.6,3.1
+2021-07-17-IND-MAD,Breese Stevens Field,2021-07-17T18:00:00-05:00,2021-07-17T23:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,5.0,58,4.9,1.1,-4.9
+2021-07-17-RAL-PIT,JC Stone Field,2021-07-17T13:30:00-04:00,2021-07-17T17:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-07-18-AUS-SD,Mission Bay,2021-07-18T13:00:00-07:00,2021-07-18T20:00Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,10.6,276,3.5,10.0,3.5
+2021-07-18-IND-CHI,Langhorst Field,2021-07-18T13:00:00-05:00,2021-07-18T18:00Z,outdoor,outdoor_matched,langhorst,41.89747,-87.9478,90,6.0,68,5.6,2.2,-5.6
+2021-07-23-LA-SEA,Seattle Memorial Stadium,2021-07-23T19:30:00-07:00,2021-07-24T02:30Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,6.7,358,0.2,6.7,0.2
+2021-07-23-SD-DAL,John Paul II High School,2021-07-23T19:30:00-05:00,2021-07-24T00:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-07-24-BOS-TB,Campbell Park,2021-07-24T18:05:00-04:00,2021-07-24T22:05Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-07-24-CHI-MIN,Sea Foam Stadium,2021-07-24T18:00:00-05:00,2021-07-24T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,9.5,313,6.5,6.9,-6.5
+2021-07-24-IND-DET,Grand Rapids Christian HS,2021-07-24T18:00:00-04:00,2021-07-24T22:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,10.3,272,8.1,6.3,8.1
+2021-07-24-LA-SJ,Oakland Technical High School,2021-07-24T18:30:00-07:00,2021-07-25T01:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-07-24-NY-ATL,St Pius HS Field,2021-07-24T19:00:00-04:00,2021-07-24T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-07-24-SD-AUS,Westlake Chaparral Stadium,2021-07-24T19:00:00-05:00,2021-07-25T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,7.9,160,5.1,6.1,5.1
+2021-07-24-TOR-OTT,Ravens Nest-Carleton University,2021-07-24T18:00:00-04:00,2021-07-24T22:00Z,outdoor,outdoor_matched,carleton,45.38861,-75.69417,160,8.5,174,8.2,2.1,-8.2
+2021-07-25-OTT-MTL,Complexe Sportif Claude-Robillard,2021-07-25T13:00:00-04:00,2021-07-25T17:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,11.9,264,10.7,5.2,10.7
+2021-07-30-CHI-MAD,Breese Stevens Field,2021-07-30T19:00:00-05:00,2021-07-31T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,3.6,266,2.7,2.4,2.7
+2021-07-30-PIT-RAL,Durham County Stadium,2021-07-30T19:00:00-04:00,2021-07-30T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,5.7,219,4.0,4.1,4.0
+2021-07-31-IND-MIN,Sea Foam Stadium,2021-07-31T18:00:00-05:00,2021-07-31T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,11.0,342,10.5,3.4,-10.5
+2021-07-31-MAD-DET,Grand Rapids Christian HS,2021-07-31T18:00:00-04:00,2021-07-31T22:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,10.5,269,7.9,6.9,7.9
+2021-07-31-NY-TB,Campbell Park,2021-07-31T18:05:00-04:00,2021-07-31T22:05Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-07-31-PHI-DC,"Carlini Field, Catholic U",2021-07-31T18:00:00-04:00,2021-07-31T22:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,2.9,203,2.2,1.9,2.2
+2021-07-31-PIT-ATL,St Pius HS Field,2021-07-31T19:00:00-04:00,2021-07-31T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-07-31-SEA-SD,Mission Bay,2021-07-31T17:00:00-07:00,2021-08-01T00:00Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,9.5,279,2.6,9.1,2.6
+2021-07-31-SJ-AUS,Westlake Chaparral Stadium,2021-07-31T19:00:00-05:00,2021-08-01T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,5.7,169,4.3,3.7,4.3
+2021-08-01-SEA-LA,LA Southwest College,2021-08-01T13:00:00-07:00,2021-08-01T20:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-08-01-SJ-DAL,John Paul II High School,2021-08-01T13:00:00-05:00,2021-08-01T18:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-08-06-DC-PHI,South Philadelphia Super Site,2021-08-06T19:30:00-04:00,2021-08-06T23:30Z,outdoor,outdoor_matched,south_phila,39.91264,-75.16629,10,6.9,193,6.9,0.4,6.9
+2021-08-06-RAL-BOS,Hormel Stadium,2021-08-06T19:00:00-04:00,2021-08-06T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,7.4,187,6.2,4.0,6.2
+2021-08-07-DAL-AUS,Westlake Chaparral Stadium,2021-08-07T19:00:00-05:00,2021-08-08T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,8.0,153,4.4,6.7,4.4
+2021-08-07-DET-CHI,Langhorst Field,2021-08-07T18:00:00-05:00,2021-08-07T23:00Z,outdoor,outdoor_matched,langhorst,41.89747,-87.9478,90,7.2,182,0.3,7.2,0.3
+2021-08-07-LA-SD,Mission Bay,2021-08-07T17:00:00-07:00,2021-08-08T00:00Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,8.5,233,7.5,4.0,7.5
+2021-08-07-RAL-NY,Joseph F. Fosina Field,2021-08-07T19:00:00-04:00,2021-08-07T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,7.6,175,6.9,3.2,-6.9
+2021-08-07-SJ-SEA,Seattle Memorial Stadium,2021-08-07T17:00:00-07:00,2021-08-08T00:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,11.3,214,6.3,9.4,6.3
+2021-08-07-TB-ATL,St Pius HS Field,2021-08-07T19:00:00-04:00,2021-08-07T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-08-07-TOR-MTL,Complexe Sportif Claude-Robillard,2021-08-07T18:00:00-04:00,2021-08-07T22:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,5.3,292,5.3,0.2,5.3
+2021-08-08-DC-PIT,JC Stone Field,2021-08-08T14:00:00-04:00,2021-08-08T18:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-08-08-MTL-OTT,Ravens Nest-Carleton University,2021-08-08T13:00:00-04:00,2021-08-08T17:00Z,outdoor,outdoor_matched,carleton,45.38861,-75.69417,160,4.0,128,3.4,2.1,-3.4
+2021-08-12-OTT-MTL,Complexe Sportif Claude-Robillard,2021-08-12T19:00:00-04:00,2021-08-12T23:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,9.3,222,3.5,8.6,3.5
+2021-08-13-NY-PHI,South Philadelphia Super Site,2021-08-13T19:00:00-04:00,2021-08-13T23:00Z,outdoor,outdoor_matched,south_phila,39.91264,-75.16629,10,4.8,229,3.7,3.0,3.7
+2021-08-13-PIT-BOS,Hormel Stadium,2021-08-13T19:00:00-04:00,2021-08-13T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,5.2,149,1.7,4.9,1.7
+2021-08-13-SEA-SJ,Laney College Football Field,2021-08-13T18:30:00-07:00,2021-08-14T01:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-08-14-ATL-RAL,Durham County Stadium,2021-08-14T18:00:00-04:00,2021-08-14T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,3.0,216,2.0,2.3,2.0
+2021-08-14-MIN-DET,Grand Rapids Christian HS,2021-08-14T18:00:00-04:00,2021-08-14T22:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,0.9,14,0.4,0.8,0.4
+2021-08-14-MTL-TOR,Varsity Stadium,2021-08-14T18:00:00-04:00,2021-08-14T22:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,8.3,324,7.7,3.0,7.7
+2021-08-14-PIT-NY,Joseph F. Fosina Field,2021-08-14T19:00:00-04:00,2021-08-14T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,6.1,350,5.7,2.1,5.7
+2021-08-14-SD-LA,LA Southwest College,2021-08-14T18:00:00-07:00,2021-08-15T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-08-15-MIN-IND,Westfield HS,2021-08-15T15:00:00-04:00,2021-08-15T19:00Z,outdoor,outdoor_axis_pending,westfield_hs,40.0525804,-86.1313232,,9.6,79,,,
+2021-08-15-OTT-TOR,Varsity Stadium,2021-08-15T13:00:00-04:00,2021-08-15T17:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,7.2,106,3.7,6.2,-3.7
+2021-08-20-BOS-NY,Joseph F. Fosina Field,2021-08-20T19:00:00-04:00,2021-08-20T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,2.1,302,1.9,1.0,1.9
+2021-08-20-SJ-SD,Mission Bay,2021-08-20T19:00:00-07:00,2021-08-21T02:00Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,6.0,270,2.5,5.4,2.5
+2021-08-21-ATL-PIT,JC Stone Field,2021-08-21T18:00:00-04:00,2021-08-21T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-08-21-BOS-PHI,South Philadelphia Super Site,2021-08-21T18:30:00-04:00,2021-08-21T22:30Z,outdoor,outdoor_matched,south_phila,39.91264,-75.16629,10,2.6,55,1.8,1.8,-1.8
+2021-08-21-CHI-DET,South Christian High School,2021-08-21T18:00:00-04:00,2021-08-21T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-08-21-RAL-DC,"Carlini Field, Catholic U",2021-08-21T18:00:00-04:00,2021-08-21T22:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,3.5,72,3.5,0.4,-3.5
+2021-08-21-SJ-LA,LA Southwest College,2021-08-21T18:00:00-07:00,2021-08-22T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-08-21-TOR-MTL,Complexe Sportif Claude-Robillard,2021-08-21T18:00:00-04:00,2021-08-21T22:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,6.7,116,6.7,0.7,-6.7
+2021-08-22-MAD-MIN,Sea Foam Stadium,2021-08-22T13:00:00-05:00,2021-08-22T18:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,10.7,126,6.3,8.7,6.3
+2021-08-22-MTL-OTT,Ravens Nest-Carleton University,2021-08-22T13:00:00-04:00,2021-08-22T17:00Z,outdoor,outdoor_matched,carleton,45.38861,-75.69417,160,1.5,117,1.1,1.0,-1.1
+2021-08-28-DAL-SD,Mission Bay,2021-08-28T18:00:00-07:00,2021-08-29T01:00Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,5.7,239,4.7,3.2,4.7
+2021-08-28-OTT-TOR,Varsity Stadium,2021-08-28T18:00:00-04:00,2021-08-28T22:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,3.6,120,2.5,2.5,-2.5
+2021-08-29-DC-TB,Campbell Park,2021-08-29T14:00:00-04:00,2021-08-29T18:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-08-29-MIN-CHI,De La Salle Institute,2021-08-29T17:00:00-05:00,2021-08-29T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2021-08-29-MTL-TOR,Varsity Stadium,2021-08-29T14:00:00-04:00,2021-08-29T18:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,10.5,207,7.8,7.0,-7.8
+2021-08-29-NY-BOS,Hormel Stadium,2021-08-29T12:00:00-04:00,2021-08-29T16:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,4.1,193,3.7,1.9,3.7
+2022-04-29-ATL-CAR,Durham County Stadium,2022-04-29T19:00:00-04:00,2022-04-29T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,1.8,72,1.8,0.4,-1.8
+2022-04-29-SLC-SD,Mission Bay,2022-04-29T19:00:00-07:00,2022-04-30T02:00Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,5.5,275,1.9,5.2,1.9
+2022-04-30-ATX-DAL,Colleyville Middle School,2022-04-30T19:00:00-05:00,2022-05-01T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-04-30-MTL-TOR,Varsity Stadium,2022-04-30T19:00:00-04:00,2022-04-30T23:00Z,unconfirmed,roof_pending,toronto_varsity,43.66706,-79.39719,165,,,,,
+2022-04-30-NY-DC,"Carlini Field, Catholic U",2022-04-30T19:00:00-04:00,2022-04-30T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,1.9,155,0.0,1.9,0.0
+2022-04-30-PHI-BOS,Hormel Stadium,2022-04-30T19:00:00-04:00,2022-04-30T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,4.6,154,1.9,4.2,1.9
+2022-04-30-PIT-DET,Grand Rapids Christian HS,2022-04-30T19:00:00-04:00,2022-04-30T23:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,15.5,108,14.4,5.8,-14.4
+2022-04-30-SLC-LA,Jack Kemp Stadium,2022-04-30T18:00:00-07:00,2022-05-01T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-04-30-TB-ATL,Silverbacks Park,2022-04-30T19:30:00-04:00,2022-04-30T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,6.8,158,6.3,2.6,6.3
+2022-05-01-PIT-CHI,De La Salle Institute,2022-05-01T14:00:00-05:00,2022-05-01T19:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-05-01-SEA-POR,Providence Park,2022-05-01T16:00:00-07:00,2022-05-01T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-05-06-BOS-OTT,Ravens Nest-Carleton University,2022-05-06T19:00:00-04:00,2022-05-06T23:00Z,outdoor,outdoor_matched,carleton,45.38861,-75.69417,160,6.1,13,5.1,3.3,5.1
+2022-05-07-BOS-MTL,Complexe Sportif Claude-Robillard,2022-05-07T13:00:00-04:00,2022-05-07T17:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,11.8,56,6.9,9.5,-6.9
+2022-05-07-CAR-TB,Gibbs High School,2022-05-07T18:00:00-04:00,2022-05-07T22:00Z,outdoor,outdoor_matched,gibbs,27.76212,-82.67827,90,10.7,277,10.6,1.3,10.6
+2022-05-07-CHI-MIN,Sea Foam Stadium,2022-05-07T18:00:00-05:00,2022-05-07T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,13.4,149,11.5,6.9,11.5
+2022-05-07-COL-SEA,Seattle Memorial Stadium,2022-05-07T17:00:00-07:00,2022-05-08T00:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,11.1,229,8.4,7.3,8.4
+2022-05-07-DET-IND,Grand Park,2022-05-07T19:30:00-04:00,2022-05-07T23:30Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2022-05-07-PHI-NY,Joseph F. Fosina Field,2022-05-07T19:00:00-04:00,2022-05-07T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,13.9,45,3.6,13.4,3.6
+2022-05-07-PIT-MAD,Breese Stevens Field,2022-05-07T18:00:00-05:00,2022-05-07T23:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,8.3,121,2.0,8.1,-2.0
+2022-05-07-SD-OAK,Oakland Technical High School,2022-05-07T18:00:00-07:00,2022-05-08T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-05-08-COL-POR,Providence Park,2022-05-08T16:00:00-07:00,2022-05-08T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-05-13-DAL-ATX,Westlake Chaparral Stadium,2022-05-13T19:00:00-05:00,2022-05-14T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,9.6,155,5.5,7.9,5.5
+2022-05-13-MTL-PHI,South Philadelphia Super Site,2022-05-13T19:00:00-04:00,2022-05-13T23:00Z,outdoor,outdoor_matched,south_phila,39.91264,-75.16629,10,4.2,108,0.6,4.2,0.6
+2022-05-13-SEA-SLC,Zions Bank Stadium,2022-05-13T19:00:00-06:00,2022-05-14T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,5.8,20,5.8,0.0,-5.8
+2022-05-14-LA-SD,Mission Bay,2022-05-14T13:00:00-07:00,2022-05-14T20:00Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,10.0,266,4.8,8.7,4.8
+2022-05-14-MAD-IND,Grand Park,2022-05-14T19:30:00-04:00,2022-05-14T23:30Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2022-05-14-MIN-DAL,Colleyville Middle School,2022-05-14T19:00:00-05:00,2022-05-15T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-05-14-MTL-DC,"Carlini Field, Catholic U",2022-05-14T19:00:00-04:00,2022-05-14T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,2.4,149,0.3,2.4,-0.3
+2022-05-14-NY-BOS,Hormel Stadium,2022-05-14T19:00:00-04:00,2022-05-14T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,10.2,211,10.1,1.6,10.1
+2022-05-14-OTT-TOR,Varsity Stadium,2022-05-14T19:00:00-04:00,2022-05-14T23:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,5.2,113,3.2,4.1,-3.2
+2022-05-14-TB-CAR,Durham County Stadium,2022-05-14T18:00:00-04:00,2022-05-14T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,2.4,211,1.4,1.9,1.4
+2022-05-20-ATX-CAR,Durham County Stadium,2022-05-20T19:00:00-04:00,2022-05-20T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,7.7,207,4.1,6.5,4.1
+2022-05-20-PHI-MTL,Complexe Sportif Claude-Robillard,2022-05-20T20:00:00-04:00,2022-05-21T00:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,11.4,160,7.3,8.7,-7.3
+2022-05-20-TOR-BOS,Hormel Stadium,2022-05-20T19:00:00-04:00,2022-05-20T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,10.4,136,1.1,10.3,1.1
+2022-05-21-ATX-ATL,Silverbacks Park,2022-05-21T19:30:00-04:00,2022-05-21T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,6.1,183,6.1,0.4,6.1
+2022-05-21-IND-PIT,JC Stone Field,2022-05-21T18:00:00-04:00,2022-05-21T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-05-21-MAD-DET,Grand Rapids Christian HS,2022-05-21T19:00:00-04:00,2022-05-21T23:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,1.8,317,1.8,0.2,1.8
+2022-05-21-PHI-OTT,Ravens Nest-Carleton University,2022-05-21T19:00:00-04:00,2022-05-21T23:00Z,outdoor,outdoor_matched,carleton,45.38861,-75.69417,160,5.9,268,1.8,5.6,1.8
+2022-05-21-POR-OAK,Oakland Technical High School,2022-05-21T18:00:00-07:00,2022-05-22T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-05-21-SEA-SD,Mission Bay,2022-05-21T15:00:00-07:00,2022-05-21T22:00Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,9.9,209,9.9,0.7,9.9
+2022-05-21-TOR-NY,Joseph F. Fosina Field,2022-05-21T19:00:00-04:00,2022-05-21T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,5.5,167,5.3,1.6,-5.3
+2022-05-22-SEA-LA,Jack Kemp Stadium,2022-05-22T13:00:00-07:00,2022-05-22T20:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-05-27-NY-MTL,"Parc Sylvie Daigle, Sherbooke",2022-05-27T19:00:00-04:00,2022-05-27T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-05-28-DC-TOR,Varsity Stadium,2022-05-28T19:00:00-04:00,2022-05-28T23:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,3.3,225,1.6,2.9,-1.6
+2022-05-28-IND-DET,Grand Rapids Christian HS,2022-05-28T19:00:00-04:00,2022-05-28T23:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,3.3,239,1.1,3.1,1.1
+2022-05-28-MIN-MAD,Breese Stevens Field,2022-05-28T19:00:00-05:00,2022-05-29T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,10.7,167,5.7,9.1,5.7
+2022-05-28-NY-OTT,Ravens Nest-Carleton University,2022-05-28T19:00:00-04:00,2022-05-28T23:00Z,outdoor,outdoor_matched,carleton,45.38861,-75.69417,160,3.8,273,1.5,3.5,1.5
+2022-05-28-PIT-TB,Gibbs High School,2022-05-28T19:00:00-04:00,2022-05-28T23:00Z,outdoor,outdoor_matched,gibbs,27.76212,-82.67827,90,10.5,302,8.9,5.6,8.9
+2022-05-28-POR-SEA,Seattle Memorial Stadium,2022-05-28T17:00:00-07:00,2022-05-29T00:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,8.0,344,2.2,7.7,2.2
+2022-05-28-SLC-COL,Peter Barton Lacrosse Stadium at Denver University,2022-05-28T19:00:00-06:00,2022-05-29T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-06-01-MTL-OTT,Ravens Nest-Carleton University,2022-06-01T20:00:00-04:00,2022-06-02T00:00Z,outdoor,outdoor_matched,carleton,45.38861,-75.69417,160,3.8,137,3.5,1.5,-3.5
+2022-06-03-BOS-DC,"Carlini Field, Catholic U",2022-06-03T19:00:00-04:00,2022-06-03T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,4.8,323,1.0,4.7,1.0
+2022-06-03-CAR-DAL,Colleyville Middle School,2022-06-03T19:00:00-05:00,2022-06-04T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-06-03-MAD-PIT,F.N.B. Stadium,2022-06-03T19:00:00-04:00,2022-06-03T23:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,4.2,288,4.1,0.9,4.1
+2022-06-03-OAK-SLC,Zions Bank Stadium,2022-06-03T19:00:00-06:00,2022-06-04T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,6.0,13,6.0,0.7,-6.0
+2022-06-04-ATL-TB,Gibbs High School,2022-06-04T18:00:00-04:00,2022-06-04T22:00Z,outdoor,outdoor_matched,gibbs,27.76212,-82.67827,90,9.2,30,4.6,8.0,-4.6
+2022-06-04-BOS-PHI,South Philadelphia Super Site,2022-06-04T18:00:00-04:00,2022-06-04T22:00Z,outdoor,outdoor_matched,south_phila,39.91264,-75.16629,10,5.6,296,1.5,5.4,-1.5
+2022-06-04-CAR-ATX,Westlake Chaparral Stadium,2022-06-04T19:00:00-05:00,2022-06-05T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,4.7,140,1.6,4.4,1.6
+2022-06-04-CHI-DET,Grand Rapids Christian HS,2022-06-04T19:00:00-04:00,2022-06-04T23:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,4.7,258,2.9,3.7,2.9
+2022-06-04-IND-MIN,Sea Foam Stadium,2022-06-04T18:00:00-05:00,2022-06-04T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,7.0,187,6.9,0.9,6.9
+2022-06-04-LA-POR,Providence Park,2022-06-04T18:00:00-07:00,2022-06-05T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-06-04-NY-TOR,Varsity Stadium,2022-06-04T19:00:00-04:00,2022-06-04T23:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,9.4,305,7.2,6.0,7.2
+2022-06-04-OAK-COL,Peter Barton Lacrosse Stadium at Denver University,2022-06-04T19:00:00-06:00,2022-06-05T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-06-05-LA-SEA,Seattle Memorial Stadium,2022-06-05T11:00:00-07:00,2022-06-05T18:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,12.7,213,6.9,10.7,6.9
+2022-06-10-COL-SLC,Zions Bank Stadium,2022-06-10T19:00:00-06:00,2022-06-11T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,5.7,18,5.7,0.2,-5.7
+2022-06-10-DC-NY,Joseph F. Fosina Field,2022-06-10T19:00:00-04:00,2022-06-10T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,3.1,294,2.5,1.8,2.5
+2022-06-10-MAD-CHI,De La Salle Institute,2022-06-10T18:30:00-05:00,2022-06-10T23:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-06-10-POR-LA,Waller Stadium Mira Costa High School,2022-06-10T19:30:00-07:00,2022-06-11T02:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-06-11-COL-OAK,Oakland Technical High School,2022-06-11T18:00:00-07:00,2022-06-12T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-06-11-DAL-CAR,Durham County Stadium,2022-06-11T18:00:00-04:00,2022-06-11T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,4.1,141,2.3,3.4,-2.3
+2022-06-11-DET-IND,Grand Park,2022-06-11T19:30:00-04:00,2022-06-11T23:30Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2022-06-11-PIT-MIN,Sea Foam Stadium,2022-06-11T18:00:00-05:00,2022-06-11T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,5.5,55,3.2,4.5,-3.2
+2022-06-11-POR-SD,Mission Bay,2022-06-11T17:00:00-07:00,2022-06-12T00:00Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,7.4,252,5.0,5.4,5.0
+2022-06-11-TB-ATL,Silverbacks Park,2022-06-11T15:00:00-04:00,2022-06-11T19:00Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,3.2,262,0.4,3.2,0.4
+2022-06-11-TOR-MTL,Complexe Sportif Claude-Robillard,2022-06-11T18:30:00-04:00,2022-06-11T22:30Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,6.1,240,3.9,4.6,3.9
+2022-06-17-ATX-CHI,De La Salle Institute,2022-06-17T18:30:00-05:00,2022-06-17T23:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-06-17-CAR-ATL,Silverbacks Park,2022-06-17T19:30:00-04:00,2022-06-17T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,5.6,310,3.6,4.3,-3.6
+2022-06-17-OTT-BOS,Hormel Stadium,2022-06-17T19:00:00-04:00,2022-06-17T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,10.8,264,7.8,7.5,7.8
+2022-06-17-SEA-OAK,Fremont High School,2022-06-17T19:00:00-07:00,2022-06-18T02:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,11.3,264,9.1,6.6,9.1
+2022-06-17-TOR-PHI,South Philadelphia Super Site,2022-06-17T19:00:00-04:00,2022-06-17T23:00Z,outdoor,outdoor_matched,south_phila,39.91264,-75.16629,10,10.1,304,4.1,9.2,-4.1
+2022-06-18-ATX-MAD,Breese Stevens Field,2022-06-18T18:00:00-05:00,2022-06-18T23:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,5.3,90,3.7,3.7,-3.7
+2022-06-18-OTT-NY,Joseph F. Fosina Field,2022-06-18T19:00:00-04:00,2022-06-18T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,14.6,326,14.6,1.0,14.6
+2022-06-18-SD-LA,Jack Kemp Stadium,2022-06-18T18:00:00-07:00,2022-06-19T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-06-18-SEA-COL,Peter Barton Lacrosse Stadium at Denver University,2022-06-18T16:00:00-06:00,2022-06-18T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-06-18-TOR-DC,"Carlini Field, Catholic U",2022-06-18T19:00:00-04:00,2022-06-18T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,11.2,319,3.1,10.8,3.1
+2022-06-24-SD-SLC,Zions Bank Stadium,2022-06-24T19:00:00-06:00,2022-06-25T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,5.5,347,4.6,3.0,-4.6
+2022-06-25-BOS-TOR,Varsity Stadium,2022-06-25T19:00:00-04:00,2022-06-25T23:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,7.0,116,4.6,5.3,-4.6
+2022-06-25-CAR-TB,Gibbs High School,2022-06-25T18:00:00-04:00,2022-06-25T22:00Z,outdoor,outdoor_matched,gibbs,27.76212,-82.67827,90,8.6,314,6.2,6.0,6.2
+2022-06-25-CHI-IND,Grand Park,2022-06-25T19:30:00-04:00,2022-06-25T23:30Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2022-06-25-DAL-ATX,Westlake Chaparral Stadium,2022-06-25T19:00:00-05:00,2022-06-26T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,8.7,143,3.4,8.0,3.4
+2022-06-25-MAD-MIN,Sea Foam Stadium,2022-06-25T18:00:00-05:00,2022-06-25T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,13.0,299,6.3,11.4,-6.3
+2022-06-25-OAK-SEA,Seattle Memorial Stadium,2022-06-25T17:00:00-07:00,2022-06-26T00:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,9.3,350,1.6,9.2,1.6
+2022-06-25-SD-COL,Peter Barton Lacrosse Stadium at Denver University,2022-06-25T19:00:00-06:00,2022-06-26T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-06-26-OAK-POR,Providence Park,2022-06-26T16:00:00-07:00,2022-06-26T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-01-MIN-CHI,De La Salle Institute,2022-07-01T18:30:00-05:00,2022-07-01T23:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-01-MTL-NY,Joseph F. Fosina Field,2022-07-01T19:00:00-04:00,2022-07-01T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,8.5,208,4.5,7.2,-4.5
+2022-07-02-ATL-CAR,Durham County Stadium,2022-07-02T19:00:00-04:00,2022-07-02T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,4.9,133,3.3,3.6,-3.3
+2022-07-02-ATX-DAL,Colleyville Middle School,2022-07-02T19:00:00-05:00,2022-07-03T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-02-DC-PHI,South Philadelphia Super Site,2022-07-02T18:00:00-04:00,2022-07-02T22:00Z,outdoor,outdoor_matched,south_phila,39.91264,-75.16629,10,4.5,263,1.3,4.3,1.3
+2022-07-02-LA-COL,Peter Barton Lacrosse Stadium at Denver University,2022-07-02T19:00:00-06:00,2022-07-03T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-02-MIN-DET,Grand Rapids Christian HS,2022-07-02T15:30:00-04:00,2022-07-02T19:30Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,8.3,293,7.9,2.4,7.9
+2022-07-02-MTL-BOS,Hormel Stadium,2022-07-02T19:00:00-04:00,2022-07-02T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,9.9,221,9.9,0.2,9.9
+2022-07-02-PIT-IND,Grand Park,2022-07-02T19:30:00-04:00,2022-07-02T23:30Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2022-07-02-TOR-OTT,Ravens Nest-Carleton University,2022-07-02T19:00:00-04:00,2022-07-02T23:00Z,outdoor,outdoor_matched,carleton,45.38861,-75.69417,160,8.3,258,1.2,8.2,1.2
+2022-07-07-OTT-MTL,Complexe Sportif Claude-Robillard,2022-07-07T19:00:00-04:00,2022-07-07T23:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,5.1,269,4.8,1.8,4.8
+2022-07-08-ATL-DAL,Colleyville Middle School,2022-07-08T19:00:00-05:00,2022-07-09T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-08-PHI-DC,"Carlini Field, Catholic U",2022-07-08T19:00:00-04:00,2022-07-08T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,0.6,127,0.3,0.5,-0.3
+2022-07-08-SLC-SEA,Seattle Memorial Stadium,2022-07-08T19:00:00-07:00,2022-07-09T02:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,1.0,0,0.0,1.0,0.0
+2022-07-09-ATL-ATX,Westlake Chaparral Stadium,2022-07-09T19:00:00-05:00,2022-07-10T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,5.5,121,0.1,5.5,0.1
+2022-07-09-BOS-NY,Joseph F. Fosina Field,2022-07-09T19:00:00-04:00,2022-07-09T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,2.1,25,1.2,1.7,1.2
+2022-07-09-DET-PIT,JC Stone Field,2022-07-09T18:00:00-04:00,2022-07-09T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-09-IND-CHI,De La Salle Institute,2022-07-09T18:00:00-05:00,2022-07-09T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-09-SLC-POR,Providence Park,2022-07-09T18:30:00-07:00,2022-07-10T01:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-09-TB-CAR,Durham County Stadium,2022-07-09T18:00:00-04:00,2022-07-09T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,5.0,346,0.8,4.9,0.8
+2022-07-10-MIN-MAD,Breese Stevens Field,2022-07-10T17:00:00-05:00,2022-07-10T22:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,5.5,194,4.7,2.8,4.7
+2022-07-15-COL-SD,Mission Bay,2022-07-15T19:00:00-07:00,2022-07-16T02:00Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,6.4,251,4.4,4.6,4.4
+2022-07-15-DC-MTL,Complexe Sportif Claude-Robillard,2022-07-15T19:00:00-04:00,2022-07-15T23:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,4.1,248,3.0,2.7,3.0
+2022-07-15-IND-MAD,Breese Stevens Field,2022-07-15T19:00:00-05:00,2022-07-16T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,4.2,117,1.3,4.0,-1.3
+2022-07-16-ATL-TB,Gibbs High School,2022-07-16T18:00:00-04:00,2022-07-16T22:00Z,outdoor,outdoor_matched,gibbs,27.76212,-82.67827,90,3.2,27,1.5,2.9,-1.5
+2022-07-16-CAR-PIT,JC Stone Field,2022-07-16T18:00:00-04:00,2022-07-16T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-16-CHI-MIN,Sea Foam Stadium,2022-07-16T18:00:00-05:00,2022-07-16T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,5.3,175,5.3,0.5,5.3
+2022-07-16-COL-LA,Jack Kemp Stadium,2022-07-16T18:00:00-07:00,2022-07-17T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-16-DAL-ATX,Westlake Chaparral Stadium,2022-07-16T19:00:00-05:00,2022-07-17T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,8.9,175,7.3,5.1,7.3
+2022-07-16-DC-OTT,Ravens Nest-Carleton University,2022-07-16T19:00:00-04:00,2022-07-16T23:00Z,outdoor,outdoor_matched,carleton,45.38861,-75.69417,160,2.8,182,2.6,1.0,-2.6
+2022-07-16-MAD-DET,Grand Rapids Christian HS,2022-07-16T19:00:00-04:00,2022-07-16T23:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,4.9,93,3.9,2.9,-3.9
+2022-07-16-PHI-TOR,Varsity Stadium,2022-07-16T19:00:00-04:00,2022-07-16T23:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,8.1,133,6.9,4.3,-6.9
+2022-07-16-SLC-OAK,Fremont High School,2022-07-16T17:00:00-07:00,2022-07-17T00:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,8.5,258,6.3,5.7,6.3
+2022-07-22-DAL-ATL,Silverbacks Park,2022-07-22T19:30:00-04:00,2022-07-22T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,5.9,211,5.1,3.1,5.1
+2022-07-22-LA-SLC,Zions Bank Stadium,2022-07-22T19:00:00-06:00,2022-07-23T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,4.5,3,4.3,1.3,-4.3
+2022-07-22-NY-PHI,South Philadelphia Super Site,2022-07-22T19:00:00-04:00,2022-07-22T23:00Z,outdoor,outdoor_matched,south_phila,39.91264,-75.16629,10,6.7,220,5.8,3.3,5.8
+2022-07-23-CHI-PIT,JC Stone Field,2022-07-23T18:00:00-04:00,2022-07-23T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-23-DAL-TB,Gibbs High School,2022-07-23T18:00:00-04:00,2022-07-23T22:00Z,outdoor,outdoor_matched,gibbs,27.76212,-82.67827,90,7.8,210,3.9,6.8,3.9
+2022-07-23-DC-BOS,Hormel Stadium,2022-07-23T13:00:00-04:00,2022-07-23T17:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,3.6,200,3.4,1.2,3.4
+2022-07-23-LA-OAK,Fremont High School,2022-07-23T17:00:00-07:00,2022-07-24T00:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,8.4,243,4.6,7.0,4.6
+2022-07-23-MIN-IND,Carroll Stadium,2022-07-23T14:00:00-04:00,2022-07-23T18:00Z,outdoor,outdoor_matched,carroll,39.771146,-86.17788,90,6.7,131,5.1,4.4,-5.1
+2022-07-23-SD-SEA,Interbay Stadium,2022-07-23T17:00:00-07:00,2022-07-24T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-24-SD-POR,Providence Park,2022-07-24T16:15:00-07:00,2022-07-24T23:15Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-29-CHI-MAD,Breese Stevens Field,2022-07-29T19:00:00-05:00,2022-07-30T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,5.5,316,0.1,5.5,-0.1
+2022-07-29-OAK-LA,Jack Kemp Stadium,2022-07-29T19:30:00-07:00,2022-07-30T02:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-29-OTT-DC,"Carlini Field, Catholic U",2022-07-29T19:00:00-04:00,2022-07-29T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,4.9,359,2.0,4.5,-2.0
+2022-07-29-POR-SLC,Zions Bank Stadium,2022-07-29T19:00:00-06:00,2022-07-30T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,3.4,131,1.2,3.2,1.2
+2022-07-29-TB-ATX,Westlake Chaparral Stadium,2022-07-29T19:00:00-05:00,2022-07-30T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,14.2,144,5.8,13.0,5.8
+2022-07-30-DET-CHI,De La Salle Institute,2022-07-30T18:00:00-05:00,2022-07-30T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-30-IND-ATL,Silverbacks Park,2022-07-30T19:30:00-04:00,2022-07-30T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,1.8,270,0.0,1.8,0.0
+2022-07-30-OAK-SD,Mission Bay,2022-07-30T18:00:00-07:00,2022-07-31T01:00Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,8.6,228,7.9,3.4,7.9
+2022-07-30-OTT-PHI,South Philadelphia Super Site,2022-07-30T18:00:00-04:00,2022-07-30T22:00Z,outdoor,outdoor_matched,south_phila,39.91264,-75.16629,10,6.2,296,1.7,6.0,-1.7
+2022-07-30-POR-COL,Peter Barton Lacrosse Stadium at Denver University,2022-07-30T19:00:00-06:00,2022-07-31T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2022-07-30-TB-DAL,Colleyville Middle School,2022-07-30T19:00:00-05:00,2022-07-31T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-04-28-SEA-SLC,Zions Bank Stadium,2023-04-28T20:00:00-06:00,2023-04-29T02:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,2.7,66,1.9,1.9,-1.9
+2023-04-29-ATX-HTX,AVEVA Stadium,2023-04-29T19:00:00-05:00,2023-04-30T00:00Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,10.5,333,9.4,4.8,-9.4
+2023-04-29-DC-CAR,Durham County Stadium,2023-04-29T18:00:00-04:00,2023-04-29T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,3.2,214,2.0,2.5,2.0
+2023-04-29-IND-ATL,Silverbacks Park,2023-04-29T19:30:00-04:00,2023-04-29T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,0.9,30,0.8,0.4,-0.8
+2023-04-29-MAD-PIT,F.N.B. Stadium,2023-04-29T18:00:00-04:00,2023-04-29T22:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,4.7,211,0.1,4.7,0.1
+2023-04-29-PHI-NY,Joseph F. Fosina Field,2023-04-29T19:00:00-04:00,2023-04-29T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,11.1,75,2.9,10.7,-2.9
+2023-04-29-SEA-OAK,Fremont High School,2023-04-29T14:00:00-07:00,2023-04-29T21:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,8.8,255,6.2,6.2,6.2
+2023-05-05-CAR-ATL,Silverbacks Park,2023-05-05T20:00:00-04:00,2023-05-06T00:00Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,5.9,97,0.7,5.9,0.7
+2023-05-05-COL-SD,Mira Mesa HS,2023-05-05T19:00:00-07:00,2023-05-06T02:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-05-05-SLC-POR,Kiggins Bowl,2023-05-05T20:00:00-07:00,2023-05-06T03:00Z,outdoor,outdoor_matched,kiggins,45.653,-122.6651,130,1.2,338,1.1,0.6,1.1
+2023-05-05-TOR-NY,Joseph F. Fosina Field,2023-05-05T19:00:00-04:00,2023-05-05T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,1.7,157,1.7,0.2,-1.7
+2023-05-06-COL-LA,LA Southwest College,2023-05-06T18:00:00-07:00,2023-05-07T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-05-06-DAL-ATX,The Pitch,2023-05-06T19:00:00-05:00,2023-05-07T00:00Z,outdoor,outdoor_matched,parmer,30.40696,-97.65198,0,11.7,151,10.2,5.7,10.2
+2023-05-06-MIN-IND,Grand Park,2023-05-06T19:00:00-04:00,2023-05-06T23:00Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2023-05-06-SLC-SEA,Seattle Memorial Stadium,2023-05-06T15:00:00-07:00,2023-05-06T22:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,3.8,234,3.1,2.2,3.1
+2023-05-06-TOR-BOS,Hormel Stadium,2023-05-06T17:00:00-04:00,2023-05-06T21:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,8.6,298,1.8,8.4,1.8
+2023-05-07-PHI-DC,"Carlini Field, Catholic U",2023-05-07T17:00:00-04:00,2023-05-07T21:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,5.4,228,5.2,1.6,5.2
+2023-05-12-ATX-ATL,Silverbacks Park,2023-05-12T20:00:00-04:00,2023-05-13T00:00Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,3.1,210,2.7,1.6,2.7
+2023-05-12-POR-LA,LA Southwest College,2023-05-12T19:30:00-07:00,2023-05-13T02:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-05-13-ATX-CAR,Durham County Stadium,2023-05-13T18:00:00-04:00,2023-05-13T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,6.9,216,4.5,5.2,4.5
+2023-05-13-HTX-DAL,Ranger Stadium,2023-05-13T18:00:00-05:00,2023-05-13T23:00Z,outdoor,outdoor_matched,jesuit_dallas,32.9163,-96.82027,0,4.0,232,2.5,3.2,2.5
+2023-05-13-IND-CHI,De La Salle Institute,2023-05-13T18:30:00-05:00,2023-05-13T23:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-05-13-MTL-TOR,Varsity Stadium,2023-05-13T16:00:00-04:00,2023-05-13T20:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,1.9,339,1.9,0.2,1.9
+2023-05-13-NY-DC,"Carlini Field, Catholic U",2023-05-13T19:30:00-04:00,2023-05-13T23:30Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,3.6,328,0.4,3.6,0.4
+2023-05-13-PHI-BOS,Hormel Stadium,2023-05-13T13:00:00-04:00,2023-05-13T17:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,4.2,295,1.1,4.1,1.1
+2023-05-13-PIT-DET,Grand Rapids Christian HS,2023-05-13T17:00:00-04:00,2023-05-13T21:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,5.7,72,3.0,4.8,-3.0
+2023-05-13-POR-SD,Mission Bay,2023-05-13T18:15:00-07:00,2023-05-14T01:15Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,6.9,211,6.9,0.8,6.9
+2023-05-13-SEA-COL,Colorado School of Mines,2023-05-13T18:30:00-06:00,2023-05-14T00:30Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,5.7,53,5.5,1.7,-5.5
+2023-05-13-SLC-OAK,Fremont High School,2023-05-13T17:00:00-07:00,2023-05-14T00:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,8.7,288,8.5,1.8,8.5
+2023-05-19-LA-SLC,Zions Bank Stadium,2023-05-19T19:00:00-06:00,2023-05-20T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,7.3,342,5.8,4.5,-5.8
+2023-05-19-OAK-POR,Kiggins Bowl,2023-05-19T19:30:00-07:00,2023-05-20T02:30Z,outdoor,outdoor_matched,kiggins,45.653,-122.6651,130,7.6,309,7.6,0.1,7.6
+2023-05-19-SD-HTX,AVEVA Stadium,2023-05-19T20:00:00-05:00,2023-05-20T01:00Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,6.8,163,6.5,2.0,6.5
+2023-05-20-BOS-MTL,Complexe Sportif Claude-Robillard,2023-05-20T12:00:00-04:00,2023-05-20T16:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,10.3,141,8.8,5.3,-8.8
+2023-05-20-DC-TOR,Varsity Stadium,2023-05-20T18:00:00-04:00,2023-05-20T22:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,13.4,269,3.2,13.0,3.2
+2023-05-20-LA-COL,Colorado School of Mines,2023-05-20T18:00:00-06:00,2023-05-21T00:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,4.3,279,3.8,2.1,3.8
+2023-05-20-MAD-IND,Grand Park,2023-05-20T19:00:00-04:00,2023-05-20T23:00Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2023-05-20-NY-PHI,James Ramp Complex,2023-05-20T19:00:00-04:00,2023-05-20T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-05-20-OAK-SEA,Seattle Memorial Stadium,2023-05-20T17:00:00-07:00,2023-05-21T00:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,2.5,315,1.8,1.8,1.8
+2023-05-20-PIT-MIN,Sea Foam Stadium,2023-05-20T18:00:00-05:00,2023-05-20T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,8.1,254,2.2,7.8,2.2
+2023-05-20-SD-ATX,Westlake Chaparral Stadium,2023-05-20T19:00:00-05:00,2023-05-21T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,4.2,36,4.2,0.4,-4.2
+2023-05-21-ATL-CAR,Durham County Stadium,2023-05-21T13:00:00-04:00,2023-05-21T17:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,6.1,54,5.2,3.1,-5.2
+2023-05-26-HTX-CAR,Durham County Stadium,2023-05-26T19:00:00-04:00,2023-05-26T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,9.7,61,8.9,3.9,-8.9
+2023-05-27-CHI-MAD,Breese Stevens Field,2023-05-27T18:00:00-05:00,2023-05-27T23:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,6.9,115,2.4,6.5,-2.4
+2023-05-27-HTX-ATL,Silverbacks Park,2023-05-27T19:30:00-04:00,2023-05-27T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,11.4,95,1.0,11.4,1.0
+2023-05-27-MIN-DET,Grand Rapids Christian HS,2023-05-27T17:00:00-04:00,2023-05-27T21:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,5.0,111,4.7,1.6,-4.7
+2023-05-27-PHI-PIT,F.N.B. Stadium,2023-05-27T18:00:00-04:00,2023-05-27T22:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,5.7,79,4.3,3.7,-4.3
+2023-05-27-TOR-MTL,Complexe Sportif Claude-Robillard,2023-05-27T13:00:00-04:00,2023-05-27T17:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,10.6,242,7.1,7.9,7.1
+2023-05-28-ATX-DAL,Ranger Stadium,2023-05-28T15:00:00-05:00,2023-05-28T20:00Z,outdoor,outdoor_matched,jesuit_dallas,32.9163,-96.82027,0,7.3,140,5.6,4.7,5.6
+2023-05-28-MIN-CHI,De La Salle Institute,2023-05-28T16:00:00-05:00,2023-05-28T21:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-06-02-CAR-DC,"Carlini Field, Catholic U",2023-06-02T19:00:00-04:00,2023-06-02T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,2.4,56,2.4,0.4,-2.4
+2023-06-02-HTX-ATX,Westwood,2023-06-02T19:00:00-05:00,2023-06-03T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-06-02-NY-BOS,Hormel Stadium,2023-06-02T19:00:00-04:00,2023-06-02T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,9.4,33,9.3,1.1,-9.3
+2023-06-02-SEA-POR,Kiggins Bowl,2023-06-02T19:30:00-07:00,2023-06-03T02:30Z,outdoor,outdoor_matched,kiggins,45.653,-122.6651,130,7.5,318,7.5,1.0,7.5
+2023-06-03-CAR-PHI,James Ramp Complex,2023-06-03T19:00:00-04:00,2023-06-03T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-06-03-CHI-MIN,Sea Foam Stadium,2023-06-03T18:00:00-05:00,2023-06-03T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,6.5,98,0.9,6.4,0.9
+2023-06-03-DAL-HTX,AVEVA Stadium,2023-06-03T19:00:00-05:00,2023-06-04T00:00Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,5.7,206,5.1,2.5,5.1
+2023-06-03-IND-DET,Davenport University,2023-06-03T15:00:00-04:00,2023-06-03T19:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-06-03-LA-SD,Mission Bay,2023-06-03T18:15:00-07:00,2023-06-04T01:15Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,9.0,260,5.2,7.3,5.2
+2023-06-03-NY-MTL,Complexe Sportif Claude-Robillard,2023-06-03T18:00:00-04:00,2023-06-03T22:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,12.0,53,6.5,10.1,-6.5
+2023-06-03-OAK-SLC,Zions Bank Stadium,2023-06-03T19:00:00-06:00,2023-06-04T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,1.9,234,1.6,1.1,1.6
+2023-06-04-OAK-COL,Colorado School of Mines,2023-06-04T17:00:00-06:00,2023-06-04T23:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,3.6,47,3.3,1.4,-3.3
+2023-06-04-PIT-MAD,Breese Stevens Field,2023-06-04T17:00:00-05:00,2023-06-04T22:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,7.8,77,6.6,4.1,-6.6
+2023-06-09-ATL-BOS,Hormel Stadium,2023-06-09T19:00:00-04:00,2023-06-09T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,2.1,108,0.8,1.9,-0.8
+2023-06-09-CAR-DAL,Ranger Stadium,2023-06-09T19:00:00-05:00,2023-06-10T00:00Z,outdoor,outdoor_matched,jesuit_dallas,32.9163,-96.82027,0,3.2,188,3.2,0.4,3.2
+2023-06-09-LA-POR,Kiggins Bowl,2023-06-09T19:30:00-07:00,2023-06-10T02:30Z,outdoor,outdoor_matched,kiggins,45.653,-122.6651,130,4.6,323,4.5,1.0,4.5
+2023-06-09-SLC-COL,Colorado School of Mines,2023-06-09T18:30:00-06:00,2023-06-10T00:30Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,5.1,44,4.6,2.2,-4.6
+2023-06-10-ATL-NY,Joseph F. Fosina Field,2023-06-10T19:00:00-04:00,2023-06-10T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,2.3,349,2.2,0.7,2.2
+2023-06-10-CAR-ATX,The Pitch,2023-06-10T19:00:00-05:00,2023-06-11T00:00Z,outdoor,outdoor_matched,parmer,30.40696,-97.65198,0,9.4,184,9.4,0.7,9.4
+2023-06-10-CHI-IND,Grand Park,2023-06-10T19:00:00-04:00,2023-06-10T23:00Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2023-06-10-LA-SEA,Seattle Memorial Stadium,2023-06-10T18:00:00-07:00,2023-06-11T01:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,0.5,117,0.4,0.2,-0.4
+2023-06-10-MAD-MIN,Sea Foam Stadium,2023-06-10T18:00:00-05:00,2023-06-10T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,13.2,50,8.5,10.1,-8.5
+2023-06-10-PHI-TOR,Varsity Stadium,2023-06-10T18:00:00-04:00,2023-06-10T22:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,2.9,176,2.8,0.6,-2.8
+2023-06-10-SD-OAK,Fremont High School,2023-06-10T17:00:00-07:00,2023-06-11T00:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,8.9,245,5.1,7.3,5.1
+2023-06-11-BOS-MTL,Complexe Sportif Claude-Robillard,2023-06-11T13:00:00-04:00,2023-06-11T17:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,1.3,149,1.0,0.8,-1.0
+2023-06-11-DET-PIT,F.N.B. Stadium,2023-06-11T14:00:00-04:00,2023-06-11T18:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,8.7,183,3.9,7.8,-3.9
+2023-06-16-BOS-NY,Joseph F. Fosina Field,2023-06-16T19:00:00-04:00,2023-06-16T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,2.9,141,2.9,0.5,-2.9
+2023-06-16-COL-SLC,Zions Bank Stadium,2023-06-16T19:30:00-06:00,2023-06-17T01:30Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,3.6,4,3.4,1.0,-3.4
+2023-06-16-MTL-DC,"Carlini Field, Catholic U",2023-06-16T19:00:00-04:00,2023-06-16T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,4.6,14,2.9,3.6,-2.9
+2023-06-17-ATX-HTX,AVEVA Stadium,2023-06-17T20:00:00-05:00,2023-06-18T01:00Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,8.5,177,8.5,0.4,8.5
+2023-06-17-COL-OAK,Fremont High School,2023-06-17T17:00:00-07:00,2023-06-18T00:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,9.8,253,6.7,7.2,6.7
+2023-06-17-DAL-ATL,Silverbacks Park,2023-06-17T19:30:00-04:00,2023-06-17T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,4.8,355,4.8,0.4,-4.8
+2023-06-17-DET-IND,Grand Park,2023-06-17T19:00:00-04:00,2023-06-17T23:00Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2023-06-17-MIN-MAD,Breese Stevens Field,2023-06-17T18:00:00-05:00,2023-06-17T23:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,6.0,167,3.2,5.1,3.2
+2023-06-17-MTL-PHI,James Ramp Complex,2023-06-17T19:00:00-04:00,2023-06-17T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-06-17-PIT-TOR,Varsity Stadium,2023-06-17T18:00:00-04:00,2023-06-17T22:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,11.5,343,11.5,0.4,11.5
+2023-06-17-POR-CHI,De La Salle Institute,2023-06-17T18:30:00-05:00,2023-06-17T23:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-06-17-SEA-SD,Mission Bay,2023-06-17T18:15:00-07:00,2023-06-18T01:15Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,8.1,275,2.7,7.6,2.7
+2023-06-18-SEA-LA,Jack Kemp Stadium,2023-06-18T13:00:00-07:00,2023-06-18T20:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-06-23-ATL-HTX,AVEVA Stadium,2023-06-23T20:00:00-05:00,2023-06-24T01:00Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,8.5,135,6.0,6.0,6.0
+2023-06-23-DC-MTL,Complexe Sportif Claude-Robillard,2023-06-23T17:00:00-04:00,2023-06-23T21:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,1.8,194,0.2,1.8,-0.2
+2023-06-23-DET-CHI,De La Salle Institute,2023-06-23T19:00:00-05:00,2023-06-24T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-06-23-IND-MAD,Breese Stevens Field,2023-06-23T19:00:00-05:00,2023-06-24T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,2.2,156,0.8,2.1,0.8
+2023-06-24-ATL-DAL,Ranger Stadium,2023-06-24T18:00:00-05:00,2023-06-24T23:00Z,outdoor,outdoor_matched,jesuit_dallas,32.9163,-96.82027,0,12.3,164,11.8,3.4,11.8
+2023-06-24-CHI-DET,Davenport University,2023-06-24T15:00:00-04:00,2023-06-24T19:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-06-24-DC-BOS,Hormel Stadium,2023-06-24T17:00:00-04:00,2023-06-24T21:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,7.8,183,6.2,4.7,6.2
+2023-06-24-MIN-COL,Colorado School of Mines,2023-06-24T18:00:00-06:00,2023-06-25T00:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,3.6,43,3.2,1.6,-3.2
+2023-06-24-SD-LA,Jack Kemp Stadium,2023-06-24T12:00:00-07:00,2023-06-24T19:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-06-25-MTL-TOR,Varsity Stadium,2023-06-25T14:00:00-04:00,2023-06-25T18:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,8.5,145,8.0,2.9,-8.0
+2023-06-30-COL-POR,Kiggins Bowl,2023-06-30T19:30:00-07:00,2023-07-01T02:30Z,outdoor,outdoor_matched,kiggins,45.653,-122.6651,130,9.7,318,9.7,1.3,9.7
+2023-06-30-DC-NY,Joseph F. Fosina Field,2023-06-30T19:00:00-04:00,2023-06-30T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,6.5,149,6.5,0.1,-6.5
+2023-06-30-DET-PIT,F.N.B. Stadium,2023-06-30T19:00:00-04:00,2023-06-30T23:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,4.1,209,0.1,4.1,-0.1
+2023-06-30-SLC-LA,Jack Kemp Stadium,2023-06-30T19:30:00-07:00,2023-07-01T02:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-07-01-BOS-TOR,Varsity Stadium,2023-07-01T15:00:00-04:00,2023-07-01T19:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,3.7,237,1.1,3.5,-1.1
+2023-07-01-COL-SEA,Seattle Memorial Stadium,2023-07-01T17:00:00-07:00,2023-07-02T00:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,5.4,343,1.6,5.2,1.6
+2023-07-01-DAL-ATX,The Pitch,2023-07-01T19:00:00-05:00,2023-07-02T00:00Z,outdoor,outdoor_matched,parmer,30.40696,-97.65198,0,7.9,74,2.2,7.6,-2.2
+2023-07-01-MAD-IND,Grand Park,2023-07-01T19:00:00-04:00,2023-07-01T23:00Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2023-07-01-SLC-SD,Mission Bay,2023-07-01T18:15:00-07:00,2023-07-02T01:15Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,6.5,237,5.5,3.5,5.5
+2023-07-02-PHI-MTL,Complexe Sportif Claude-Robillard,2023-07-02T13:00:00-04:00,2023-07-02T17:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,4.8,167,2.6,4.0,-2.6
+2023-07-07-BOS-PHI,James Ramp Complex,2023-07-07T19:00:00-04:00,2023-07-07T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-07-07-CHI-PIT,F.N.B. Stadium,2023-07-07T19:00:00-04:00,2023-07-07T23:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,6.4,350,4.1,4.9,4.1
+2023-07-07-HTX-ATX,Westwood,2023-07-07T19:00:00-05:00,2023-07-08T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-07-07-MIN-MAD,Breese Stevens Field,2023-07-07T19:00:00-05:00,2023-07-08T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,8.4,254,7.3,4.1,7.3
+2023-07-07-POR-SLC,Zions Bank Stadium,2023-07-07T19:00:00-06:00,2023-07-08T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,3.8,353,3.4,1.7,-3.4
+2023-07-08-ATX-DAL,Ranger Stadium,2023-07-08T18:00:00-05:00,2023-07-08T23:00Z,outdoor,outdoor_matched,jesuit_dallas,32.9163,-96.82027,0,5.4,222,4.0,3.6,4.0
+2023-07-08-BOS-DC,"Carlini Field, Catholic U",2023-07-08T19:00:00-04:00,2023-07-08T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,3.4,212,2.9,1.9,2.9
+2023-07-08-MAD-DET,Davenport University,2023-07-08T15:00:00-04:00,2023-07-08T19:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-07-08-PIT-CHI,De La Salle Institute,2023-07-08T18:30:00-05:00,2023-07-08T23:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-07-08-POR-OAK,Fremont High School,2023-07-08T17:00:00-07:00,2023-07-09T00:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,13.7,258,10.2,9.2,10.2
+2023-07-09-IND-MIN,Sea Foam Stadium,2023-07-09T17:00:00-05:00,2023-07-09T22:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,14.1,234,8.3,11.4,8.3
+2023-07-14-NY-COL,Colorado School of Mines,2023-07-14T18:30:00-06:00,2023-07-15T00:30Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,9.0,87,8.6,2.6,-8.6
+2023-07-14-SD-POR,Kiggins Bowl,2023-07-14T19:30:00-07:00,2023-07-15T02:30Z,outdoor,outdoor_matched,kiggins,45.653,-122.6651,130,6.9,328,6.6,2.1,6.6
+2023-07-15-ATL-CAR,Durham County Stadium,2023-07-15T18:00:00-04:00,2023-07-15T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,3.9,156,1.3,3.7,-1.3
+2023-07-15-CHI-MIN,Sea Foam Stadium,2023-07-15T18:00:00-05:00,2023-07-15T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,13.5,291,4.8,12.6,-4.8
+2023-07-15-DC-PHI,James Ramp Complex,2023-07-15T19:00:00-04:00,2023-07-15T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-07-15-HTX-DAL,Ranger Stadium,2023-07-15T18:00:00-05:00,2023-07-15T23:00Z,outdoor,outdoor_matched,jesuit_dallas,32.9163,-96.82027,0,8.8,66,3.6,8.0,-3.6
+2023-07-15-LA-OAK,Fremont High School,2023-07-15T17:00:00-07:00,2023-07-16T00:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,7.6,267,6.4,4.1,6.4
+2023-07-15-NY-SLC,Zions Bank Stadium,2023-07-15T19:00:00-06:00,2023-07-16T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,6.9,4,6.6,1.9,-6.6
+2023-07-15-PIT-IND,Brebeuf HS,2023-07-15T19:00:00-04:00,2023-07-15T23:00Z,outdoor,outdoor_matched,brebeuf,39.90913,-86.20894,0,8.1,309,5.1,6.3,-5.1
+2023-07-15-SD-SEA,Seattle Memorial Stadium,2023-07-15T19:00:00-07:00,2023-07-16T02:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,5.6,2,0.2,5.6,-0.2
+2023-07-15-TOR-DET,Davenport University,2023-07-15T15:00:00-04:00,2023-07-15T19:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-07-21-MAD-CHI,De La Salle Institute,2023-07-21T19:00:00-05:00,2023-07-22T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-07-21-MTL-BOS,Hormel Stadium,2023-07-21T19:00:00-04:00,2023-07-21T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,5.4,114,1.5,5.2,-1.5
+2023-07-21-OAK-LA,San Marcos High School,2023-07-21T19:30:00-07:00,2023-07-22T02:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-07-21-TOR-DC,"Carlini Field, Catholic U",2023-07-21T19:00:00-04:00,2023-07-21T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,5.2,313,1.9,4.8,1.9
+2023-07-22-CAR-ATL,Silverbacks Park,2023-07-22T19:30:00-04:00,2023-07-22T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,3.8,277,0.5,3.8,-0.5
+2023-07-22-DAL-HTX,AVEVA Stadium,2023-07-22T20:00:00-05:00,2023-07-23T01:00Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,2.4,146,2.0,1.3,2.0
+2023-07-22-DET-MAD,Breese Stevens Field,2023-07-22T18:00:00-05:00,2023-07-22T23:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,5.4,218,5.4,0.7,5.4
+2023-07-22-IND-PIT,F.N.B. Stadium,2023-07-22T18:00:00-04:00,2023-07-22T22:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,1.7,310,1.7,0.3,1.7
+2023-07-22-MTL-NY,Joseph F. Fosina Field,2023-07-22T19:00:00-04:00,2023-07-22T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,3.0,306,2.7,1.2,2.7
+2023-07-22-OAK-SD,Mission Bay,2023-07-22T18:15:00-07:00,2023-07-23T01:15Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,8.2,273,3.1,7.6,3.1
+2023-07-22-POR-SEA,Seattle Memorial Stadium,2023-07-22T17:00:00-07:00,2023-07-23T00:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,4.1,279,4.0,0.6,4.0
+2023-07-22-TOR-PHI,James Ramp Complex,2023-07-22T19:00:00-04:00,2023-07-22T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2023-07-23-DET-MIN,Sea Foam Stadium,2023-07-23T17:00:00-05:00,2023-07-23T22:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,2.3,299,1.1,2.0,-1.1
+2023-07-25-DAL-CAR,Durham County Stadium,2023-07-25T19:00:00-04:00,2023-07-25T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,4.0,227,3.2,2.5,3.2
+2024-04-26-DAL-HTX,Sabercats Stadium,2024-04-26T19:30:00-05:00,2024-04-27T00:30Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,11.8,162,11.2,3.6,11.2
+2024-04-26-MTL-BOS,Hormel Stadium,2024-04-26T19:00:00-04:00,2024-04-26T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,9.3,150,3.2,8.7,3.2
+2024-04-27-ATL-CAR,Durham County Stadium,2024-04-27T18:00:00-04:00,2024-04-27T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,4.5,171,0.3,4.5,-0.3
+2024-04-27-DC-SLC,Zion Bank Stadium,2024-04-27T19:00:00-06:00,2024-04-28T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,5.6,326,3.3,4.5,-3.3
+2024-04-27-LA-OAK,Fremont High School,2024-04-27T15:00:00-07:00,2024-04-27T22:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,10.5,271,9.2,5.1,9.2
+2024-04-27-MIN-PIT,F.N.B. Stadium,2024-04-27T13:00:00-04:00,2024-04-27T17:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,11.7,211,0.2,11.7,0.2
+2024-04-27-MTL-NY,Joseph F. Fosina Field,2024-04-27T17:00:00-04:00,2024-04-27T21:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,9.7,172,9.0,3.6,-9.0
+2024-04-27-SD-SEA,Seattle Memorial Stadium,2024-04-27T14:00:00-07:00,2024-04-27T21:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,10.1,201,3.6,9.4,3.6
+2024-04-28-SD-POR,Kiggins Bowl,2024-04-28T16:00:00-07:00,2024-04-28T23:00Z,outdoor,outdoor_matched,kiggins,45.653,-122.6651,130,7.1,246,3.1,6.4,3.1
+2024-05-03-SEA-OAK,Fremont High School,2024-05-03T18:30:00-07:00,2024-05-04T01:30Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,12.3,273,10.9,5.6,10.9
+2024-05-03-SLC-SD,San Diego Mesa College,2024-05-03T19:00:00-07:00,2024-05-04T02:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-05-04-CHI-DET,Grand Rapids Christian HS,2024-05-04T14:00:00-04:00,2024-05-04T18:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,6.9,155,6.3,2.9,-6.3
+2024-05-04-NY-ATL,Silverbacks Park,2024-05-04T19:30:00-04:00,2024-05-04T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,2.1,158,1.9,0.8,1.9
+2024-05-04-SEA-COL,PInnacle Athletic Complex,2024-05-04T15:30:00-06:00,2024-05-04T21:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-05-04-SLC-LA,Great Park Championship Stadium,2024-05-04T18:00:00-07:00,2024-05-05T01:00Z,outdoor,outdoor_matched,irvine,33.67446,-117.739335,0,9.0,243,4.1,8.0,4.1
+2024-05-04-TOR-BOS,Hormel Stadium,2024-05-04T17:00:00-04:00,2024-05-04T21:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,8.8,86,6.1,6.3,-6.1
+2024-05-05-DC-PHI,Neumann University,2024-05-05T17:00:00-04:00,2024-05-05T21:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-05-10-BOS-DC,"Carlini Field, Catholic U",2024-05-10T19:00:00-04:00,2024-05-10T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,7.6,45,7.1,2.6,-7.1
+2024-05-10-OAK-POR,Kiggins Bowl,2024-05-10T19:30:00-07:00,2024-05-11T02:30Z,outdoor,outdoor_matched,kiggins,45.653,-122.6651,130,2.2,336,2.0,1.0,2.0
+2024-05-11-ATL-CAR,Durham County Stadium,2024-05-11T18:00:00-04:00,2024-05-11T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,6.2,218,4.2,4.5,4.2
+2024-05-11-ATX-DAL,Jesuit Dallas,2024-05-11T18:00:00-05:00,2024-05-11T23:00Z,outdoor,outdoor_matched,jesuit_dallas,32.9163,-96.82027,0,6.3,82,0.9,6.2,-0.9
+2024-05-11-BOS-PHI,Neumann University,2024-05-11T18:00:00-04:00,2024-05-11T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-05-11-DET-IND,Grand Park Events Center,2024-05-11T18:30:00-04:00,2024-05-11T22:30Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2024-05-11-MAD-PIT,F.N.B. Stadium,2024-05-11T18:00:00-04:00,2024-05-11T22:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,7.0,263,5.6,4.2,5.6
+2024-05-11-MIN-CHI,Northwestern Medicine Field at Martin Stadium,2024-05-11T19:00:00-05:00,2024-05-12T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-05-11-MTL-TOR,Allan A. Lamport Stadium,2024-05-11T19:00:00-04:00,2024-05-11T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-05-11-OAK-SEA,Seattle Memorial Stadium,2024-05-11T18:00:00-07:00,2024-05-12T01:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,3.8,357,0.2,3.8,0.2
+2024-05-17-NY-BOS,Hormel Stadium,2024-05-17T19:00:00-04:00,2024-05-17T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,8.2,55,7.9,2.1,-7.9
+2024-05-17-POR-SD,Mission Bay High School,2024-05-17T19:00:00-07:00,2024-05-18T02:00Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,9.9,267,4.6,8.7,4.6
+2024-05-17-SLC-OAK,Fremont High School,2024-05-17T18:30:00-07:00,2024-05-18T01:30Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,8.9,249,5.6,6.9,5.6
+2024-05-18-ATL-IND,Grand Park Events Center,2024-05-18T18:30:00-04:00,2024-05-18T22:30Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2024-05-18-HTX-DAL,Jesuit Dallas,2024-05-18T18:00:00-05:00,2024-05-18T23:00Z,outdoor,outdoor_matched,jesuit_dallas,32.9163,-96.82027,0,7.6,135,5.4,5.4,5.4
+2024-05-18-MAD-DET,Grand Rapids Christian HS,2024-05-18T19:00:00-04:00,2024-05-18T23:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,5.5,227,0.7,5.5,0.7
+2024-05-18-NY-MTL,Complexe Sportif Claude-Robillard,2024-05-18T18:00:00-04:00,2024-05-18T22:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,6.5,76,5.4,3.6,-5.4
+2024-05-18-PHI-DC,"Carlini Field, Catholic U",2024-05-18T19:00:00-04:00,2024-05-18T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,1.3,121,0.7,1.1,-0.7
+2024-05-18-PIT-MIN,Sea Foam Stadium,2024-05-18T18:00:00-05:00,2024-05-18T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,14.1,284,3.4,13.7,-3.4
+2024-05-18-POR-LA,Great Park Championship Stadium,2024-05-18T18:00:00-07:00,2024-05-19T01:00Z,outdoor,outdoor_matched,irvine,33.67446,-117.739335,0,7.8,246,3.2,7.1,3.2
+2024-05-18-SLC-COL,Colorado School of Mines,2024-05-18T19:00:00-06:00,2024-05-19T01:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,4.5,160,0.0,4.5,0.0
+2024-05-24-CHI-HTX,Sabercats Stadium,2024-05-24T19:30:00-05:00,2024-05-25T00:30Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,8.9,157,8.2,3.5,8.2
+2024-05-24-DET-PIT,F.N.B. Stadium,2024-05-24T19:00:00-04:00,2024-05-24T23:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,3.3,340,2.5,2.1,2.5
+2024-05-24-PHI-NY,Joseph F. Fosina Field,2024-05-24T19:00:00-04:00,2024-05-24T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,3.6,281,2.4,2.7,2.4
+2024-05-25-CHI-ATX,The Pitch,2024-05-25T19:00:00-05:00,2024-05-26T00:00Z,outdoor,outdoor_matched,parmer,30.40696,-97.65198,0,14.3,149,12.3,7.4,12.3
+2024-05-25-PIT-TOR,Allan A. Lamport Stadium,2024-05-25T19:00:00-04:00,2024-05-25T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-05-25-POR-SEA,Seattle Memorial Stadium,2024-05-25T17:00:00-07:00,2024-05-26T00:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,11.4,225,8.1,8.1,8.1
+2024-05-25-SD-SLC,Zion Bank Stadium,2024-05-25T19:00:00-06:00,2024-05-26T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,2.3,101,0.4,2.3,-0.4
+2024-05-31-ATL-COL,Colorado School of Mines,2024-05-31T19:00:00-06:00,2024-06-01T01:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,2.4,146,0.6,2.3,-0.6
+2024-05-31-BOS-NY,Joseph F. Fosina Field,2024-05-31T19:00:00-04:00,2024-05-31T23:00Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,6.5,286,4.7,4.5,4.7
+2024-05-31-CAR-ATX,The Pitch,2024-05-31T19:00:00-05:00,2024-06-01T00:00Z,outdoor,outdoor_matched,parmer,30.40696,-97.65198,0,7.2,0,7.2,0.0,-7.2
+2024-05-31-MAD-CHI,Northwestern Medicine Field at Martin Stadium,2024-05-31T19:00:00-05:00,2024-06-01T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-05-31-TOR-DC,"Carlini Field, Catholic U",2024-05-31T19:00:00-04:00,2024-05-31T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,3.9,294,2.6,2.9,2.6
+2024-06-01-ATX-HTX,Sabercats Stadium,2024-06-01T19:30:00-05:00,2024-06-02T00:30Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,4.7,106,1.3,4.6,1.3
+2024-06-01-CAR-DAL,Jesuit Dallas,2024-06-01T18:00:00-05:00,2024-06-01T23:00Z,outdoor,outdoor_matched,jesuit_dallas,32.9163,-96.82027,0,4.9,85,0.4,4.9,-0.4
+2024-06-01-CHI-IND,Grand Park Events Center,2024-06-01T18:30:00-04:00,2024-06-01T22:30Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2024-06-01-SEA-SD,Mission Bay High School,2024-06-01T18:30:00-07:00,2024-06-02T01:30Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,7.7,251,5.3,5.6,5.3
+2024-06-01-TOR-PHI,Drexel University - Vidas,2024-06-01T15:00:00-04:00,2024-06-01T19:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-06-02-DC-BOS,Hormel Stadium,2024-06-02T13:00:00-04:00,2024-06-02T17:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,4.1,171,2.7,3.1,2.7
+2024-06-02-DET-MAD,Breese Stevens Field,2024-06-02T17:00:00-05:00,2024-06-02T22:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,3.8,135,0.0,3.8,0.0
+2024-06-02-IND-PIT,F.N.B. Stadium,2024-06-02T16:00:00-04:00,2024-06-02T20:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,5.1,221,1.0,5.0,1.0
+2024-06-02-SEA-LA,Great Park Championship Stadium,2024-06-02T13:00:00-07:00,2024-06-02T20:00Z,outdoor,outdoor_matched,irvine,33.67446,-117.739335,0,6.9,199,6.5,2.2,6.5
+2024-06-07-ATX-ATL,Silverbacks Park,2024-06-07T20:00:00-04:00,2024-06-08T00:00Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,5.7,301,2.9,4.9,-2.9
+2024-06-07-COL-OAK,Fremont High School,2024-06-07T18:30:00-07:00,2024-06-08T01:30Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,11.1,232,4.2,10.2,4.2
+2024-06-07-LA-SEA,Seattle Memorial Stadium,2024-06-07T19:00:00-07:00,2024-06-08T02:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,5.0,342,1.5,4.8,1.5
+2024-06-08-ATX-CAR,Durham County Stadium,2024-06-08T18:00:00-04:00,2024-06-08T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,4.9,254,4.8,0.9,4.8
+2024-06-08-COL-SLC,Zion Bank Stadium,2024-06-08T19:00:00-06:00,2024-06-09T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,1.8,256,1.0,1.5,1.0
+2024-06-08-HTX-DAL,Jesuit Dallas,2024-06-08T18:00:00-05:00,2024-06-08T23:00Z,outdoor,outdoor_matched,jesuit_dallas,32.9163,-96.82027,0,9.9,172,9.8,1.4,9.8
+2024-06-08-LA-POR,Kiggins Bowl,2024-06-08T16:00:00-07:00,2024-06-08T23:00Z,outdoor,outdoor_matched,kiggins,45.653,-122.6651,130,5.4,318,5.3,0.8,5.3
+2024-06-08-MAD-DET,Watervliet High School Stadium,2024-06-08T19:00:00-04:00,2024-06-08T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-06-08-MIN-IND,Grand Park Events Center,2024-06-08T18:30:00-04:00,2024-06-08T22:30Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2024-06-08-NY-DC,"Carlini Field, Catholic U",2024-06-08T19:00:00-04:00,2024-06-08T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,3.2,231,3.1,0.8,3.1
+2024-06-08-PHI-BOS,Hormel Stadium,2024-06-08T19:00:00-04:00,2024-06-08T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,11.2,275,6.4,9.2,6.4
+2024-06-08-TOR-MTL,Complexe Sportif Claude-Robillard,2024-06-08T19:00:00-04:00,2024-06-08T23:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,10.4,251,8.1,6.5,8.1
+2024-06-14-COL-MAD,Breese Stevens Field,2024-06-14T19:00:00-05:00,2024-06-15T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,5.7,72,5.1,2.6,-5.1
+2024-06-14-HTX-ATL,Silverbacks Park,2024-06-14T20:00:00-04:00,2024-06-15T00:00Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,1.6,278,0.2,1.6,-0.2
+2024-06-14-PIT-CHI,Northwestern Medicine Field at Martin Stadium,2024-06-14T19:00:00-05:00,2024-06-15T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-06-15-COL-MIN,Sea Foam Stadium,2024-06-15T18:00:00-05:00,2024-06-15T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,10.1,121,5.2,8.7,5.2
+2024-06-15-DAL-ATX,The Pitch,2024-06-15T19:00:00-05:00,2024-06-16T00:00Z,outdoor,outdoor_matched,parmer,30.40696,-97.65198,0,7.7,116,3.4,6.9,3.4
+2024-06-15-DC-TOR,Allan A. Lamport Stadium,2024-06-15T19:00:00-04:00,2024-06-15T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-06-15-DET-IND,Grand Park Events Center,2024-06-15T18:30:00-04:00,2024-06-15T22:30Z,indoor,indoor,grand_park,,,,,,0.0,0.0,
+2024-06-15-HTX-CAR,Durham County Stadium,2024-06-15T18:00:00-04:00,2024-06-15T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,4.7,17,1.8,4.4,-1.8
+2024-06-15-LA-SD,Mission Bay High School,2024-06-15T18:30:00-07:00,2024-06-16T01:30Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,6.4,257,4.0,5.1,4.0
+2024-06-15-NY-PHI,Neumann University,2024-06-15T18:00:00-04:00,2024-06-15T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-06-15-SEA-POR,Kiggins Bowl,2024-06-15T16:00:00-07:00,2024-06-15T23:00Z,outdoor,outdoor_matched,kiggins,45.653,-122.6651,130,6.6,280,5.7,3.3,5.7
+2024-06-16-DC-MTL,Complexe Sportif Claude-Robillard,2024-06-16T13:00:00-04:00,2024-06-16T17:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,4.9,196,0.3,4.9,-0.3
+2024-06-21-ATX-DAL,Jesuit Dallas,2024-06-21T19:00:00-05:00,2024-06-22T00:00Z,outdoor,outdoor_matched,jesuit_dallas,32.9163,-96.82027,0,4.9,133,3.3,3.6,3.3
+2024-06-21-LA-SLC,Zion Bank Stadium,2024-06-21T19:00:00-06:00,2024-06-22T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,4.8,68,3.2,3.6,-3.2
+2024-06-21-MTL-PHI,Neumann University,2024-06-21T19:00:00-04:00,2024-06-21T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-06-21-SD-COL,Colorado School of Mines,2024-06-21T19:30:00-06:00,2024-06-22T01:30Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,4.2,212,3.3,2.6,3.3
+2024-06-21-TOR-NY,Joseph F. Fosina Field,2024-06-21T19:30:00-04:00,2024-06-21T23:30Z,outdoor,outdoor_matched,fosina,40.931,-73.77308,150,4.8,57,0.2,4.8,0.2
+2024-06-22-CAR-ATL,Silverbacks Park,2024-06-22T19:30:00-04:00,2024-06-22T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,0.9,306,0.5,0.8,-0.5
+2024-06-22-DAL-HTX,Sabercats Stadium,2024-06-22T19:30:00-05:00,2024-06-23T00:30Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,6.0,132,4.0,4.5,4.0
+2024-06-22-IND-CHI,Northwestern Medicine Field at Martin Stadium,2024-06-22T18:00:00-05:00,2024-06-22T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-06-22-MAD-MIN,Sea Foam Stadium,2024-06-22T18:00:00-05:00,2024-06-22T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,7.3,337,6.7,2.9,-6.7
+2024-06-22-MTL-DC,"Carlini Field, Catholic U",2024-06-22T19:00:00-04:00,2024-06-22T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,5.0,216,4.4,2.4,4.4
+2024-06-22-PIT-DET,Hudsonville Athletic Field,2024-06-22T19:00:00-04:00,2024-06-22T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-06-22-SD-OAK,Fremont High School,2024-06-22T17:00:00-07:00,2024-06-23T00:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,7.3,258,5.4,4.9,5.4
+2024-06-22-TOR-BOS,Hormel Stadium,2024-06-22T19:00:00-04:00,2024-06-22T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,4.7,65,4.3,2.0,-4.3
+2024-06-28-ATL-HTX,Sabercats Stadium,2024-06-28T19:30:00-05:00,2024-06-29T00:30Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,7.5,175,7.5,0.7,7.5
+2024-06-28-CAR-DC,"Carlini Field, Catholic U",2024-06-28T19:00:00-04:00,2024-06-28T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,8.8,150,0.8,8.8,-0.8
+2024-06-28-MIN-CHI,Northwestern Medicine Field at Martin Stadium,2024-06-28T19:00:00-05:00,2024-06-29T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-06-29-ATL-ATX,The Pitch,2024-06-29T19:00:00-05:00,2024-06-30T00:00Z,outdoor,outdoor_matched,parmer,30.40696,-97.65198,0,9.9,144,8.0,5.8,8.0
+2024-06-29-CAR-PIT,F.N.B. Stadium,2024-06-29T18:00:00-04:00,2024-06-29T22:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,7.6,227,2.2,7.3,2.2
+2024-06-29-COL-SEA,Seattle Memorial Stadium,2024-06-29T17:00:00-07:00,2024-06-30T00:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,6.1,294,5.6,2.5,5.6
+2024-06-29-MAD-IND,Beech Grove HS,2024-06-29T18:30:00-04:00,2024-06-29T22:30Z,outdoor,outdoor_matched,beech_grove,39.70994,-86.07612,90,7.1,229,5.4,4.6,5.4
+2024-06-29-MIN-DET,Grand Rapids Christian HS,2024-06-29T19:00:00-04:00,2024-06-29T23:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,11.4,260,7.3,8.7,7.3
+2024-06-29-OAK-SD,Mission Bay High School,2024-06-29T18:30:00-07:00,2024-06-30T01:30Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,7.8,272,3.1,7.2,3.1
+2024-06-29-PHI-TOR,Allan A. Lamport Stadium,2024-06-29T19:00:00-04:00,2024-06-29T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-06-29-SLC-NY,Trinity Health Stadium,2024-06-29T13:00:00-04:00,2024-06-29T17:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-06-30-COL-POR,Kiggins Bowl,2024-06-30T16:00:00-07:00,2024-06-30T23:00Z,outdoor,outdoor_matched,kiggins,45.653,-122.6651,130,3.8,315,3.8,0.3,3.8
+2024-06-30-OAK-LA,Great Park Championship Stadium,2024-06-30T13:00:00-07:00,2024-06-30T20:00Z,outdoor,outdoor_matched,irvine,33.67446,-117.739335,0,7.4,250,2.5,7.0,2.5
+2024-06-30-PHI-MTL,Complexe sportif Mont Bleu,2024-06-30T14:00:00-04:00,2024-06-30T18:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-07-05-DAL-HTX,Sabercats Stadium,2024-07-05T19:30:00-05:00,2024-07-06T00:30Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,2.5,180,2.5,0.0,2.5
+2024-07-05-POR-SLC,Zion Bank Stadium,2024-07-05T19:00:00-06:00,2024-07-06T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,6.5,344,5.3,3.8,-5.3
+2024-07-06-BOS-MTL,Complexe Sportif Claude-Robillard,2024-07-06T13:00:00-04:00,2024-07-06T17:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,4.1,351,2.0,3.6,2.0
+2024-07-06-CHI-MIN,Sea Foam Stadium,2024-07-06T18:00:00-05:00,2024-07-06T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,6.5,187,6.5,0.8,6.5
+2024-07-06-HTX-ATX,The Pitch,2024-07-06T19:00:00-05:00,2024-07-07T00:00Z,outdoor,outdoor_matched,parmer,30.40696,-97.65198,0,3.6,175,3.6,0.3,3.6
+2024-07-06-IND-COL,Colorado School of Mines,2024-07-06T19:00:00-06:00,2024-07-07T01:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,5.2,327,1.2,5.1,1.2
+2024-07-06-PHI-CAR,Durham County Stadium,2024-07-06T18:00:00-04:00,2024-07-06T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,0.5,207,0.3,0.4,0.3
+2024-07-06-PIT-MAD,Breese Stevens Field,2024-07-06T18:00:00-05:00,2024-07-06T23:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,1.5,253,1.3,0.7,1.3
+2024-07-06-POR-OAK,Fremont High School,2024-07-06T17:00:00-07:00,2024-07-07T00:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,8.1,264,6.6,4.8,6.6
+2024-07-12-CHI-MAD,Breese Stevens Field,2024-07-12T19:00:00-05:00,2024-07-13T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,3.8,146,0.7,3.7,0.7
+2024-07-12-DAL-CAR,Durham County Stadium,2024-07-12T19:00:00-04:00,2024-07-12T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,4.7,86,4.7,0.1,-4.7
+2024-07-12-LA-COL,Colorado School of Mines,2024-07-12T19:00:00-06:00,2024-07-13T01:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,3.8,71,3.8,0.1,-3.8
+2024-07-12-NY-MIN,TCO Stadium,2024-07-12T19:00:00-05:00,2024-07-13T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-07-13-DAL-ATL,Silverbacks Park,2024-07-13T19:30:00-04:00,2024-07-13T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,1.9,144,1.5,1.1,1.5
+2024-07-13-IND-DET,Grand Rapids Christian HS,2024-07-13T19:00:00-04:00,2024-07-13T23:00Z,outdoor,outdoor_matched,gr_christian,42.91845,-85.62143,130,5.0,209,1.0,4.9,-1.0
+2024-07-13-SLC-POR,Kiggins Bowl,2024-07-13T18:00:00-07:00,2024-07-14T01:00Z,outdoor,outdoor_matched,kiggins,45.653,-122.6651,130,8.5,327,8.1,2.5,8.1
+2024-07-14-IND-PIT,F.N.B. Stadium,2024-07-14T16:00:00-04:00,2024-07-14T20:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,8.0,255,5.7,5.7,5.7
+2024-07-19-IND-MAD,Breese Stevens Field,2024-07-19T19:00:00-05:00,2024-07-20T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,2.8,194,2.4,1.4,2.4
+2024-07-19-MTL-TOR,Varsity Stadium,2024-07-19T19:00:00-04:00,2024-07-19T23:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,4.7,211,3.3,3.4,-3.3
+2024-07-19-SEA-SLC,Zion Bank Stadium,2024-07-19T19:00:00-06:00,2024-07-20T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,7.3,358,6.8,2.7,-6.8
+2024-07-20-ATX-DAL,Jesuit Dallas,2024-07-20T18:00:00-05:00,2024-07-20T23:00Z,outdoor,outdoor_matched,jesuit_dallas,32.9163,-96.82027,0,6.7,132,4.5,5.0,4.5
+2024-07-20-BOS-TOR,Varsity Stadium,2024-07-20T19:00:00-04:00,2024-07-20T23:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,4.9,254,0.1,4.9,-0.1
+2024-07-20-CAR-ATL,Silverbacks Park,2024-07-20T19:30:00-04:00,2024-07-20T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,3.5,158,3.3,1.3,3.3
+2024-07-20-DC-NY,Trinity Health Stadium,2024-07-20T18:00:00-04:00,2024-07-20T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-07-20-DET-MIN,Sea Foam Stadium,2024-07-20T18:00:00-05:00,2024-07-20T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,3.7,201,3.5,1.3,3.5
+2024-07-20-OAK-SD,Mission Bay High School,2024-07-20T18:30:00-07:00,2024-07-21T01:30Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,8.0,269,3.6,7.2,3.6
+2024-07-20-PIT-PHI,Neumann University,2024-07-20T15:00:00-04:00,2024-07-20T19:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-07-21-BOS-MTL,Complexe Sportif Claude-Robillard,2024-07-21T13:00:00-04:00,2024-07-21T17:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,7.3,290,7.3,0.0,7.3
+2024-07-21-DET-CHI,Northwestern Medicine Field at Martin Stadium,2024-07-21T17:00:00-05:00,2024-07-21T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2024-07-21-OAK-LA,Great Park Championship Stadium,2024-07-21T13:00:00-07:00,2024-07-21T20:00Z,outdoor,outdoor_matched,irvine,33.67446,-117.739335,0,6.8,222,5.1,4.6,5.1
+2024-07-21-POR-SEA,Seattle Memorial Stadium,2024-07-21T18:00:00-07:00,2024-07-22T01:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,1.9,291,1.8,0.7,1.8
+2025-04-24-NY-OAK,Fremont High School,2025-04-24T18:00:00-07:00,2025-04-25T01:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,11.3,262,8.9,7.0,8.9
+2025-04-25-ATX-HTX,Sabercats Stadium,2025-04-25T19:30:00-05:00,2025-04-26T00:30Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,6.1,150,5.3,3.1,5.3
+2025-04-25-NY-LV,Bonanza High School,2025-04-25T19:00:00-07:00,2025-04-26T02:00Z,outdoor,outdoor_matched,bonanza,36.1528,-115.23524,175,10.3,196,9.6,3.7,-9.6
+2025-04-26-MTL-BOS,Hormel Stadium,2025-04-26T17:00:00-04:00,2025-04-26T21:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,15.0,208,14.7,3.1,14.7
+2025-04-26-ORE-COL,PInnacle Athletic Complex,2025-04-26T17:30:00-06:00,2025-04-26T23:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-04-26-PHI-DC,"Carlini Field, Catholic U",2025-04-26T19:30:00-04:00,2025-04-26T23:30Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,15.6,310,6.7,14.1,6.7
+2025-04-26-SLC-ATL,Silverbacks Park,2025-04-26T19:30:00-04:00,2025-04-26T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,5.2,285,1.4,5.1,-1.4
+2025-05-02-IND-PIT,F.N.B. Stadium,2025-05-02T19:00:00-04:00,2025-05-02T23:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,4.5,260,3.4,2.9,3.4
+2025-05-02-MAD-HTX,Sabercats Stadium,2025-05-02T19:30:00-05:00,2025-05-03T00:30Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,5.0,241,2.4,4.3,2.4
+2025-05-03-LA-SD,Mission Bay High School,2025-05-03T18:30:00-07:00,2025-05-04T01:30Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,9.1,236,7.8,4.7,7.8
+2025-05-03-LV-SLC,Zion Bank Stadium,2025-05-03T19:00:00-06:00,2025-05-04T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,3.8,118,0.5,3.8,0.5
+2025-05-03-MAD-ATX,Westlake Chaparral Stadium,2025-05-03T19:00:00-05:00,2025-05-04T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,6.6,44,6.4,1.6,-6.4
+2025-05-03-TOR-DC,"Carlini Field, Catholic U",2025-05-03T19:00:00-04:00,2025-05-03T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,3.0,153,0.1,3.0,-0.1
+2025-05-04-OAK-ORE,University of Oregon - Portland,2025-05-04T12:00:00-07:00,2025-05-04T19:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-05-04-SD-LA,Great Park Championship Stadium,2025-05-04T14:00:00-07:00,2025-05-04T21:00Z,outdoor,outdoor_matched,irvine,33.67446,-117.739335,0,7.1,189,7.0,1.1,7.0
+2025-05-04-TOR-PHI,Turf Field at Neumann,2025-05-04T15:00:00-04:00,2025-05-04T19:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-05-09-ATL-SD,Canyon Crest Academy,2025-05-09T19:00:00-07:00,2025-05-10T02:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-05-09-SEA-OAK,Fremont High School,2025-05-09T18:00:00-07:00,2025-05-10T01:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,8.7,292,8.6,1.2,8.6
+2025-05-10-ATL-LA,Great Park Championship Stadium,2025-05-10T18:00:00-07:00,2025-05-11T01:00Z,outdoor,outdoor_matched,irvine,33.67446,-117.739335,0,7.1,268,0.2,7.1,0.2
+2025-05-10-DC-CAR,Durham County Memorial Stadium,2025-05-10T18:00:00-04:00,2025-05-10T22:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,3.1,291,2.8,1.4,2.8
+2025-05-10-HTX-ATX,Westlake Chaparral Stadium,2025-05-10T19:00:00-05:00,2025-05-11T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,2.8,45,2.7,0.7,-2.7
+2025-05-10-MIN-IND,Kuntz Stadium,2025-05-10T18:00:00-04:00,2025-05-10T22:00Z,outdoor,outdoor_matched,kuntz,39.79,-86.189,0,0.6,79,0.1,0.6,-0.1
+2025-05-10-MTL-BOS,Hormel Stadium,2025-05-10T19:00:00-04:00,2025-05-10T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,12.6,299,2.4,12.4,2.4
+2025-05-10-PHI-TOR,Varsity Stadium,2025-05-10T18:00:00-04:00,2025-05-10T22:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,1.9,28,1.4,1.3,1.4
+2025-05-10-SEA-LV,Bonanza High School,2025-05-10T19:00:00-07:00,2025-05-11T02:00Z,outdoor,outdoor_matched,bonanza,36.1528,-115.23524,175,9.5,185,9.4,1.6,-9.4
+2025-05-11-PIT-DET,Hope Sports Complex,2025-05-11T17:30:00-04:00,2025-05-11T21:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-05-16-COL-HTX,Sabercats Stadium,2025-05-16T19:30:00-05:00,2025-05-17T00:30Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,10.7,155,9.7,4.6,9.7
+2025-05-16-LA-SD,Canyon Crest Academy,2025-05-16T19:00:00-07:00,2025-05-17T02:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-05-16-NY-BOS,Hormel Stadium,2025-05-16T19:00:00-04:00,2025-05-16T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,8.0,183,6.4,4.8,6.4
+2025-05-17-CAR-ATL,Silverbacks Park,2025-05-17T19:30:00-04:00,2025-05-17T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,8.6,253,2.5,8.2,2.5
+2025-05-17-CHI-MIN,Sea Foam Stadium,2025-05-17T18:00:00-05:00,2025-05-17T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,10.8,316,7.8,7.5,-7.8
+2025-05-17-COL-ATX,Westlake Chaparral Stadium,2025-05-17T19:00:00-05:00,2025-05-18T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,7.0,154,3.9,5.8,3.9
+2025-05-17-NY-MTL,Complexe Sportif Claude-Robillard,2025-05-17T18:00:00-04:00,2025-05-17T22:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,7.1,248,5.3,4.8,5.3
+2025-05-17-PIT-MAD,Breese Stevens Field,2025-05-17T18:00:00-05:00,2025-05-17T23:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,10.8,302,2.4,10.5,2.4
+2025-05-17-SEA-ORE,University of Oregon - Portland,2025-05-17T18:00:00-07:00,2025-05-18T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-05-18-BOS-DC,"Carlini Field, Catholic U",2025-05-18T16:00:00-04:00,2025-05-18T20:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,13.6,282,10.9,8.2,10.9
+2025-05-23-NY-PHI,Turf Field at Neumann,2025-05-23T19:00:00-04:00,2025-05-23T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-05-23-ORE-LV,Bonanza High School,2025-05-23T19:00:00-07:00,2025-05-24T02:00Z,outdoor,outdoor_matched,bonanza,36.1528,-115.23524,175,11.5,205,10.0,5.7,-10.0
+2025-05-23-SD-CAR,Durham County Memorial Stadium,2025-05-23T19:00:00-04:00,2025-05-23T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,7.3,310,5.2,5.2,5.2
+2025-05-23-SEA-SLC,Zion Bank Stadium,2025-05-23T20:00:00-06:00,2025-05-24T02:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,5.8,0,5.5,2.0,-5.5
+2025-05-24-DET-IND,Kuntz Stadium,2025-05-24T18:00:00-04:00,2025-05-24T22:00Z,outdoor,outdoor_matched,kuntz,39.79,-86.189,0,1.6,39,1.2,1.0,-1.2
+2025-05-24-MIN-PIT,F.N.B. Stadium,2025-05-24T18:00:00-04:00,2025-05-24T22:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,8.2,326,7.4,3.6,7.4
+2025-05-24-ORE-COL,Colorado School of Mines,2025-05-24T19:00:00-06:00,2025-05-25T01:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,6.9,56,6.7,1.7,-6.7
+2025-05-24-SD-ATL,Silverbacks Park,2025-05-24T19:30:00-04:00,2025-05-24T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,1.0,211,0.8,0.5,0.8
+2025-05-24-SEA-OAK,Fremont High School,2025-05-24T15:30:00-07:00,2025-05-24T22:30Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,12.6,254,8.9,9.0,8.9
+2025-05-30-ATL-MIN,TCO Stadium,2025-05-30T19:00:00-05:00,2025-05-31T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-05-30-DC-TOR,Varsity Stadium,2025-05-30T19:00:00-04:00,2025-05-30T23:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,9.4,288,5.1,7.9,5.1
+2025-05-30-HTX-LA,Great Park Championship Stadium,2025-05-30T19:00:00-07:00,2025-05-31T02:00Z,outdoor,outdoor_matched,irvine,33.67446,-117.739335,0,5.9,199,5.6,1.9,5.6
+2025-05-30-IND-MAD,Breese Stevens Field,2025-05-30T19:00:00-05:00,2025-05-31T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,11.0,302,2.5,10.7,2.5
+2025-05-30-OAK-COL,Colorado School of Mines,2025-05-30T19:00:00-06:00,2025-05-31T01:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,4.7,222,4.1,2.2,4.1
+2025-05-31-ATL-CHI,De La Salle Institute,2025-05-31T18:00:00-05:00,2025-05-31T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-05-31-CAR-PHI,Turf Field at Neumann,2025-05-31T18:00:00-04:00,2025-05-31T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-05-31-DC-MTL,Complexe Sportif Claude-Robillard,2025-05-31T18:00:00-04:00,2025-05-31T22:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,12.5,325,10.2,7.2,10.2
+2025-05-31-SLC-ORE,University of Oregon - Portland,2025-05-31T18:00:00-07:00,2025-06-01T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-01-CAR-PIT,F.N.B. Stadium,2025-06-01T16:00:00-04:00,2025-06-01T20:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,8.6,289,8.4,1.6,8.4
+2025-06-01-NY-TOR,Varsity Stadium,2025-06-01T14:00:00-04:00,2025-06-01T18:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,15.3,316,13.4,7.4,13.4
+2025-06-06-ATX-LA,Great Park Championship Stadium,2025-06-06T19:00:00-07:00,2025-06-07T02:00Z,outdoor,outdoor_matched,irvine,33.67446,-117.739335,0,7.3,232,4.5,5.8,4.5
+2025-06-06-LV-SEA,Memorial Stadium,2025-06-06T19:00:00-07:00,2025-06-07T02:00Z,outdoor,outdoor_matched,seattle_memorial,47.623,-122.35,90,4.3,353,0.5,4.3,0.5
+2025-06-06-NY-DC,"Carlini Field, Catholic U",2025-06-06T19:00:00-04:00,2025-06-06T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,0.8,153,0.0,0.8,0.0
+2025-06-06-PHI-MTL,Complexe Sportif Claude-Robillard,2025-06-06T19:00:00-04:00,2025-06-06T23:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,2.5,93,2.4,0.7,-2.4
+2025-06-06-SLC-OAK,Fremont High School,2025-06-06T18:00:00-07:00,2025-06-07T01:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,8.9,266,7.4,5.0,7.4
+2025-06-07-ATL-CAR,Durham County Memorial Stadium,2025-06-07T19:00:00-04:00,2025-06-07T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,2.4,254,2.4,0.5,2.4
+2025-06-07-ATX-SD,Mission Bay High School,2025-06-07T18:30:00-07:00,2025-06-08T01:30Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,9.5,274,3.4,8.9,3.4
+2025-06-07-IND-DET,Hope Sports Complex,2025-06-07T20:00:00-04:00,2025-06-08T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-07-LV-ORE,University of Oregon - Portland,2025-06-07T18:00:00-07:00,2025-06-08T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-07-MTL-TOR,Varsity Stadium,2025-06-07T18:00:00-04:00,2025-06-07T22:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,6.4,348,6.4,0.3,6.4
+2025-06-07-PHI-BOS,Hormel Stadium,2025-06-07T19:00:00-04:00,2025-06-07T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,5.3,4,4.3,3.1,-4.3
+2025-06-07-PIT-MIN,Sea Foam Stadium,2025-06-07T18:00:00-05:00,2025-06-07T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,11.5,173,11.4,1.4,11.4
+2025-06-08-MAD-CHI,Northwestern Medicine Field at Martin Stadium,2025-06-08T17:00:00-05:00,2025-06-08T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-13-ORE-SLC,Zion Bank Stadium,2025-06-13T19:00:00-06:00,2025-06-14T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,5.2,199,5.2,0.1,5.2
+2025-06-14-BOS-MTL,Complexe Sportif Claude-Robillard,2025-06-14T13:00:00-04:00,2025-06-14T17:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,8.1,69,6.1,5.3,-6.1
+2025-06-14-CHI-IND,Kuntz Stadium,2025-06-14T18:00:00-04:00,2025-06-14T22:00Z,outdoor,outdoor_matched,kuntz,39.79,-86.189,0,6.0,23,5.5,2.3,-5.5
+2025-06-14-DC-NY,The Stadium at Memorial Field,2025-06-14T19:00:00-04:00,2025-06-14T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-14-HTX-ATX,Westlake Chaparral Stadium,2025-06-14T19:00:00-05:00,2025-06-15T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,5.9,176,4.9,3.3,4.9
+2025-06-14-MAD-DET,Hope Sports Complex,2025-06-14T17:00:00-04:00,2025-06-14T21:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-14-ORE-OAK,Fremont High School,2025-06-14T15:00:00-07:00,2025-06-14T22:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,10.0,266,8.3,5.6,8.3
+2025-06-14-PHI-PIT,F.N.B. Stadium,2025-06-14T18:00:00-04:00,2025-06-14T22:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,2.6,342,1.9,1.7,1.9
+2025-06-14-SD-LV,Bonanza High School,2025-06-14T19:00:00-07:00,2025-06-15T02:00Z,outdoor,outdoor_matched,bonanza,36.1528,-115.23524,175,10.1,215,7.7,6.5,-7.7
+2025-06-15-BOS-TOR,Varsity Stadium,2025-06-15T18:00:00-04:00,2025-06-15T22:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,7.3,143,6.8,2.7,-6.8
+2025-06-20-HTX-CAR,Durham County Memorial Stadium,2025-06-20T19:00:00-04:00,2025-06-20T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,3.4,161,0.8,3.3,-0.8
+2025-06-20-LA-ORE,University of Oregon - Portland,2025-06-20T19:00:00-07:00,2025-06-21T02:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-20-LV-COL,Colorado School of Mines,2025-06-20T19:00:00-06:00,2025-06-21T01:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,4.4,181,1.6,4.1,1.6
+2025-06-20-PIT-CHI,Northwestern Medicine Field at Martin Stadium,2025-06-20T18:00:00-05:00,2025-06-20T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-20-TOR-NY,The Stadium at Memorial Field,2025-06-20T19:00:00-04:00,2025-06-20T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-21-CHI-DET,Hope Sports Complex,2025-06-21T17:00:00-04:00,2025-06-21T21:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-21-HTX-ATL,Silverbacks Park,2025-06-21T19:30:00-04:00,2025-06-21T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,4.1,105,1.0,4.0,1.0
+2025-06-21-IND-MIN,Sea Foam Stadium,2025-06-21T18:00:00-05:00,2025-06-21T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,11.1,196,10.7,3.1,10.7
+2025-06-21-LA-SEA,Interbay Stadium,2025-06-21T17:00:00-07:00,2025-06-22T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-21-LV-OAK,Fremont High School,2025-06-21T15:00:00-07:00,2025-06-21T22:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,11.7,288,11.4,2.4,11.4
+2025-06-21-TOR-BOS,Hormel Stadium,2025-06-21T17:00:00-04:00,2025-06-21T21:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,4.2,172,2.8,3.1,2.8
+2025-06-22-DET-PIT,F.N.B. Stadium,2025-06-22T16:00:00-04:00,2025-06-22T20:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,6.3,240,3.1,5.5,3.1
+2025-06-27-ATX-ATL,Silverbacks Park,2025-06-27T20:00:00-04:00,2025-06-28T00:00Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,6.5,337,6.0,2.5,-6.0
+2025-06-27-COL-SEA,Interbay Stadium,2025-06-27T19:00:00-07:00,2025-06-28T02:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-27-DET-MAD,Breese Stevens Field,2025-06-27T19:00:00-05:00,2025-06-28T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,8.1,292,3.2,7.5,3.2
+2025-06-27-IND-CHI,Northwestern Medicine Field at Martin Stadium,2025-06-27T18:00:00-05:00,2025-06-27T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-27-MTL-DC,"Carlini Field, Catholic U",2025-06-27T19:00:00-04:00,2025-06-27T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,5.0,73,5.0,0.7,-5.0
+2025-06-27-OAK-SLC,Zion Bank Stadium,2025-06-27T19:00:00-06:00,2025-06-28T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,0.6,217,0.6,0.2,0.6
+2025-06-28-ATX-CAR,Durham County Memorial Stadium,2025-06-28T19:00:00-04:00,2025-06-28T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,3.3,208,1.8,2.8,1.8
+2025-06-28-CHI-DET,Hope Sports Complex,2025-06-28T17:00:00-04:00,2025-06-28T21:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-28-COL-ORE,University of Oregon - Portland,2025-06-28T18:00:00-07:00,2025-06-29T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-28-MTL-PHI,Turf Field at Neumann,2025-06-28T18:00:00-04:00,2025-06-28T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-06-28-OAK-SD,Mission Bay High School,2025-06-28T18:30:00-07:00,2025-06-29T01:30Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,8.6,275,3.0,8.1,3.0
+2025-06-28-PIT-TOR,Varsity Stadium,2025-06-28T18:00:00-04:00,2025-06-28T22:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,10.6,303,7.9,7.1,7.9
+2025-07-04-MIN-CHI,Northwestern Medicine Field at Martin Stadium,2025-07-04T16:00:00-05:00,2025-07-04T21:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-07-04-SLC-COL,Colorado School of Mines,2025-07-04T19:00:00-06:00,2025-07-05T01:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,4.4,220,3.8,2.2,3.8
+2025-07-04-TOR-MTL,Complexe Sportif Claude-Robillard,2025-07-04T19:00:00-04:00,2025-07-04T23:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,6.4,271,6.1,2.1,6.1
+2025-07-05-ATX-HTX,Sabercats Stadium,2025-07-05T19:30:00-05:00,2025-07-06T00:30Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,3.4,141,2.6,2.1,2.6
+2025-07-05-CHI-PIT,F.N.B. Stadium,2025-07-05T18:00:00-04:00,2025-07-05T22:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,2.3,235,1.0,2.1,1.0
+2025-07-05-IND-MAD,Breese Stevens Field,2025-07-05T18:00:00-05:00,2025-07-05T23:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,12.1,201,11.1,4.9,11.1
+2025-07-05-MIN-DET,Hope Sports Complex,2025-07-05T17:00:00-04:00,2025-07-05T21:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-07-05-SD-LA,Great Park Championship Stadium,2025-07-05T18:00:00-07:00,2025-07-06T01:00Z,outdoor,outdoor_matched,irvine,33.67446,-117.739335,0,6.9,243,3.1,6.1,3.1
+2025-07-05-SLC-LV,Bonanza High School,2025-07-05T19:00:00-07:00,2025-07-06T02:00Z,outdoor,outdoor_matched,bonanza,36.1528,-115.23524,175,9.5,214,7.4,6.0,-7.4
+2025-07-06-DC-BOS,Hormel Stadium,2025-07-06T13:00:00-04:00,2025-07-06T17:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,10.5,222,10.5,0.4,10.5
+2025-07-11-BOS-PHI,Turf Field at Neumann,2025-07-11T19:00:00-04:00,2025-07-11T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-07-11-COL-SLC,Zion Bank Stadium,2025-07-11T19:00:00-06:00,2025-07-12T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,8.3,341,6.5,5.2,-6.5
+2025-07-11-LA-HTX,Sabercats Stadium,2025-07-11T19:30:00-05:00,2025-07-12T00:30Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,6.3,151,5.5,3.0,5.5
+2025-07-12-ATL-CAR,Durham County Memorial Stadium,2025-07-12T19:00:00-04:00,2025-07-12T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,1.8,194,0.6,1.7,0.6
+2025-07-12-COL-LV,Bonanza High School,2025-07-12T19:00:00-07:00,2025-07-13T02:00Z,outdoor,outdoor_matched,bonanza,36.1528,-115.23524,175,9.0,170,9.0,0.8,-9.0
+2025-07-12-DET-IND,Kuntz Stadium,2025-07-12T18:00:00-04:00,2025-07-12T22:00Z,outdoor,outdoor_matched,kuntz,39.79,-86.189,0,2.5,347,2.4,0.6,-2.4
+2025-07-12-LA-ATX,Westlake Chaparral Stadium,2025-07-12T19:00:00-05:00,2025-07-13T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,2.9,223,2.8,0.7,2.8
+2025-07-13-PHI-NY,The Stadium at Memorial Field,2025-07-13T13:00:00-04:00,2025-07-13T17:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-07-18-CAR-ATX,Westlake Chaparral Stadium,2025-07-18T19:00:00-05:00,2025-07-19T00:00Z,outdoor,outdoor_matched,westlake,30.27764,-97.81329,30,5.5,141,2.0,5.1,2.0
+2025-07-18-MIN-SLC,Zion Bank Stadium,2025-07-18T19:00:00-06:00,2025-07-19T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,4.0,18,4.0,0.1,-4.0
+2025-07-18-SEA-COL,Colorado School of Mines,2025-07-18T19:00:00-06:00,2025-07-19T01:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,3.0,160,0.0,3.0,0.0
+2025-07-19-BOS-NY,The Stadium at Memorial Field,2025-07-19T18:00:00-04:00,2025-07-19T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-07-19-CAR-HTX,Sabercats Stadium,2025-07-19T19:30:00-05:00,2025-07-20T00:30Z,outdoor,outdoor_matched,sabercats,29.6348,-95.39102,0,6.1,158,5.6,2.3,5.6
+2025-07-19-DC-PHI,Turf Field at Neumann,2025-07-19T18:00:00-04:00,2025-07-19T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-07-19-ORE-SEA,Interbay Stadium,2025-07-19T18:00:00-07:00,2025-07-20T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2025-07-19-PIT-IND,Kuntz Stadium,2025-07-19T18:00:00-04:00,2025-07-19T22:00Z,outdoor,outdoor_matched,kuntz,39.79,-86.189,0,9.2,216,7.4,5.4,7.4
+2025-07-19-SD-OAK,Fremont High School,2025-07-19T15:00:00-07:00,2025-07-19T22:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,8.7,267,7.3,4.7,7.3
+2025-07-19-TOR-MTL,Complexe Sportif Claude-Robillard,2025-07-19T13:00:00-04:00,2025-07-19T17:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,10.3,243,7.0,7.5,7.0
+2025-07-20-CHI-MAD,Breese Stevens Field,2025-07-20T17:00:00-05:00,2025-07-20T22:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,4.5,99,2.6,3.6,-2.6
+2025-07-20-DET-MIN,Sea Foam Stadium,2025-07-20T17:00:00-05:00,2025-07-20T22:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,6.6,104,1.6,6.4,1.6
+2025-07-20-LV-LA,Great Park Championship Stadium,2025-07-20T14:00:00-07:00,2025-07-20T21:00Z,outdoor,outdoor_matched,irvine,33.67446,-117.739335,0,7.5,222,5.6,5.0,5.6
+2026-04-24-ATL-HTX,Mercer Stadium,2026-04-24T19:30:00-05:00,2026-04-25T00:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-04-24-CAR-SD,Mission Bay High School,2026-04-24T19:00:00-07:00,2026-04-25T02:00Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,8.6,230,7.8,3.6,7.8
+2026-04-25-ATL-ATX,The Pitch,2026-04-25T19:00:00-05:00,2026-04-26T00:00Z,outdoor,outdoor_matched,parmer,30.40696,-97.65198,0,7.3,169,7.2,1.4,7.2
+2026-04-25-CAR-LV,Bonanza High School,2026-04-25T19:00:00-07:00,2026-04-26T02:00Z,outdoor,outdoor_matched,bonanza,36.1528,-115.23524,175,12.4,219,8.9,8.6,-8.9
+2026-04-25-DC-BOS,Hormel Stadium,2026-04-25T19:00:00-04:00,2026-04-25T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,5.7,148,1.8,5.4,1.8
+2026-04-26-ORE-OAK,Fremont High School,2026-04-26T15:30:00-07:00,2026-04-26T22:30Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,10.8,265,8.9,6.1,8.9
+2026-05-01-ORE-SLC,Zion Bank Stadium,2026-05-01T19:00:00-06:00,2026-05-02T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,6.7,320,3.3,5.8,-3.3
+2026-05-01-TOR-NY,The Stadium at Memorial Field,2026-05-01T19:00:00-04:00,2026-05-01T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-02-ATX-HTX,Dulles High School,2026-05-02T19:30:00-05:00,2026-05-03T00:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-02-CHI-MIN,Sea Foam Stadium,2026-05-02T18:00:00-05:00,2026-05-02T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,7.9,260,1.4,7.8,1.4
+2026-05-02-COL-SEA,Interbay Stadium,2026-05-02T12:00:00-07:00,2026-05-02T19:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-02-MTL-BOS,Hormel Stadium,2026-05-02T14:00:00-04:00,2026-05-02T18:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,9.1,168,5.6,7.2,5.6
+2026-05-02-SLC-OAK,Fremont High School,2026-05-02T18:00:00-07:00,2026-05-03T01:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,10.9,260,8.3,7.0,8.3
+2026-05-02-TOR-PHI,Neumann University turf field,2026-05-02T19:00:00-04:00,2026-05-02T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-03-COL-ORE,University of Oregon - Portland,2026-05-03T14:00:00-07:00,2026-05-03T21:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-03-MTL-DC,"Carlini Field, Catholic U",2026-05-03T17:00:00-04:00,2026-05-03T21:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,10.0,292,6.8,7.3,6.8
+2026-05-08-ATL-LV,Bonanza High School,2026-05-08T19:00:00-07:00,2026-05-09T02:00Z,outdoor,outdoor_matched,bonanza,36.1528,-115.23524,175,6.3,253,1.3,6.2,-1.3
+2026-05-09-ATL-SD,Mission Bay High School,2026-05-09T18:30:00-07:00,2026-05-10T01:30Z,outdoor,outdoor_matched,mission_bay,32.79834,-117.22415,25,6.7,247,5.1,4.5,5.1
+2026-05-09-HTX-ATX,The Pitch,2026-05-09T19:00:00-05:00,2026-05-10T00:00Z,outdoor,outdoor_matched,parmer,30.40696,-97.65198,0,4.4,108,1.4,4.2,1.4
+2026-05-09-MAD-IND,Kuntz Stadium,2026-05-09T18:00:00-04:00,2026-05-09T22:00Z,outdoor,outdoor_matched,kuntz,39.79,-86.189,0,10.9,256,2.6,10.6,2.6
+2026-05-09-MTL-TOR,Varsity Stadium,2026-05-09T16:00:00-04:00,2026-05-09T20:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,15.9,167,15.9,0.6,-15.9
+2026-05-09-OAK-SEA,Interbay Stadium,2026-05-09T15:00:00-07:00,2026-05-09T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-09-PHI-CAR,Durham County Memorial Stadium,2026-05-09T19:30:00-04:00,2026-05-09T23:30Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,5.7,193,1.8,5.5,1.8
+2026-05-09-SLC-COL,Pinnacle Athletic Complex,2026-05-09T13:30:00-06:00,2026-05-09T19:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-10-DC-NY,The Stadium at Memorial Field,2026-05-10T13:00:00-04:00,2026-05-10T17:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-10-MTL-PIT,F.N.B. Stadium,2026-05-10T14:00:00-04:00,2026-05-10T18:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,4.9,319,4.6,1.6,4.6
+2026-05-10-OAK-ORE,University of Oregon - Portland,2026-05-10T14:00:00-07:00,2026-05-10T21:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-15-COL-DC,"Carlini Field, Catholic U",2026-05-15T19:00:00-04:00,2026-05-15T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,2.3,331,0.2,2.3,0.2
+2026-05-15-LV-HTX,Dulles High School,2026-05-15T19:30:00-05:00,2026-05-16T00:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-15-MAD-PIT,F.N.B. Stadium,2026-05-15T19:00:00-04:00,2026-05-15T23:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,3.6,244,2.0,3.0,2.0
+2026-05-15-MIN-IND,Kuntz Stadium,2026-05-15T19:00:00-04:00,2026-05-15T23:00Z,outdoor,outdoor_matched,kuntz,39.79,-86.189,0,8.6,159,8.0,3.1,8.0
+2026-05-16-BOS-MTL,Complexe sportif Claude-Robillard,2026-05-16T18:00:00-04:00,2026-05-16T22:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,9.7,232,5.1,8.2,5.1
+2026-05-16-CAR-ATL,Silverbacks Park,2026-05-16T19:30:00-04:00,2026-05-16T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,3.6,149,3.0,1.8,3.0
+2026-05-16-COL-NY,The Stadium at Memorial Field,2026-05-16T19:00:00-04:00,2026-05-16T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-16-LV-ATX,The Pitch,2026-05-16T19:00:00-05:00,2026-05-17T00:00Z,outdoor,outdoor_matched,parmer,30.40696,-97.65198,0,13.0,154,11.7,5.7,11.7
+2026-05-16-MIN-CHI,ETHS Lazier Field,2026-05-16T18:00:00-05:00,2026-05-16T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-16-SEA-ORE,University of Oregon - Portland,2026-05-16T17:15:00-07:00,2026-05-17T00:15Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-17-SD-OAK,Fremont High School,2026-05-17T15:00:00-07:00,2026-05-17T22:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,11.5,323,10.6,4.5,10.6
+2026-05-23-ATL-CAR,Durham County Memorial Stadium,2026-05-23T19:00:00-04:00,2026-05-23T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,5.5,8,1.2,5.4,-1.2
+2026-05-23-NY-DC,"Carlini Field, Catholic U",2026-05-23T19:00:00-04:00,2026-05-23T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,7.5,54,7.4,1.4,-7.4
+2026-05-23-SD-LV,Bonanza High School,2026-05-23T19:00:00-07:00,2026-05-24T02:00Z,outdoor,outdoor_matched,bonanza,36.1528,-115.23524,175,10.7,175,10.7,0.0,-10.7
+2026-05-23-TOR-MTL,Complexe sportif Claude-Robillard,2026-05-23T13:00:00-04:00,2026-05-23T17:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,7.5,98,7.3,1.6,-7.3
+2026-05-24-PHI-BOS,Hormel Stadium,2026-05-24T14:00:00-04:00,2026-05-24T18:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,11.3,88,7.6,8.4,-7.6
+2026-05-29-CHI-IND,Kuntz Stadium,2026-05-29T19:00:00-04:00,2026-05-29T23:00Z,outdoor,outdoor_matched,kuntz,39.79,-86.189,0,3.1,156,2.8,1.3,2.8
+2026-05-29-DC-TOR,Varsity Stadium,2026-05-29T19:00:00-04:00,2026-05-29T23:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,13.6,303,10.1,9.1,10.1
+2026-05-29-ORE-COL,Marv Kay Stadium,2026-05-29T19:00:00-06:00,2026-05-30T01:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,3.6,30,2.8,2.3,-2.8
+2026-05-29-PIT-NY,The Stadium at Memorial Field,2026-05-29T19:30:00-04:00,2026-05-29T23:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-30-CAR-ATL,Silverbacks Park,2026-05-30T19:30:00-04:00,2026-05-30T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,2.0,240,1.0,1.8,1.0
+2026-05-30-DC-MTL,Complexe sportif Claude-Robillard,2026-05-30T18:00:00-04:00,2026-05-30T22:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,3.3,76,2.7,1.8,-2.7
+2026-05-30-ORE-SLC,Providence Hall High School,2026-05-30T19:00:00-06:00,2026-05-31T01:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-30-PIT-PHI,Neumann University turf field,2026-05-30T18:00:00-04:00,2026-05-30T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-30-SEA-HTX,Dulles High School,2026-05-30T19:00:00-05:00,2026-05-31T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-05-31-BOS-TOR,Varsity Stadium,2026-05-31T14:00:00-04:00,2026-05-31T18:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,10.3,294,6.5,8.0,6.5
+2026-05-31-MIN-MAD,Breese Stevens Field,2026-05-31T17:00:00-05:00,2026-05-31T22:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,5.2,97,3.2,4.1,-3.2
+2026-05-31-SEA-ATX,The Pitch,2026-05-31T12:00:00-05:00,2026-05-31T17:00Z,outdoor,outdoor_matched,parmer,30.40696,-97.65198,0,9.0,170,8.9,1.6,8.9
+2026-06-05-ATX-SD,Clairemont High School,2026-06-05T19:00:00-07:00,2026-06-06T02:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-06-05-CAR-DC,"Carlini Field, Catholic U",2026-06-05T19:00:00-04:00,2026-06-05T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,5.0,260,4.8,1.3,4.8
+2026-06-05-COL-SLC,Zion Bank Stadium,2026-06-05T19:00:00-06:00,2026-06-06T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,3.6,32,3.5,0.7,-3.5
+2026-06-05-MAD-CHI,ETHS Lazier Field,2026-06-05T19:00:00-05:00,2026-06-06T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-06-05-NY-BOS,Hormel Stadium,2026-06-05T19:00:00-04:00,2026-06-05T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,5.6,139,0.9,5.5,0.9
+2026-06-06-ATX-LV,Bonanza High School,2026-06-06T19:00:00-07:00,2026-06-07T02:00Z,outdoor,outdoor_matched,bonanza,36.1528,-115.23524,175,13.6,211,11.0,8.0,-11.0
+2026-06-06-BOS-PHI,Neumann University turf field,2026-06-06T19:00:00-04:00,2026-06-06T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-06-06-CAR-PIT,F.N.B. Stadium,2026-06-06T19:00:00-04:00,2026-06-06T23:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,6.2,248,3.8,4.9,3.8
+2026-06-06-COL-OAK,Fremont High School,2026-06-06T18:00:00-07:00,2026-06-07T01:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,13.8,270,12.0,6.9,12.0
+2026-06-06-IND-MIN,Sea Foam Stadium,2026-06-06T18:00:00-05:00,2026-06-06T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,4.6,97,0.6,4.6,0.6
+2026-06-06-NY-MTL,Complexe sportif Claude-Robillard,2026-06-06T19:00:00-04:00,2026-06-06T23:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,9.3,202,0.3,9.3,0.3
+2026-06-12-BOS-NY,The Stadium at Memorial Field,2026-06-12T19:00:00-04:00,2026-06-12T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-06-12-HTX-ATL,Silverbacks Park,2026-06-12T20:00:00-04:00,2026-06-13T00:00Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,4.8,275,0.4,4.8,-0.4
+2026-06-12-MIN-OAK,Fremont High School,2026-06-12T19:00:00-07:00,2026-06-13T02:00Z,outdoor,outdoor_matched,oak_fremont,37.7747,-122.21054,120,7.7,241,4.0,6.6,4.0
+2026-06-12-SLC-ORE,University of Oregon - Portland,2026-06-12T19:00:00-07:00,2026-06-13T02:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-06-13-BOS-DC,"Carlini Field, Catholic U",2026-06-13T19:00:00-04:00,2026-06-13T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,4.6,292,3.1,3.4,3.1
+2026-06-13-HTX-CAR,Durham County Memorial Stadium,2026-06-13T19:00:00-04:00,2026-06-13T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,3.5,351,0.2,3.5,0.2
+2026-06-13-MIN-LV,Bonanza High School,2026-06-13T19:00:00-07:00,2026-06-14T02:00Z,outdoor,outdoor_matched,bonanza,36.1528,-115.23524,175,9.6,194,9.1,3.1,-9.1
+2026-06-13-MTL-PHI,Neumann University turf field,2026-06-13T18:00:00-04:00,2026-06-13T22:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-06-13-PIT-TOR,Varsity Stadium,2026-06-13T18:00:00-04:00,2026-06-13T22:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,14.4,221,8.1,11.9,-8.1
+2026-06-13-SD-COL,Marv Kay Stadium,2026-06-13T17:00:00-06:00,2026-06-13T23:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,7.4,49,6.9,2.7,-6.9
+2026-06-13-SLC-SEA,Interbay Stadium,2026-06-13T17:00:00-07:00,2026-06-14T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-06-14-CHI-PIT,F.N.B. Stadium,2026-06-14T14:00:00-04:00,2026-06-14T18:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,10.9,212,0.4,10.9,0.4
+2026-06-14-IND-MAD,Breese Stevens Field,2026-06-14T17:00:00-05:00,2026-06-14T22:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,12.5,323,1.7,12.4,-1.7
+2026-06-18-SLC-MAD,Breese Stevens Field,2026-06-18T19:00:00-05:00,2026-06-19T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,6.0,284,3.1,5.1,3.1
+2026-06-19-LV-ATL,Silverbacks Park,2026-06-19T20:00:00-04:00,2026-06-20T00:00Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,4.1,317,3.0,2.8,-3.0
+2026-06-19-SD-ATX,The Pitch,2026-06-19T19:00:00-05:00,2026-06-20T00:00Z,outdoor,outdoor_matched,parmer,30.40696,-97.65198,0,7.9,97,1.0,7.8,1.0
+2026-06-19-SLC-MIN,Sea Foam Stadium,2026-06-19T19:00:00-05:00,2026-06-20T00:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,10.8,308,6.6,8.5,-6.6
+2026-06-19-TOR-ORE,University of Oregon - Portland,2026-06-19T19:00:00-07:00,2026-06-20T02:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-06-20-CHI-IND,Kuntz Stadium,2026-06-20T18:00:00-04:00,2026-06-20T22:00Z,outdoor,outdoor_matched,kuntz,39.79,-86.189,0,9.5,296,4.2,8.5,-4.2
+2026-06-20-LV-CAR,Durham County Memorial Stadium,2026-06-20T19:30:00-04:00,2026-06-20T23:30Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,4.5,232,3.8,2.5,3.8
+2026-06-20-PHI-BOS,Hormel Stadium,2026-06-20T19:00:00-04:00,2026-06-20T23:00Z,outdoor,outdoor_matched,hormel,42.4084298,-71.0969969,40,7.9,293,2.3,7.6,2.3
+2026-06-20-SD-HTX,Dulles High School,2026-06-20T19:00:00-05:00,2026-06-21T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-06-20-TOR-SEA,Interbay Stadium,2026-06-20T17:00:00-07:00,2026-06-21T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-06-21-MAD-CHI,ETHS Lazier Field,2026-06-21T18:00:00-05:00,2026-06-21T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-06-26-ATL-CAR,Durham County Memorial Stadium,2026-06-26T19:00:00-04:00,2026-06-26T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,6.8,184,1.1,6.7,1.1
+2026-06-26-HTX-LV,Bonanza High School,2026-06-26T19:00:00-07:00,2026-06-27T02:00Z,outdoor,outdoor_matched,bonanza,36.1528,-115.23524,175,15.8,211,12.8,9.3,-12.8
+2026-06-26-OAK-COL,Marv Kay Stadium,2026-06-26T19:00:00-06:00,2026-06-27T01:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,4.7,172,1.0,4.6,1.0
+2026-06-26-ORE-SEA,Interbay Stadium,2026-06-26T19:00:00-07:00,2026-06-27T02:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-06-27-HTX-SD,Torrey Pines HS,2026-06-27T18:30:00-07:00,2026-06-28T01:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-06-27-MAD-IND,Kuntz Stadium,2026-06-27T18:00:00-04:00,2026-06-27T22:00Z,outdoor,outdoor_matched,kuntz,39.79,-86.189,0,3.7,157,3.4,1.4,3.4
+2026-06-27-OAK-SLC,Zion Bank Stadium,2026-06-27T19:00:00-06:00,2026-06-28T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,11.2,355,10.2,4.7,-10.2
+2026-07-01-NY-PHI,Neumann University turf field,2026-07-01T19:00:00-04:00,2026-07-01T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-07-03-CHI-MIN,Sea Foam Stadium,2026-07-03T19:00:00-05:00,2026-07-04T00:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,2.1,252,0.6,2.0,0.6
+2026-07-03-DC-PHI,Neumann University turf field,2026-07-03T19:00:00-04:00,2026-07-03T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-07-03-IND-MAD,Breese Stevens Field,2026-07-03T19:00:00-05:00,2026-07-04T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,3.4,216,3.4,0.5,3.4
+2026-07-03-SEA-COL,Marv Kay Stadium,2026-07-03T19:00:00-06:00,2026-07-04T01:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,8.2,315,3.5,7.4,3.5
+2026-07-04-LV-SD,Torrey Pines HS,2026-07-04T16:00:00-07:00,2026-07-04T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-07-04-SEA-SLC,Zion Bank Stadium,2026-07-04T19:00:00-06:00,2026-07-05T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,7.5,349,6.4,3.9,-6.4
+2026-07-05-IND-CHI,ETHS Lazier Field,2026-07-05T16:00:00-05:00,2026-07-05T21:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-07-05-MIN-PIT,F.N.B. Stadium,2026-07-05T14:00:00-04:00,2026-07-05T18:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,2.9,189,1.0,2.7,-1.0
+2026-07-05-TOR-MTL,Complexe sportif Claude-Robillard,2026-07-05T13:00:00-04:00,2026-07-05T17:00Z,outdoor,outdoor_matched,claude,45.55415,-73.63667,110,2.7,315,2.4,1.1,2.4
+2026-07-10-ATX-CAR,Durham County Memorial Stadium,2026-07-10T19:00:00-04:00,2026-07-10T23:00Z,outdoor,outdoor_matched,durham,36.0351435,-78.9027857,85,4.1,221,2.9,2.8,2.9
+2026-07-10-NY-CHI,ETHS Lazier Field,2026-07-10T19:00:00-05:00,2026-07-11T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-07-10-PIT-MAD,Breese Stevens Field,2026-07-10T19:00:00-05:00,2026-07-11T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,4.6,43,4.6,0.2,-4.6
+2026-07-10-SEA-ORE,University of Oregon - Portland,2026-07-10T19:00:00-07:00,2026-07-11T02:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-07-11-ATX-ATL,Silverbacks Park,2026-07-11T19:30:00-04:00,2026-07-11T23:30Z,outdoor,outdoor_matched,silverbacks,33.8915,-84.2553,0,1.4,227,0.9,1.0,0.9
+2026-07-11-BOS-MIN,Sea Foam Stadium,2026-07-11T18:00:00-05:00,2026-07-11T23:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,5.9,205,5.3,2.5,5.3
+2026-07-11-PHI-DC,"Carlini Field, Catholic U",2026-07-11T19:00:00-04:00,2026-07-11T23:00Z,outdoor,outdoor_matched,carlini,38.94623,-77.00165,65,4.4,56,4.3,0.7,-4.3
+2026-07-11-PIT-IND,Kuntz Stadium,2026-07-11T18:00:00-04:00,2026-07-11T22:00Z,outdoor,outdoor_matched,kuntz,39.79,-86.189,0,3.0,63,1.4,2.7,-1.4
+2026-07-12-NY-TOR,Varsity Stadium,2026-07-12T14:00:00-04:00,2026-07-12T18:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,4.9,117,3.3,3.6,-3.3
+2026-07-17-ATX-HTX,Berry Center,2026-07-17T19:30:00-05:00,2026-07-18T00:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-07-17-CHI-MAD,Breese Stevens Field,2026-07-17T19:00:00-05:00,2026-07-18T00:00Z,outdoor,outdoor_matched,breese,43.08306,-89.37306,45,9.3,239,9.0,2.2,9.0
+2026-07-17-OAK-SLC,Zion Bank Stadium,2026-07-17T19:00:00-06:00,2026-07-18T01:00Z,outdoor,outdoor_matched,zions,40.48389,-111.97944,20,1.3,38,1.2,0.4,-1.2
+2026-07-17-PHI-NY,The Stadium at Memorial Field,2026-07-17T19:00:00-04:00,2026-07-17T23:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-07-18-HTX-ATX,The Pitch,2026-07-18T19:00:00-05:00,2026-07-19T00:00Z,outdoor,outdoor_matched,parmer,30.40696,-97.65198,0,7.4,160,7.0,2.5,7.0
+2026-07-18-IND-TOR,Varsity Stadium,2026-07-18T18:00:00-04:00,2026-07-18T22:00Z,outdoor,outdoor_matched,toronto_varsity,43.66706,-79.39719,165,15.6,307,12.3,9.6,12.3
+2026-07-18-LV-SD,Clairemont High School,2026-07-18T18:30:00-07:00,2026-07-19T01:30Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-07-18-OAK-COL,Marv Kay Stadium,2026-07-18T19:00:00-06:00,2026-07-19T01:00Z,outdoor,outdoor_matched,marv_kay,39.75312,-105.22748,70,4.8,81,4.7,0.9,-4.7
+2026-07-18-ORE-SEA,Interbay Stadium,2026-07-18T17:00:00-07:00,2026-07-19T00:00Z,unreviewed,venue_unreviewed,,,,,,,,,
+2026-07-19-IND-PIT,F.N.B. Stadium,2026-07-19T18:00:00-04:00,2026-07-19T22:00Z,outdoor,outdoor_matched,fnb,40.43611,-80.00944,120,5.9,339,4.6,3.7,4.6
+2026-07-19-MAD-MIN,Sea Foam Stadium,2026-07-19T17:00:00-05:00,2026-07-19T22:00Z,outdoor,outdoor_matched,sea_foam,44.9504,-93.158,0,8.2,185,8.2,0.7,8.2

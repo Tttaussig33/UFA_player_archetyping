@@ -1,0 +1,30 @@
+{
+  "comparison_version": 1,
+  "scope": "Compare cumulative 2026-only history with cumulative 2021-onward history on identical 2026 development throws",
+  "base_protocol": "modeling_protocol.json",
+  "history_windows": {
+    "2026_only": "Eligible attempts from strictly earlier dates in 2026",
+    "all_seasons": "Eligible attempts from strictly earlier dates across 2021-2026"
+  },
+  "fitting_targets": "2026 games through June 14 only, identical for both windows",
+  "validation_targets": "2026 games June 15 through July 5 only, identical for every model",
+  "test_targets": "Existing July 6 onward 2026 test cohort remains reserved and unscored",
+  "eligibility": "Same physical events, completion-credit outcome, valid cp, finite geometry, distance >=1.5 yards; no O-line or long-field restrictions",
+  "old_missing_coordinates": "Exclude from history because primary-cohort distance eligibility cannot be established; verify exclusions against the original audit",
+  "identity": "Stable thrower ID, with no roster join; unknown IDs never acquire shared history",
+  "c1": "Refit shared coefficients on the same 2026 fitting rows using each history window. Select k separately from the unchanged base-protocol grid using validation log loss. Also report the paired window comparison at the original selected k.",
+  "c2": "Fit a,b,tau once using only 2026 fitting rows. Hold them identical across windows; older throws update player posteriors only. This directly tests adding history under the existing model. It assumes one persistent player adjustment across the history window; no decay or season effects are introduced.",
+  "selection": "Use validation log loss; within 1e-10 prefer 2026-only, C1 over C2, and larger k within a C1 grid. Keep B preferred unless a history model improves validation loss by more than 1e-10.",
+  "comparisons": [
+    "C1 all-seasons minus C1 2026-only, each window's selected k",
+    "C1 all-seasons minus C1 2026-only, original selected k for both",
+    "C2 all-seasons minus C2 2026-only",
+    "Each history version minus B"
+  ],
+  "uncertainty": "Base-protocol paired whole-game bootstrap with throw-weighted primary estimate and equal-game-weight sensitivity; descriptive validation intervals conditional on selected models and history path",
+  "c2_prediction_orders": [161, 321, 481, 641],
+  "c2_probability_convergence_tolerance": 0.0000001,
+  "c2_numerical_check": "Compare successive quadrature orders before scoring; use a common converged order for both windows. Higher orders address numerical accuracy, never validation performance.",
+  "preservation": "Original cp/cpoe, source exports, first-run results and first-run predictions remain unchanged. Save this comparison separately.",
+  "provenance": "2026 exclusion from original xCP fitting/tuning remains unverified. Older xCP predictions may be in-sample; treat this as an exploratory history sensitivity analysis."
+}

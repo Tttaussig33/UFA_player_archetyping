@@ -1,0 +1,441 @@
+{
+  "completed_at_utc": "2026-11-30T21:35:05.416933+00:00",
+  "settings_locked_at_utc": "2026-11-30T21:35:04.767734+00:00",
+  "protocol_sha256": "0f428429bcd7e9eb5fb1f36699bdd2b969e2fd63b9c23df83049976f8e06976e",
+  "verified_export_sha256": {
+    "throws": "10fbc9e30efe263bbfdf626a182afd28e7bacc5bc2326f97232e404d02621025",
+    "games": "1fba1f00bff914bd89e358d9cce145767c63c7027945c73957190c527adafef6"
+  },
+  "preserved_previous_output_sha256": {
+    "modeling_results.json": "07e8e69939c9ace22afd827bd409ebb8ffb80acd9b3ea0286fb8812edb76383c",
+    "modeling_results.md": "738fd12f85de567558c805f3f414acd0b73ccfeb26659d155d205d78639fd1fd",
+    "validation_selection.json": "5d30d77b0e3ab0c2dad063bfc261d6ae18af4629df83ddba38c028658349a214",
+    "history_comparison_results.json": "53ebd0f89fff6c5d7cb3e2fb1da9497f9a11966b09ecb08508bb77745d7e8704",
+    "history_comparison_results.md": "4e8a288d2e21bafc7039dacfbcd9dfcde2f83bb79da0e4af4e3b084eeb9877bd",
+    "artifacts/validation_predictions.csv.gz": "f29a00f353955f1dfb783d8ced096c45537ed82352b39a93e6970a9db7b7fc6e"
+  },
+  "source_sha256": {
+    "run_xgboost.py": "3cb303299472f5380ed3895049f04911b2f531f77b5c2cc662dafc75f9832328",
+    "xgboost_models.py": "8f5ada8331e65b935cab3fba635d82431a4cca42f745e8acae00447b4ec0de13",
+    "xgboost_reporting.py": "d759853c85f2dad82e6f70905fee4a932950b3d0170f0226984cb8c8a5b6f026",
+    "modeling_data.py": "a8ac6b655b67baad8896f6438376054da61d2bf1b9c7ac24d79f1d7c604db0a2",
+    "modeling_models.py": "6a5c1a5805f6a386ed5e19341814d7c453f0dd21f075af1a97388112fd13f268",
+    "modeling_evaluation.py": "bab479d4845648040353a57015644d8d0675327a7bc2e1057fa8c1590f936ea5",
+    "test_xgboost.py": "1d2bb22884a190e861c0b44effe19031d75c76b1910f81cb6ed1910ab02f9d2e",
+    "requirements.txt": "03d454a48677e2109b63f7bfbc11e5e3067c164cd8879327ed70116f923eafaf",
+    "research_python.sh": "1f7637b6cc1c9ee649f3a590b55d140523f4e2e431e0fd1b413b06b0ef151c8b"
+  },
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "xgboost": "3.4.1",
+    "optuna": "5.1.0",
+    "scikit-learn": "1.9.1"
+  },
+  "data": {
+    "season_records": 78847,
+    "physical_attempts": 78784,
+    "missing_cp_physical": 18,
+    "all_distances_with_cp": 78766,
+    "cohort_throws": 77686,
+    "cohort_games": 142,
+    "known_players": 746,
+    "unknown_thrower_attempts": 9,
+    "splits": {
+      "fit": {
+        "throws": 43791,
+        "games": 80,
+        "first_date": "2026-04-24",
+        "last_date": "2026-06-14"
+      },
+      "validation": {
+        "throws": 15737,
+        "games": 29,
+        "first_date": "2026-06-18",
+        "last_date": "2026-07-05"
+      },
+      "test": {
+        "throws": 18158,
+        "games": 33,
+        "first_date": "2026-07-10",
+        "last_date": "2026-08-28"
+      }
+    }
+  },
+  "test_predictions_produced": false,
+  "test_metrics_produced": false,
+  "history_season": 2026,
+  "selection": {
+    "X0": {
+      "trial": 22,
+      "settings": {
+        "max_depth": 1,
+        "eta": 0.017703450326942434,
+        "min_child_weight": 10,
+        "lambda": 8.651052517275582,
+        "subsample": 0.8707665341660962,
+        "num_boost_round": 200
+      },
+      "pooled_inner_log_loss": 0.16423695946091005,
+      "fold_log_losses": [
+        0.1742106615092318,
+        0.15942983856801105,
+        0.16130494655994748
+      ],
+      "completed_trials": 24,
+      "features": [
+        "research_logit_xcp"
+      ]
+    },
+    "X1": {
+      "trial": 10,
+      "settings": {
+        "max_depth": 3,
+        "eta": 0.010428509536359935,
+        "min_child_weight": 100,
+        "lambda": 92.87695294988848,
+        "subsample": 0.8933720033325941,
+        "num_boost_round": 25
+      },
+      "pooled_inner_log_loss": 0.16418809642182186,
+      "fold_log_losses": [
+        0.17361485937860638,
+        0.15974493755064503,
+        0.16122505984762886
+      ],
+      "completed_trials": 24,
+      "features": [
+        "research_logit_xcp",
+        "research_log1p_prior_attempts",
+        "research_log1p_prior_games"
+      ]
+    },
+    "X2": {
+      "trial": 23,
+      "settings": {
+        "max_depth": 1,
+        "eta": 0.07022413257430275,
+        "min_child_weight": 5,
+        "lambda": 6.136155301445023,
+        "subsample": 0.8185905711665609,
+        "num_boost_round": 50
+      },
+      "pooled_inner_log_loss": 0.16396220919516052,
+      "fold_log_losses": [
+        0.1740842209199598,
+        0.15899223517972805,
+        0.16116124659664702
+      ],
+      "completed_trials": 24,
+      "features": [
+        "research_logit_xcp",
+        "research_log1p_prior_attempts",
+        "research_log1p_prior_games",
+        "research_shrunk_prior_performance_pp"
+      ]
+    }
+  },
+  "inner_folds": [
+    {
+      "training_throws": 14669,
+      "training_games": 27,
+      "train_last_date": "2026-05-10",
+      "assessment_throws": 8576,
+      "assessment_games": 16,
+      "assessment_first_date": "2026-05-15",
+      "assessment_last_date": "2026-05-24"
+    },
+    {
+      "training_throws": 23245,
+      "training_games": 43,
+      "train_last_date": "2026-05-24",
+      "assessment_throws": 13489,
+      "assessment_games": 24,
+      "assessment_first_date": "2026-05-29",
+      "assessment_last_date": "2026-06-06"
+    },
+    {
+      "training_throws": 36734,
+      "training_games": 67,
+      "train_last_date": "2026-06-06",
+      "assessment_throws": 7057,
+      "assessment_games": 13,
+      "assessment_first_date": "2026-06-12",
+      "assessment_last_date": "2026-06-14"
+    }
+  ],
+  "validation_no_history_throws": 298,
+  "serialization_max_probability_error": {
+    "X0": 0.0,
+    "X1": 0.0,
+    "X2": 0.0
+  },
+  "validation_scores": {
+    "A": {
+      "n": 15737,
+      "log_loss": 0.15354251776387756,
+      "brier": 0.03991409009805891,
+      "mean_prediction": 0.9486482104749943,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.22954255420356562,
+      "calibration_intercept": 0.05278477894722531,
+      "calibration_slope": 1.0019430772240185
+    },
+    "B": {
+      "n": 15737,
+      "log_loss": 0.15363132592501946,
+      "brier": 0.039897932641228345,
+      "mean_prediction": 0.9476698992733691,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.32737367436608267,
+      "calibration_intercept": 0.02441725701439226,
+      "calibration_slope": 1.0248589839197375
+    },
+    "C1": {
+      "n": 15737,
+      "log_loss": 0.15292773828114936,
+      "brier": 0.03971015336597684,
+      "mean_prediction": 0.9479699060854395,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.29737299315903964,
+      "calibration_intercept": 0.0196978654772592,
+      "calibration_slope": 1.0239030212978193
+    },
+    "X0": {
+      "n": 15737,
+      "log_loss": 0.1532720292006345,
+      "brier": 0.03980148666600711,
+      "mean_prediction": 0.9478414294696895,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.31022065473403915,
+      "calibration_intercept": -0.005266760012736011,
+      "calibration_slope": 1.0362832845709375
+    },
+    "X1": {
+      "n": 15737,
+      "log_loss": 0.153301471512282,
+      "brier": 0.03986091796503934,
+      "mean_prediction": 0.9489869841885716,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.1956651828458278,
+      "calibration_intercept": 0.037723206802488335,
+      "calibration_slope": 1.0049148053585966
+    },
+    "X2": {
+      "n": 15737,
+      "log_loss": 0.15268392272456818,
+      "brier": 0.039653460283499614,
+      "mean_prediction": 0.949258973817855,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.16846621991749577,
+      "calibration_intercept": -0.040858519308211515,
+      "calibration_slope": 1.036511157986402
+    }
+  },
+  "comparisons": {
+    "X2_minus_X1": {
+      "games": 29,
+      "replicates": 10000,
+      "seed": 20261124,
+      "direction": "new minus reference; negative favors new",
+      "limitation": "Development intervals; validation was used to select models. Conditional on fitted models and recorded history path.",
+      "metrics": {
+        "log_loss": {
+          "difference": -0.0006175487877138004,
+          "game_bootstrap_95_interval": [
+            -0.0013809675150883406,
+            -3.432049404048293e-05
+          ],
+          "equal_game_weight_difference": -0.0006617860935186585,
+          "equal_game_weight_95_interval": [
+            -0.0015138600703409977,
+            -3.435726695734709e-05
+          ]
+        },
+        "brier": {
+          "difference": -0.00020745768153973123,
+          "game_bootstrap_95_interval": [
+            -0.0004204643875826551,
+            -2.1520025992056222e-05
+          ],
+          "equal_game_weight_difference": -0.00021455018753409745,
+          "equal_game_weight_95_interval": [
+            -0.0004447016819364322,
+            -1.8527558247972382e-05
+          ]
+        }
+      }
+    },
+    "X2_minus_C1": {
+      "games": 29,
+      "replicates": 10000,
+      "seed": 20261124,
+      "direction": "new minus reference; negative favors new",
+      "limitation": "Development intervals; validation was used to select models. Conditional on fitted models and recorded history path.",
+      "metrics": {
+        "log_loss": {
+          "difference": -0.00024381555658115482,
+          "game_bootstrap_95_interval": [
+            -0.0006911851802120675,
+            0.0002778472082446947
+          ],
+          "equal_game_weight_difference": -0.00020139838974646068,
+          "equal_game_weight_95_interval": [
+            -0.0006770880199048254,
+            0.0003575989518726508
+          ]
+        },
+        "brier": {
+          "difference": -5.669308247722657e-05,
+          "game_bootstrap_95_interval": [
+            -0.0001785617294346041,
+            8.686578697650485e-05
+          ],
+          "equal_game_weight_difference": -4.9764255944832677e-05,
+          "equal_game_weight_95_interval": [
+            -0.00017949875514262632,
+            0.00010718627657198644
+          ]
+        }
+      }
+    },
+    "X2_minus_X0": {
+      "games": 29,
+      "replicates": 10000,
+      "seed": 20261124,
+      "direction": "new minus reference; negative favors new",
+      "limitation": "Development intervals; validation was used to select models. Conditional on fitted models and recorded history path.",
+      "metrics": {
+        "log_loss": {
+          "difference": -0.0005881064760663194,
+          "game_bootstrap_95_interval": [
+            -0.0012669136214333587,
+            -5.42533202127121e-06
+          ],
+          "equal_game_weight_difference": -0.0006492958489635981,
+          "equal_game_weight_95_interval": [
+            -0.0013678871976594304,
+            -4.057248718555107e-05
+          ]
+        },
+        "brier": {
+          "difference": -0.00014802638250749746,
+          "game_bootstrap_95_interval": [
+            -0.00033001373724771246,
+            1.3185455659040915e-05
+          ],
+          "equal_game_weight_difference": -0.00016048677995634275,
+          "equal_game_weight_95_interval": [
+            -0.00035258193140690677,
+            5.435216156579546e-06
+          ]
+        }
+      }
+    },
+    "X1_minus_X0": {
+      "games": 29,
+      "replicates": 10000,
+      "seed": 20261124,
+      "direction": "new minus reference; negative favors new",
+      "limitation": "Development intervals; validation was used to select models. Conditional on fitted models and recorded history path.",
+      "metrics": {
+        "log_loss": {
+          "difference": 2.9442311647480924e-05,
+          "game_bootstrap_95_interval": [
+            -0.00025968900495384865,
+            0.00033875560963404734
+          ],
+          "equal_game_weight_difference": 1.2490244555060453e-05,
+          "equal_game_weight_95_interval": [
+            -0.00028824854561635544,
+            0.00033700661290220625
+          ]
+        },
+        "brier": {
+          "difference": 5.943129903223378e-05,
+          "game_bootstrap_95_interval": [
+            -2.2350098926969848e-05,
+            0.0001359991875272982
+          ],
+          "equal_game_weight_difference": 5.4063407577754736e-05,
+          "equal_game_weight_95_interval": [
+            -2.877598025848987e-05,
+            0.00013196706214762128
+          ]
+        }
+      }
+    },
+    "X0_minus_B": {
+      "games": 29,
+      "replicates": 10000,
+      "seed": 20261124,
+      "direction": "new minus reference; negative favors new",
+      "limitation": "Development intervals; validation was used to select models. Conditional on fitted models and recorded history path.",
+      "metrics": {
+        "log_loss": {
+          "difference": -0.00035929672438498016,
+          "game_bootstrap_95_interval": [
+            -0.000699539845386873,
+            -3.545760283898031e-05
+          ],
+          "equal_game_weight_difference": -0.00033182867549243455,
+          "equal_game_weight_95_interval": [
+            -0.0006877049650982822,
+            1.498164021230384e-06
+          ]
+        },
+        "brier": {
+          "difference": -9.644597522123512e-05,
+          "game_bootstrap_95_interval": [
+            -0.0001875386613426541,
+            1.1064864211315079e-06
+          ],
+          "equal_game_weight_difference": -9.067956882414794e-05,
+          "equal_game_weight_95_interval": [
+            -0.00018492286475045344,
+            8.226933875511277e-06
+          ]
+        }
+      }
+    },
+    "X2_minus_A": {
+      "games": 29,
+      "replicates": 10000,
+      "seed": 20261124,
+      "direction": "new minus reference; negative favors new",
+      "limitation": "Development intervals; validation was used to select models. Conditional on fitted models and recorded history path.",
+      "metrics": {
+        "log_loss": {
+          "difference": -0.0008585950393093843,
+          "game_bootstrap_95_interval": [
+            -0.0016894814023055067,
+            -0.00022381694632841925
+          ],
+          "equal_game_weight_difference": -0.0008994859977311139,
+          "equal_game_weight_95_interval": [
+            -0.001822976948397912,
+            -0.0002124504130296174
+          ]
+        },
+        "brier": {
+          "difference": -0.0002606298145592957,
+          "game_bootstrap_95_interval": [
+            -0.0004934639203562809,
+            -5.296641997822793e-05
+          ],
+          "equal_game_weight_difference": -0.00026702596913477547,
+          "equal_game_weight_95_interval": [
+            -0.000518912627965881,
+            -4.982420536373394e-05
+          ]
+        }
+      }
+    }
+  },
+  "lowest_validation_log_loss_model": "X2",
+  "interpretation": "Development comparison; selection and repeated players across games limit confirmatory interpretation of bootstrap intervals",
+  "original_xcp_training_excluded_2026": "Working assumption; unverified"
+}

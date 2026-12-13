@@ -27,7 +27,8 @@ def sha256(path: Path) -> str:
 
 
 def eligible_throws(throws: pd.DataFrame, games: pd.DataFrame,
-                    min_distance: float = 1.5) -> tuple[pd.DataFrame, dict]:
+                    min_distance: float = 1.5, seasons=(2026,),
+                    strict_coordinates: bool = True) -> tuple[pd.DataFrame, dict]:
     """Retain source cp/cpoe; put all new values in research_ columns."""
     if games.GameID.duplicated().any():
         raise ValueError('Duplicate game identifiers')
@@ -36,7 +37,7 @@ def eligible_throws(throws: pd.DataFrame, games: pd.DataFrame,
                          validate='many_to_one', indicator=True)
     if not frame['_merge'].eq('both').all():
         raise ValueError('Throw without a matching game')
-    frame = frame.loc[frame.Year.astype(str).eq('2026')].copy()
+    frame = frame.loc[frame.Year.astype(str).isin({str(year) for year in seasons})].copy()
     if frame.duplicated(['GameID', 'throw_sig_id']).any():
         raise ValueError('Duplicate game/throw identifiers')
     frame['source_event_type'] = pd.to_numeric(frame.source_event_type).astype(int)
@@ -47,10 +48,11 @@ def eligible_throws(throws: pd.DataFrame, games: pd.DataFrame,
         if kind not in FLAGS or not np.all(rows[['turnover', 'DroppedThrow', 'stall']].to_numpy() == FLAGS[kind]):
             raise ValueError(f'Unexpected event flags for type {kind}')
     xy = frame[['ThrowerX', 'ThrowerY', 'ReceiverX', 'ReceiverY']].to_numpy()
-    if not np.isfinite(xy).all():
-        raise ValueError('Missing or nonfinite coordinates in 2026')
+    finite_xy = np.isfinite(xy).all(axis=1)
+    if strict_coordinates and not finite_xy.all():
+        raise ValueError('Missing or nonfinite coordinates in requested seasons')
     distance = np.hypot(xy[:, 2] - xy[:, 0], xy[:, 3] - xy[:, 1])
-    if not np.allclose(distance, frame.throw_distance, atol=1e-6, rtol=0):
+    if not np.allclose(distance[finite_xy], frame.loc[finite_xy, 'throw_distance'], atol=1e-6, rtol=0):
         raise ValueError('Stored distance differs from coordinates')
     if (frame.cp.notna() & ~frame.cp.between(0, 1)).any():
         raise ValueError('Invalid nonmissing probability')
@@ -59,7 +61,7 @@ def eligible_throws(throws: pd.DataFrame, games: pd.DataFrame,
     summary = {'season_records': len(frame), 'physical_attempts': int(physical.sum()),
                'missing_cp_physical': int((physical & ~valid_cp).sum()),
                'all_distances_with_cp': int((physical & valid_cp).sum())}
-    frame = frame.loc[physical & valid_cp & frame.throw_distance.ge(min_distance)].copy()
+    frame = frame.loc[physical & valid_cp & finite_xy & frame.throw_distance.ge(min_distance)].copy()
     frame['research_y'] = frame.source_event_type.isin(SUCCESS).astype(int)
     frame['research_date'] = pd.to_datetime(frame.StartTimestamp, errors='raise').dt.strftime('%Y-%m-%d')
     if frame.research_date.isna().any():
@@ -68,8 +70,9 @@ def eligible_throws(throws: pd.DataFrame, games: pd.DataFrame,
     unknown = frame.research_player_id.str.lower().isin(UNKNOWN)
     frame.loc[unknown, 'research_player_id'] = ''
     frame['research_split'] = np.select(
-        [frame.research_date.le('2026-06-14'), frame.research_date.le('2026-07-05')],
-        ['fit', 'validation'], default='test')
+        [frame.Year.astype(int).lt(2026), frame.research_date.le('2026-06-14'),
+         frame.research_date.le('2026-07-05')],
+        ['history_only', 'fit', 'validation'], default='test')
     frame['research_huck'] = frame.throw_distance.gt(40) & (frame.ReceiverY - frame.ThrowerY).gt(30)
     frame['research_playoff'] = frame.PlayoffRound.fillna('').astype(str).ne('')
     frame = frame.drop(columns='_merge').sort_values(
@@ -114,7 +117,8 @@ def build_history(frame: pd.DataFrame) -> pd.DataFrame:
     return frame
 
 
-def load_cohort() -> tuple[pd.DataFrame, dict]:
+def read_exports() -> tuple[pd.DataFrame, pd.DataFrame, dict]:
+    """Read verified source tables once for either history-window analysis."""
     manifest = json.loads((EXPORT / 'manifest.json').read_text())
     hashes = {}
     for table in ['throws', 'games']:
@@ -129,6 +133,11 @@ def load_cohort() -> tuple[pd.DataFrame, dict]:
     throws = pd.read_csv(EXPORT / 'throws.csv', usecols=usecols, dtype=str, keep_default_na=False)
     if len(throws) != manifest['tables']['throws']['rows']:
         raise ValueError('Export row count changed')
+    return throws, games, hashes
+
+
+def load_cohort() -> tuple[pd.DataFrame, dict]:
+    throws, games, hashes = read_exports()
     frame, summary = eligible_throws(throws, games)
     expected = {'fit': (43791, 80), 'validation': (15737, 29), 'test': (18158, 33)}
     for part, (n, g) in expected.items():

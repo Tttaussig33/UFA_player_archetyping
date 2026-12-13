@@ -1,0 +1,10 @@
+{
+  "validated_pairs_against_both_raw_streams": 4524,
+  "unique_matched_points": 5462,
+  "post_break_numerator": 595,
+  "post_break_denominator": 1501,
+  "observed_runs_at_least_three": 130,
+  "unit_tests": "6 passed; see test_analysis.py",
+  "video_weather_validation": "not performed",
+  "live_multiseason_analysis": "coverage inspection only"
+}

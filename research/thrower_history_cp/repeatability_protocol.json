@@ -1,0 +1,35 @@
+{
+  "protocol_version": 1,
+  "scope": "Quick exploratory check of whether early-season performance helps predict later completion credit; no new model tuning",
+  "history_start": "2026-04-24",
+  "history_end": "2026-06-14",
+  "assessment_start": "2026-06-15",
+  "assessment_end": "2026-07-05",
+  "cohort": "The existing audited 2026 primary cohort, with the existing thrower completion-credit outcome",
+  "groups": {
+    "above": "Named thrower with eligible fitting-period history and sum(research_y - original cp) > 1e-12",
+    "at_or_below": "Named thrower with eligible fitting-period history and sum(research_y - original cp) <= 1e-12",
+    "no_history": "Unknown thrower or no eligible fitting-period history"
+  },
+  "group_rule": "Assign once from fitting-period data; retain all history lengths, show counts, and do not change groups using assessment outcomes",
+  "group_estimand": "Mean later outcome-minus-original-xCP difference between the above and at_or_below groups, weighting each later throw equally; also report mean outcome-minus-X0 to check sensitivity to general recalibration",
+  "group_uncertainty": "Whole-game and whole-player bootstrap intervals, separately; fixed earlier histories and group assignments; no claim of joint game/player coverage",
+  "frozen_history": "All validation rows use the thrower's history through June 14; no validation outcome updates any history feature",
+  "models": {
+    "A": "Original saved xCP",
+    "B": "Preserved original logistic recalibration",
+    "C1_frozen": "Preserved C1 coefficients and k=800, with fixed June 14 history; B for unknown/no-history throwers",
+    "X0": "Preserved xCP-only XGBoost predictions",
+    "X1_frozen": "Preserved history-length XGBoost model with fixed June 14 counts; X0 fallback",
+    "X2_frozen": "Preserved full-history XGBoost model with fixed June 14 performance and counts; X0 fallback"
+  },
+  "model_contrasts": [["C1_frozen", "B"], ["X2_frozen", "X1_frozen"], ["X2_frozen", "X0"], ["X2_frozen", "C1_frozen"]],
+  "metrics": ["mean log loss", "Brier score"],
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261130,
+  "fitting_policy": "Use existing fitted coefficients and saved boosters; fit no new model and run no hyperparameter search",
+  "interpretation": "Exploratory development diagnostic on already-used validation games. This does not identify a pure causal skill effect or a percentage of skill that persists. Earlier and later measurements are noisy, histories vary in length, and selection/roles/unrecorded context may contribute.",
+  "original_xcp_training_excluded_2026": "Working assumption; unverified",
+  "reserved_test": "Games from July 6 onward are excluded before any grouping, prediction or scoring; they remain unscored by this stage",
+  "preservation": "Preserve all prior model results and original cp/cpoe; save new fields and artifacts separately"
+}

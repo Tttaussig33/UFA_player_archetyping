@@ -1,0 +1,434 @@
+{
+  "method": "Linear probability models, uncertainty clustered by game. Two year slopes and three lineup contrasts against keeping seven use separate Holm corrections. Year is continuous.",
+  "year_sample": "2023\u20132026 linked timeout-free scored points; stages are fitted separately.",
+  "lineup_sample": "2021\u20132026 after one or two breaks; earlier break histories have no recorded timeout. Exclude separately logged between-point timeouts before the next start; none were flagged in this export. Keep the point if a timeout is called during play after the next lineup is chosen. Known substitutions, prior workload and prior-game covariates required.",
+  "controls": "Season, quarter, clock, score, receiving at home, stage, last point seconds, throws, possessions, receiving/pulling franchise effects, current-season hold and opponent break rates through earlier games, offensive rotation breadth, unsigned along-field and cross-field wind at game start, indoor status.",
+  "depth": "Mean effective number of offensive starters over the previous three games in the same season, using prior games with at least five and at least 80% identified offensive starting sevens. Rotation breadth measures usage, not bench talent.",
+  "year_primary": [
+    {
+      "term": "year",
+      "risk_difference_pp": -0.32167836287037693,
+      "se_pp": 0.393981477686668,
+      "ci95_pp": [
+        -1.0955865389013189,
+        0.45222981316056493
+      ],
+      "p_value": 0.41458185852286555,
+      "prior_breaks": 0,
+      "points": 12853,
+      "games": 546,
+      "p_holm": 0.41458185852286555,
+      "significant_05_holm": false
+    },
+    {
+      "term": "year",
+      "risk_difference_pp": 1.5855935879800134,
+      "se_pp": 0.8937427791468546,
+      "ci95_pp": [
+        -0.170016035884199,
+        3.341203211844226
+      ],
+      "p_value": 0.07660504745658285,
+      "prior_breaks": 1,
+      "points": 2711,
+      "games": 545,
+      "p_holm": 0.1532100949131657,
+      "significant_05_holm": false
+    }
+  ],
+  "year_unadjusted": [
+    {
+      "term": "year",
+      "risk_difference_pp": 0.017123965626568337,
+      "se_pp": 0.39407073769305984,
+      "ci95_pp": [
+        -0.7569595461819457,
+        0.7912074774350822
+      ],
+      "p_value": 0.9653555162029621,
+      "prior_breaks": 0,
+      "points": 12853,
+      "games": 546,
+      "p_holm": 0.9653555162029621,
+      "significant_05_holm": false
+    },
+    {
+      "term": "year",
+      "risk_difference_pp": 2.2382727755500693,
+      "se_pp": 0.9026695398936212,
+      "ci95_pp": [
+        0.4651280090893297,
+        4.011417542010809
+      ],
+      "p_value": 0.013454152519807777,
+      "prior_breaks": 1,
+      "points": 2711,
+      "games": 545,
+      "p_holm": 0.026908305039615554,
+      "significant_05_holm": true
+    }
+  ],
+  "lineup_primary": {
+    "n": 2475,
+    "games": 467,
+    "indoor_games": 11,
+    "raw": {
+      "0": {
+        "size": 267,
+        "sum": 171,
+        "mean": 0.6404494382022472
+      },
+      "1-3": {
+        "size": 703,
+        "sum": 493,
+        "mean": 0.701280227596017
+      },
+      "4-6": {
+        "size": 606,
+        "sum": 399,
+        "mean": 0.6584158415841584
+      },
+      "7": {
+        "size": 899,
+        "sum": 517,
+        "mean": 0.575083426028921
+      }
+    },
+    "against_no_changes": [
+      {
+        "term": "change_1-3",
+        "risk_difference_pp": 1.2469092466009464,
+        "se_pp": 3.802855828412392,
+        "ci95_pp": [
+          -6.225959978732956,
+          8.719778471934848
+        ],
+        "p_value": 0.7431439177019883,
+        "p_holm": 1.0,
+        "significant_05_holm": false
+      },
+      {
+        "term": "change_4-6",
+        "risk_difference_pp": -2.522713502590558,
+        "se_pp": 4.015939549778532,
+        "ci95_pp": [
+          -10.414306670052296,
+          5.36887966487118
+        ],
+        "p_value": 0.5301969288360392,
+        "p_holm": 1.0,
+        "significant_05_holm": false
+      },
+      {
+        "term": "change_7",
+        "risk_difference_pp": -11.141714863740868,
+        "se_pp": 4.247780730543286,
+        "ci95_pp": [
+          -19.488891651269867,
+          -2.7945380762118694
+        ],
+        "p_value": 0.009002866291827345,
+        "p_holm": 0.027008598875482036,
+        "significant_05_holm": true
+      }
+    ],
+    "all_six_comparisons": [
+      {
+        "baseline": "0",
+        "other": "1-3",
+        "gap_pp": 1.2469092466009464,
+        "p_value": 0.7431439177019883,
+        "p_holm": 1.0,
+        "significant_05_holm": false
+      },
+      {
+        "baseline": "0",
+        "other": "4-6",
+        "gap_pp": -2.522713502590558,
+        "p_value": 0.5301969288360392,
+        "p_holm": 1.0,
+        "significant_05_holm": false
+      },
+      {
+        "baseline": "0",
+        "other": "7",
+        "gap_pp": -11.141714863740868,
+        "p_value": 0.009002866291827345,
+        "p_holm": 0.03601146516730938,
+        "significant_05_holm": true
+      },
+      {
+        "baseline": "1-3",
+        "other": "4-6",
+        "gap_pp": -3.7696227491915044,
+        "p_value": 0.16877777555394222,
+        "p_holm": 0.5063333266618266,
+        "significant_05_holm": false
+      },
+      {
+        "baseline": "1-3",
+        "other": "7",
+        "gap_pp": -12.388624110341814,
+        "p_value": 0.00010874773252309266,
+        "p_holm": 0.000652486395138556,
+        "significant_05_holm": true
+      },
+      {
+        "baseline": "4-6",
+        "other": "7",
+        "gap_pp": -8.619001361150309,
+        "p_value": 0.002719220448539413,
+        "p_holm": 0.013596102242697066,
+        "significant_05_holm": true
+      }
+    ],
+    "joint": {
+      "F": 5.455685049645926,
+      "df_num": 3,
+      "df_denom": 466,
+      "p_value": 0.001079961420458505
+    }
+  },
+  "sensitivity_without_weather": {
+    "n": 3376,
+    "games": 632,
+    "indoor_games": 11,
+    "raw": {
+      "0": {
+        "size": 359,
+        "sum": 225,
+        "mean": 0.6267409470752089
+      },
+      "1-3": {
+        "size": 977,
+        "sum": 687,
+        "mean": 0.7031729785056294
+      },
+      "4-6": {
+        "size": 846,
+        "sum": 553,
+        "mean": 0.6536643026004728
+      },
+      "7": {
+        "size": 1194,
+        "sum": 695,
+        "mean": 0.5820770519262981
+      }
+    },
+    "against_no_changes": [
+      {
+        "term": "change_1-3",
+        "risk_difference_pp": 3.0209380854594547,
+        "se_pp": 3.2660939577499564,
+        "ci95_pp": [
+          -3.392790646513971,
+          9.43466681743288
+        ],
+        "p_value": 0.3553511580653187,
+        "p_holm": 0.7107023161306374,
+        "significant_05_holm": false
+      },
+      {
+        "term": "change_4-6",
+        "risk_difference_pp": -2.2673099635126275,
+        "se_pp": 3.4728609160522423,
+        "ci95_pp": [
+          -9.087073303933055,
+          4.5524533769078
+        ],
+        "p_value": 0.5140809846165101,
+        "p_holm": 0.7107023161306374,
+        "significant_05_holm": false
+      },
+      {
+        "term": "change_7",
+        "risk_difference_pp": -8.097364734752825,
+        "se_pp": 3.620956769888903,
+        "ci95_pp": [
+          -15.207948438924419,
+          -0.9867810305812297
+        ],
+        "p_value": 0.02568412452778773,
+        "p_holm": 0.07705237358336318,
+        "significant_05_holm": false
+      }
+    ],
+    "all_six_comparisons": [
+      {
+        "baseline": "0",
+        "other": "1-3",
+        "gap_pp": 3.0209380854594547,
+        "p_value": 0.3553511580653187,
+        "p_holm": 0.7107023161306374,
+        "significant_05_holm": false
+      },
+      {
+        "baseline": "0",
+        "other": "4-6",
+        "gap_pp": -2.2673099635126275,
+        "p_value": 0.5140809846165101,
+        "p_holm": 0.7107023161306374,
+        "significant_05_holm": false
+      },
+      {
+        "baseline": "0",
+        "other": "7",
+        "gap_pp": -8.097364734752825,
+        "p_value": 0.02568412452778773,
+        "p_holm": 0.10014304220694957,
+        "significant_05_holm": false
+      },
+      {
+        "baseline": "1-3",
+        "other": "4-6",
+        "gap_pp": -5.288248048972082,
+        "p_value": 0.025035760551737393,
+        "p_holm": 0.10014304220694957,
+        "significant_05_holm": false
+      },
+      {
+        "baseline": "1-3",
+        "other": "7",
+        "gap_pp": -11.118302820212278,
+        "p_value": 2.439531548153497e-05,
+        "p_holm": 0.00014637189288920982,
+        "significant_05_holm": true
+      },
+      {
+        "baseline": "4-6",
+        "other": "7",
+        "gap_pp": -5.830054771240197,
+        "p_value": 0.013258439542757369,
+        "p_holm": 0.06629219771378685,
+        "significant_05_holm": false
+      }
+    ],
+    "joint": {
+      "F": 6.04195677693101,
+      "df_num": 3,
+      "df_denom": 631,
+      "p_value": 0.00046463857832990585
+    }
+  },
+  "sensitivity_without_franchise_indicators": {
+    "n": 2475,
+    "games": 467,
+    "indoor_games": 11,
+    "raw": {
+      "0": {
+        "size": 267,
+        "sum": 171,
+        "mean": 0.6404494382022472
+      },
+      "1-3": {
+        "size": 703,
+        "sum": 493,
+        "mean": 0.701280227596017
+      },
+      "4-6": {
+        "size": 606,
+        "sum": 399,
+        "mean": 0.6584158415841584
+      },
+      "7": {
+        "size": 899,
+        "sum": 517,
+        "mean": 0.575083426028921
+      }
+    },
+    "against_no_changes": [
+      {
+        "term": "change_1-3",
+        "risk_difference_pp": 3.795623217231017,
+        "se_pp": 3.6276514242371474,
+        "ci95_pp": [
+          -3.332957489373857,
+          10.924203923835892
+        ],
+        "p_value": 0.2959634813107638,
+        "p_holm": 0.5919269626215276,
+        "significant_05_holm": false
+      },
+      {
+        "term": "change_4-6",
+        "risk_difference_pp": -0.6241839520806082,
+        "se_pp": 3.9087799657794298,
+        "ci95_pp": [
+          -8.305201280331321,
+          7.056833376170105
+        ],
+        "p_value": 0.8731963071052646,
+        "p_holm": 0.8731963071052646,
+        "significant_05_holm": false
+      },
+      {
+        "term": "change_7",
+        "risk_difference_pp": -7.514669016324269,
+        "se_pp": 4.141865048475564,
+        "ci95_pp": [
+          -15.65371431617219,
+          0.6243762835236519
+        ],
+        "p_value": 0.07027137009639452,
+        "p_holm": 0.21081411028918356,
+        "significant_05_holm": false
+      }
+    ],
+    "all_six_comparisons": [
+      {
+        "baseline": "0",
+        "other": "1-3",
+        "gap_pp": 3.795623217231017,
+        "p_value": 0.2959634813107638,
+        "p_holm": 0.5919269626215276,
+        "significant_05_holm": false
+      },
+      {
+        "baseline": "0",
+        "other": "4-6",
+        "gap_pp": -0.6241839520806082,
+        "p_value": 0.8731963071052646,
+        "p_holm": 0.8731963071052646,
+        "significant_05_holm": false
+      },
+      {
+        "baseline": "0",
+        "other": "7",
+        "gap_pp": -7.514669016324269,
+        "p_value": 0.07027137009639452,
+        "p_holm": 0.28108548038557807,
+        "significant_05_holm": false
+      },
+      {
+        "baseline": "1-3",
+        "other": "4-6",
+        "gap_pp": -4.419807169311626,
+        "p_value": 0.09258561325638061,
+        "p_holm": 0.28108548038557807,
+        "significant_05_holm": false
+      },
+      {
+        "baseline": "1-3",
+        "other": "7",
+        "gap_pp": -11.310292233555286,
+        "p_value": 3.307937544822371e-05,
+        "p_holm": 0.00019847625268934227,
+        "significant_05_holm": true
+      },
+      {
+        "baseline": "4-6",
+        "other": "7",
+        "gap_pp": -6.890485064243661,
+        "p_value": 0.010058671048076215,
+        "p_holm": 0.050293355240381074,
+        "significant_05_holm": false
+      }
+    ],
+    "joint": {
+      "F": 5.996346941871653,
+      "df_num": 3,
+      "df_denom": 466,
+      "p_value": 0.0005145923067075344
+    }
+  }
+}

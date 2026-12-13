@@ -1,0 +1,944 @@
+{
+  "created_at_utc": "2026-11-30T20:19:59.564481+00:00",
+  "protocol": {
+    "comparison_version": 1,
+    "scope": "Compare cumulative 2026-only history with cumulative 2021-onward history on identical 2026 development throws",
+    "base_protocol": "modeling_protocol.json",
+    "history_windows": {
+      "2026_only": "Eligible attempts from strictly earlier dates in 2026",
+      "all_seasons": "Eligible attempts from strictly earlier dates across 2021-2026"
+    },
+    "fitting_targets": "2026 games through June 14 only, identical for both windows",
+    "validation_targets": "2026 games June 15 through July 5 only, identical for every model",
+    "test_targets": "Existing July 6 onward 2026 test cohort remains reserved and unscored",
+    "eligibility": "Same physical events, completion-credit outcome, valid cp, finite geometry, distance >=1.5 yards; no O-line or long-field restrictions",
+    "old_missing_coordinates": "Exclude from history because primary-cohort distance eligibility cannot be established; verify exclusions against the original audit",
+    "identity": "Stable thrower ID, with no roster join; unknown IDs never acquire shared history",
+    "c1": "Refit shared coefficients on the same 2026 fitting rows using each history window. Select k separately from the unchanged base-protocol grid using validation log loss. Also report the paired window comparison at the original selected k.",
+    "c2": "Fit a,b,tau once using only 2026 fitting rows. Hold them identical across windows; older throws update player posteriors only. This directly tests adding history under the existing model. It assumes one persistent player adjustment across the history window; no decay or season effects are introduced.",
+    "selection": "Use validation log loss; within 1e-10 prefer 2026-only, C1 over C2, and larger k within a C1 grid. Keep B preferred unless a history model improves validation loss by more than 1e-10.",
+    "comparisons": [
+      "C1 all-seasons minus C1 2026-only, each window's selected k",
+      "C1 all-seasons minus C1 2026-only, original selected k for both",
+      "C2 all-seasons minus C2 2026-only",
+      "Each history version minus B"
+    ],
+    "uncertainty": "Base-protocol paired whole-game bootstrap with throw-weighted primary estimate and equal-game-weight sensitivity; descriptive validation intervals conditional on selected models and history path",
+    "c2_prediction_orders": [
+      161,
+      321,
+      481,
+      641
+    ],
+    "c2_probability_convergence_tolerance": 1e-07,
+    "c2_numerical_check": "Compare successive quadrature orders before scoring; use a common converged order for both windows. Higher orders address numerical accuracy, never validation performance.",
+    "preservation": "Original cp/cpoe, source exports, first-run results and first-run predictions remain unchanged. Save this comparison separately.",
+    "provenance": "2026 exclusion from original xCP fitting/tuning remains unverified. Older xCP predictions may be in-sample; treat this as an exploratory history sensitivity analysis."
+  },
+  "protocol_sha256": "8960074c482a0a7021d02b93a45306350e5ded0d566c511a65273932992311a0",
+  "base_protocol_sha256": "7abddea2c56adca3ed636089eb4a3244009c67b36a6cfc24f8f3ae6c67747d1b",
+  "original_run_file_sha256": {
+    "modeling_results.json": "07e8e69939c9ace22afd827bd409ebb8ffb80acd9b3ea0286fb8812edb76383c",
+    "modeling_results.md": "738fd12f85de567558c805f3f414acd0b73ccfeb26659d155d205d78639fd1fd",
+    "validation_selection.json": "5d30d77b0e3ab0c2dad063bfc261d6ae18af4629df83ddba38c028658349a214",
+    "artifacts/validation_predictions.csv.gz": "f29a00f353955f1dfb783d8ced096c45537ed82352b39a93e6970a9db7b7fc6e"
+  },
+  "original_selected_k": 800,
+  "code_sha256": {
+    "compare_history_windows.py": "b20adc6c79b4cb8a8864bb94b2a79dbcc134a6c8048e85766cedb72d6740872d",
+    "modeling_data.py": "a8ac6b655b67baad8896f6438376054da61d2bf1b9c7ac24d79f1d7c604db0a2",
+    "modeling_models.py": "6a5c1a5805f6a386ed5e19341814d7c453f0dd21f075af1a97388112fd13f268",
+    "modeling_evaluation.py": "bab479d4845648040353a57015644d8d0675327a7bc2e1057fa8c1590f936ea5",
+    "test_modeling.py": "2f89b775669c9815c5063e80960e34d1b62e92a6de47cc30349aacb26e8bf9b5",
+    "test_history_windows.py": "8bdb51f02cec309b31adadc0f2b2ef233239d9fba5f671f4600305063787931a"
+  },
+  "git_head_at_run": "85378972be15f479bdf3fa1b519996c9900b53d8",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1"
+  },
+  "data": {
+    "verified_export_sha256": {
+      "throws": "10fbc9e30efe263bbfdf626a182afd28e7bacc5bc2326f97232e404d02621025",
+      "games": "1fba1f00bff914bd89e358d9cce145767c63c7027945c73957190c527adafef6"
+    },
+    "eligible_by_year": {
+      "2021": {
+        "throws": 70864,
+        "games": 134,
+        "unknown_thrower_attempts": 3
+      },
+      "2022": {
+        "throws": 84034,
+        "games": 160,
+        "unknown_thrower_attempts": 17
+      },
+      "2023": {
+        "throws": 83910,
+        "games": 155,
+        "unknown_thrower_attempts": 7
+      },
+      "2024": {
+        "throws": 84999,
+        "games": 155,
+        "unknown_thrower_attempts": 5
+      },
+      "2025": {
+        "throws": 83107,
+        "games": 155,
+        "unknown_thrower_attempts": 13
+      },
+      "2026": {
+        "throws": 77686,
+        "games": 142,
+        "unknown_thrower_attempts": 9
+      }
+    },
+    "2026_splits": {
+      "fit": {
+        "throws": 43791,
+        "games": 80
+      },
+      "validation": {
+        "throws": 15737,
+        "games": 29
+      },
+      "test": {
+        "throws": 18158,
+        "games": 33
+      }
+    },
+    "older_eligible_attempts": 406914,
+    "older_attempts_linked_to_2026_throwers": 217179,
+    "named_2026_throwers": 746,
+    "named_2026_throwers_with_prior_seasons": 555,
+    "older_prediction_provenance": "Unverified; potentially in-sample xCP predictions"
+  },
+  "history_coverage": {
+    "2026_only": {
+      "fit": {
+        "throws": 43791,
+        "named_thrower_attempts": 43786,
+        "named_attempts_with_history": 35274,
+        "named_attempt_history_percent": 80.55999634586396,
+        "fallback_attempts": 8517,
+        "median_prior_attempts_per_player_game": 19.0,
+        "median_prior_games_per_player_game": 2.0
+      },
+      "validation": {
+        "throws": 15737,
+        "named_thrower_attempts": 15735,
+        "named_attempts_with_history": 15439,
+        "named_attempt_history_percent": 98.11884334286623,
+        "fallback_attempts": 298,
+        "median_prior_attempts_per_player_game": 61.0,
+        "median_prior_games_per_player_game": 6.0
+      }
+    },
+    "all_seasons": {
+      "fit": {
+        "throws": 43791,
+        "named_thrower_attempts": 43786,
+        "named_attempts_with_history": 42396,
+        "named_attempt_history_percent": 96.82546932809574,
+        "fallback_attempts": 1395,
+        "median_prior_attempts_per_player_game": 176.0,
+        "median_prior_games_per_player_game": 23.0
+      },
+      "validation": {
+        "throws": 15737,
+        "named_thrower_attempts": 15735,
+        "named_attempts_with_history": 15615,
+        "named_attempt_history_percent": 99.2373689227836,
+        "fallback_attempts": 122,
+        "median_prior_attempts_per_player_game": 204.0,
+        "median_prior_games_per_player_game": 21.0
+      }
+    }
+  },
+  "validation_scores": {
+    "A": {
+      "n": 15737,
+      "log_loss": 0.15354251776387756,
+      "brier": 0.03991409009805891,
+      "mean_prediction": 0.9486482104749943,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.22954255420356562,
+      "calibration_intercept": 0.05278477894722531,
+      "calibration_slope": 1.0019430772240185
+    },
+    "B": {
+      "n": 15737,
+      "log_loss": 0.1536313259250195,
+      "brier": 0.039897932641228345,
+      "mean_prediction": 0.9476698992733691,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.32737367436608267,
+      "calibration_intercept": 0.0244172570143925,
+      "calibration_slope": 1.0248589839197375
+    },
+    "C1_2026": {
+      "n": 15737,
+      "log_loss": 0.15292773828114936,
+      "brier": 0.03971015336597684,
+      "mean_prediction": 0.9479699060854395,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.29737299315903964,
+      "calibration_intercept": 0.019697865477259907,
+      "calibration_slope": 1.0239030212978188
+    },
+    "C1_all": {
+      "n": 15737,
+      "log_loss": 0.15332382157913566,
+      "brier": 0.039846385786776746,
+      "mean_prediction": 0.9477830594389789,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.3160576578051022,
+      "calibration_intercept": 0.02031032520473507,
+      "calibration_slope": 1.025541146428888
+    },
+    "C2_2026": {
+      "n": 15737,
+      "log_loss": 0.1530850600713917,
+      "brier": 0.03977034139782691,
+      "mean_prediction": 0.9480019608388504,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.2941675178179559,
+      "calibration_intercept": 0.04173355557100343,
+      "calibration_slope": 1.0138322709106333
+    },
+    "C2_all": {
+      "n": 15737,
+      "log_loss": 0.15351711537783214,
+      "brier": 0.03992915063987961,
+      "mean_prediction": 0.9479611502197126,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.29824857973173025,
+      "calibration_intercept": 0.09189533228461602,
+      "calibration_slope": 0.9920548094541883
+    }
+  },
+  "comparisons": {
+    "C1_all_minus_2026": {
+      "games": 29,
+      "replicates": 10000,
+      "seed": 20261124,
+      "direction": "new minus reference; negative favors new",
+      "limitation": "Development intervals; validation was used to select models. Conditional on fitted models and recorded history path.",
+      "metrics": {
+        "log_loss": {
+          "difference": 0.0003960832979863452,
+          "game_bootstrap_95_interval": [
+            -0.00038235929436632345,
+            0.0013812310669404767
+          ],
+          "equal_game_weight_difference": 0.00045047114479312967,
+          "equal_game_weight_95_interval": [
+            -0.00038193840818458847,
+            0.0015449825985422124
+          ]
+        },
+        "brier": {
+          "difference": 0.00013623242079991238,
+          "game_bootstrap_95_interval": [
+            -0.00011082359731868305,
+            0.0004271074920877581
+          ],
+          "equal_game_weight_difference": 0.000148113555137293,
+          "equal_game_weight_95_interval": [
+            -0.0001141196112317665,
+            0.0004636214029064302
+          ]
+        }
+      }
+    },
+    "C1_fixed_k_all_minus_2026": {
+      "games": 29,
+      "replicates": 10000,
+      "seed": 20261124,
+      "direction": "new minus reference; negative favors new",
+      "limitation": "Development intervals; validation was used to select models. Conditional on fitted models and recorded history path.",
+      "metrics": {
+        "log_loss": {
+          "difference": 0.0007084037579131442,
+          "game_bootstrap_95_interval": [
+            0.00011259225481310331,
+            0.001288313979183867
+          ],
+          "equal_game_weight_difference": 0.0006967434947912716,
+          "equal_game_weight_95_interval": [
+            8.903575257723896e-05,
+            0.0012881567170220825
+          ]
+        },
+        "brier": {
+          "difference": 0.00023104141546908855,
+          "game_bootstrap_95_interval": [
+            3.3179178771612404e-05,
+            0.0004357745517684014
+          ],
+          "equal_game_weight_difference": 0.00022899611431433217,
+          "equal_game_weight_95_interval": [
+            2.9242885958646912e-05,
+            0.00043453340118508577
+          ]
+        }
+      }
+    },
+    "C2_all_minus_2026": {
+      "games": 29,
+      "replicates": 10000,
+      "seed": 20261124,
+      "direction": "new minus reference; negative favors new",
+      "limitation": "Development intervals; validation was used to select models. Conditional on fitted models and recorded history path.",
+      "metrics": {
+        "log_loss": {
+          "difference": 0.0004320553064404272,
+          "game_bootstrap_95_interval": [
+            -0.00025985167446784964,
+            0.00116568139095784
+          ],
+          "equal_game_weight_difference": 0.0004290714240936127,
+          "equal_game_weight_95_interval": [
+            -0.00027666209872180027,
+            0.0011721036524503974
+          ]
+        },
+        "brier": {
+          "difference": 0.00015880924205269222,
+          "game_bootstrap_95_interval": [
+            -3.739649556619689e-05,
+            0.000354857275034266
+          ],
+          "equal_game_weight_difference": 0.00015989194415294707,
+          "equal_game_weight_95_interval": [
+            -4.0703432017146896e-05,
+            0.0003610818719521783
+          ]
+        }
+      }
+    },
+    "C1_2026_minus_B": {
+      "games": 29,
+      "replicates": 10000,
+      "seed": 20261124,
+      "direction": "new minus reference; negative favors new",
+      "limitation": "Development intervals; validation was used to select models. Conditional on fitted models and recorded history path.",
+      "metrics": {
+        "log_loss": {
+          "difference": -0.0007035876438701457,
+          "game_bootstrap_95_interval": [
+            -0.0019196434514392468,
+            0.000211930929185812
+          ],
+          "equal_game_weight_difference": -0.0007797261347095722,
+          "equal_game_weight_95_interval": [
+            -0.0021272730672782106,
+            0.00021091217524533653
+          ]
+        },
+        "brier": {
+          "difference": -0.00018777927525150616,
+          "game_bootstrap_95_interval": [
+            -0.0005201381277448793,
+            8.398936850114431e-05
+          ],
+          "equal_game_weight_difference": -0.00020140209283565818,
+          "equal_game_weight_95_interval": [
+            -0.0005709006400944139,
+            8.895286664230799e-05
+          ]
+        }
+      }
+    },
+    "C1_all_minus_B": {
+      "games": 29,
+      "replicates": 10000,
+      "seed": 20261124,
+      "direction": "new minus reference; negative favors new",
+      "limitation": "Development intervals; validation was used to select models. Conditional on fitted models and recorded history path.",
+      "metrics": {
+        "log_loss": {
+          "difference": -0.00030750434588380044,
+          "game_bootstrap_95_interval": [
+            -0.0006225041746752041,
+            -3.608000781561866e-05
+          ],
+          "equal_game_weight_difference": -0.0003292549899164426,
+          "equal_game_weight_95_interval": [
+            -0.0006618496561891715,
+            -4.3208458910331004e-05
+          ]
+        },
+        "brier": {
+          "difference": -5.1546854451593814e-05,
+          "game_bootstrap_95_interval": [
+            -0.00013480249834278463,
+            2.6469139602725552e-05
+          ],
+          "equal_game_weight_difference": -5.328853769836518e-05,
+          "equal_game_weight_95_interval": [
+            -0.00013974730282064762,
+            2.6573338672372466e-05
+          ]
+        }
+      }
+    },
+    "C2_2026_minus_B": {
+      "games": 29,
+      "replicates": 10000,
+      "seed": 20261124,
+      "direction": "new minus reference; negative favors new",
+      "limitation": "Development intervals; validation was used to select models. Conditional on fitted models and recorded history path.",
+      "metrics": {
+        "log_loss": {
+          "difference": -0.0005462658536278099,
+          "game_bootstrap_95_interval": [
+            -0.0021126583701437606,
+            0.0006521774478372868
+          ],
+          "equal_game_weight_difference": -0.0006486905798703639,
+          "equal_game_weight_95_interval": [
+            -0.0023787897873930727,
+            0.0006502977420068841
+          ]
+        },
+        "brier": {
+          "difference": -0.00012759124340142955,
+          "game_bootstrap_95_interval": [
+            -0.0005389283616442555,
+            0.00020417044449862272
+          ],
+          "equal_game_weight_difference": -0.00014467855587866824,
+          "equal_game_weight_95_interval": [
+            -0.0005931919333002311,
+            0.00021274026393454037
+          ]
+        }
+      }
+    },
+    "C2_all_minus_B": {
+      "games": 29,
+      "replicates": 10000,
+      "seed": 20261124,
+      "direction": "new minus reference; negative favors new",
+      "limitation": "Development intervals; validation was used to select models. Conditional on fitted models and recorded history path.",
+      "metrics": {
+        "log_loss": {
+          "difference": -0.00011421054718738276,
+          "game_bootstrap_95_interval": [
+            -0.001689944057474516,
+            0.0012401416468002088
+          ],
+          "equal_game_weight_difference": -0.00021961915577675123,
+          "equal_game_weight_95_interval": [
+            -0.0019312365182200726,
+            0.001208723943581067
+          ]
+        },
+        "brier": {
+          "difference": 3.121799865126272e-05,
+          "game_bootstrap_95_interval": [
+            -0.00038386834611619846,
+            0.00038105335539253497
+          ],
+          "equal_game_weight_difference": 1.5213388274278863e-05,
+          "equal_game_weight_95_interval": [
+            -0.00043336001312773575,
+            0.00038473144203128064
+          ]
+        }
+      }
+    }
+  },
+  "c1_grids": {
+    "2026_only": [
+      {
+        "k": 0,
+        "coefficients": {
+          "a": 0.02797683275403917,
+          "b": 0.9775742929107882,
+          "c": 1.6137436949180815
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.1534048326459098,
+          "brier": 0.03985589181202991,
+          "mean_prediction": 0.9475529338287881,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.33907021882417787,
+          "calibration_intercept": 0.023111879820039205,
+          "calibration_slope": 1.026758275512671
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 1.8582364979015957e-10,
+          "iterations": 17,
+          "fitting_mean_log_loss": 0.1606744797661276
+        }
+      },
+      {
+        "k": 10,
+        "coefficients": {
+          "a": 0.02430675835734621,
+          "b": 0.977845398023433,
+          "c": 4.3000284653378715
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.15328051499688164,
+          "brier": 0.039827815807554554,
+          "mean_prediction": 0.9475259076807047,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.3417728336325254,
+          "calibration_intercept": 0.023318329964912843,
+          "calibration_slope": 1.0269932829443031
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 4.339933309623856e-10,
+          "iterations": 16,
+          "fitting_mean_log_loss": 0.16051259408415772
+        }
+      },
+      {
+        "k": 25,
+        "coefficients": {
+          "a": 0.02117557670590225,
+          "b": 0.9779814615708108,
+          "c": 6.233445239572974
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.15321319766537028,
+          "brier": 0.039805371509463686,
+          "mean_prediction": 0.9475253631227912,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.3418272894238683,
+          "calibration_intercept": 0.02386642970879999,
+          "calibration_slope": 1.0267792111623335
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 1.977767518795874e-11,
+          "iterations": 15,
+          "fitting_mean_log_loss": 0.16046633336849914
+        }
+      },
+      {
+        "k": 50,
+        "coefficients": {
+          "a": 0.018006716727592305,
+          "b": 0.9781274241531902,
+          "c": 8.809275169819648
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.15314692933592958,
+          "brier": 0.039782787517555124,
+          "mean_prediction": 0.9475529125190814,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.33907234979485557,
+          "calibration_intercept": 0.02395351638767015,
+          "calibration_slope": 1.026465510591414
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 6.266684570275278e-11,
+          "iterations": 17,
+          "fitting_mean_log_loss": 0.1604354994487302
+        }
+      },
+      {
+        "k": 100,
+        "coefficients": {
+          "a": 0.014562113180862568,
+          "b": 0.9783022107835495,
+          "c": 13.208005190168972
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.15307322923448477,
+          "brier": 0.03975797439206412,
+          "mean_prediction": 0.9476234138633352,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.3320222153694763,
+          "calibration_intercept": 0.0233418311010543,
+          "calibration_slope": 1.0259984255230614
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 1.3178957287849115e-10,
+          "iterations": 15,
+          "fitting_mean_log_loss": 0.16041398174271418
+        }
+      },
+      {
+        "k": 200,
+        "coefficients": {
+          "a": 0.01146507349537449,
+          "b": 0.9784750605714178,
+          "c": 21.078913636864353
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.15300577001160776,
+          "brier": 0.03973577826349857,
+          "mean_prediction": 0.9477353425535422,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.32082934634877214,
+          "calibration_intercept": 0.022125151846543935,
+          "calibration_slope": 1.025347194770263
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 8.507748990219676e-10,
+          "iterations": 13,
+          "fitting_mean_log_loss": 0.16040275803847273
+        }
+      },
+      {
+        "k": 400,
+        "coefficients": {
+          "a": 0.009177130788831473,
+          "b": 0.9786153947440287,
+          "c": 35.79256799898353
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.15295670929562213,
+          "brier": 0.03971979227466717,
+          "mean_prediction": 0.947861806294009,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.3081829723020957,
+          "calibration_intercept": 0.020775065137515362,
+          "calibration_slope": 1.0245897877124193
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 8.288722650879029e-11,
+          "iterations": 17,
+          "fitting_mean_log_loss": 0.16039924653460036
+        }
+      },
+      {
+        "k": 800,
+        "coefficients": {
+          "a": 0.007750882595476203,
+          "b": 0.978711920635168,
+          "c": 64.22013553142052
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.15292773828114936,
+          "brier": 0.03971015336597684,
+          "mean_prediction": 0.9479699060854395,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.29737299315903964,
+          "calibration_intercept": 0.019697865477259907,
+          "calibration_slope": 1.0239030212978188
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 2.332401306364404e-10,
+          "iterations": 17,
+          "fitting_mean_log_loss": 0.1603996896481764
+        }
+      }
+    ],
+    "all_seasons": [
+      {
+        "k": 0,
+        "coefficients": {
+          "a": 0.04141161638817904,
+          "b": 0.9771644635938002,
+          "c": 2.728460836330952
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.15332382157913566,
+          "brier": 0.039846385786776746,
+          "mean_prediction": 0.9477830594389789,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.3160576578051022,
+          "calibration_intercept": 0.02031032520473507,
+          "calibration_slope": 1.025541146428888
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 4.849909803380345e-11,
+          "iterations": 14,
+          "fitting_mean_log_loss": 0.16043199725301358
+        }
+      },
+      {
+        "k": 10,
+        "coefficients": {
+          "a": 0.05494836201756097,
+          "b": 0.97740774383837,
+          "c": 9.292083516202972
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.15346830047040141,
+          "brier": 0.03992886851339312,
+          "mean_prediction": 0.9476895018831916,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.3254134133838349,
+          "calibration_intercept": 0.046983520707223815,
+          "calibration_slope": 1.0147869598550232
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 1.006096132065213e-10,
+          "iterations": 18,
+          "fitting_mean_log_loss": 0.15981993366132008
+        }
+      },
+      {
+        "k": 25,
+        "coefficients": {
+          "a": 0.050461147003947555,
+          "b": 0.9774995436228906,
+          "c": 11.631358329234954
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.15347779649106946,
+          "brier": 0.03993283416597654,
+          "mean_prediction": 0.9475541105166316,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.33895255003982827,
+          "calibration_intercept": 0.05643056197963417,
+          "calibration_slope": 1.012078078798116
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 4.518978464628554e-10,
+          "iterations": 18,
+          "fitting_mean_log_loss": 0.1597437472227341
+        }
+      },
+      {
+        "k": 50,
+        "coefficients": {
+          "a": 0.04426290448505992,
+          "b": 0.9774391147113742,
+          "c": 14.063799013280622
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.1534735297075984,
+          "brier": 0.03992875746262685,
+          "mean_prediction": 0.9474374703605121,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.35061656565178456,
+          "calibration_intercept": 0.0632713688027543,
+          "calibration_slope": 1.0103127369117635
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 9.767448790459322e-11,
+          "iterations": 16,
+          "fitting_mean_log_loss": 0.15970411287511974
+        }
+      },
+      {
+        "k": 100,
+        "coefficients": {
+          "a": 0.0354791474339501,
+          "b": 0.9772487759950275,
+          "c": 17.374875834700234
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.1534813015755345,
+          "brier": 0.03992456632175719,
+          "mean_prediction": 0.9473288738697112,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.36147621473187064,
+          "calibration_intercept": 0.06940631088598874,
+          "calibration_slope": 1.0087641730796169
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 3.462953897969537e-10,
+          "iterations": 17,
+          "fitting_mean_log_loss": 0.15968077236720452
+        }
+      },
+      {
+        "k": 200,
+        "coefficients": {
+          "a": 0.024309873132128804,
+          "b": 0.9770310823302586,
+          "c": 22.059873949918003
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.15351566811812078,
+          "brier": 0.03992565351467773,
+          "mean_prediction": 0.947244030172482,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.3699605844547871,
+          "calibration_intercept": 0.07468837816322317,
+          "calibration_slope": 1.007327298824037
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 3.1624525166001666e-10,
+          "iterations": 18,
+          "fitting_mean_log_loss": 0.15967163270165607
+        }
+      },
+      {
+        "k": 400,
+        "coefficients": {
+          "a": 0.011494442678117944,
+          "b": 0.9769399985220412,
+          "c": 29.064064472767182
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.15357366827224422,
+          "brier": 0.039932716327728525,
+          "mean_prediction": 0.9471822934495865,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.37613425674434264,
+          "calibration_intercept": 0.07921638319826624,
+          "calibration_slope": 1.005967687088992
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 7.900315342132617e-11,
+          "iterations": 19,
+          "fitting_mean_log_loss": 0.15967563264675547
+        }
+      },
+      {
+        "k": 800,
+        "coefficients": {
+          "a": -0.0014701920463193697,
+          "b": 0.9770467427905872,
+          "c": 40.1759830088461
+        },
+        "validation": {
+          "n": 15737,
+          "log_loss": 0.15363614203906248,
+          "brier": 0.03994119478144593,
+          "mean_prediction": 0.9471358977308535,
+          "completion_credit_rate": 0.9509436360170299,
+          "observed_minus_predicted_percentage_points": 0.3807738286176421,
+          "calibration_intercept": 0.08277963482282866,
+          "calibration_slope": 1.0048673533765078
+        },
+        "fit_diagnostics": {
+          "optimizer_success": true,
+          "message": "Optimization terminated successfully.",
+          "max_abs_gradient": 2.8806107030689196e-10,
+          "iterations": 17,
+          "fitting_mean_log_loss": 0.15969404218007027
+        }
+      }
+    ]
+  },
+  "selection": {
+    "c1_k": {
+      "2026_only": 800,
+      "all_seasons": 0
+    },
+    "history_candidate": "C1_2026",
+    "preferred_model": "C1_2026",
+    "c1_upper_grid_boundary": {
+      "2026_only": true,
+      "all_seasons": false
+    }
+  },
+  "coefficients": {
+    "B": {
+      "a": 0.02767944514571403,
+      "b": 0.9776399412757037
+    },
+    "C2": {
+      "a": -0.01096610584901076,
+      "b": 0.9928353650295192,
+      "tau": 0.4593469482002436
+    }
+  },
+  "diagnostics": {
+    "B": {
+      "optimizer_success": true,
+      "message": "Optimization terminated successfully.",
+      "max_abs_gradient": 1.3258221919163688e-10,
+      "iterations": 12,
+      "fitting_mean_log_loss": 0.1608211770776393
+    },
+    "C2_fit": {
+      "quadrature_checks": [
+        {
+          "order": 81,
+          "check_order": 161,
+          "mean_negative_log_marginal_likelihood": 0.1597691804369597,
+          "quadrature_difference_per_throw": 0.0,
+          "higher_order_max_abs_gradient": 4.369622000773585e-10,
+          "parameters": [
+            -0.01096610584901076,
+            0.9928353650295192,
+            0.4593469482002436
+          ],
+          "optimizer_success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "starts": 3
+        }
+      ],
+      "known_fitting_throws": 43786,
+      "known_fitting_players": 683
+    },
+    "C2_fit_check_order": 161,
+    "C2_prediction_order": 481,
+    "C2_prediction_convergence": [
+      {
+        "lower_order": 161,
+        "higher_order": 321,
+        "max_absolute_probability_difference": {
+          "2026_only": 1.1102230246251565e-15,
+          "all_seasons": 2.441894429994207e-07
+        }
+      },
+      {
+        "lower_order": 321,
+        "higher_order": 481,
+        "max_absolute_probability_difference": {
+          "2026_only": 7.771561172376096e-16,
+          "all_seasons": 7.278622149442526e-13
+        }
+      }
+    ],
+    "2026_only_reproduction_max_abs_probability_difference": {
+      "A": 0.0,
+      "B": 1.1102230246251565e-16,
+      "C1_2026": 1.1102230246251565e-16,
+      "C2_2026": 8.881784197001252e-16
+    }
+  },
+  "original_run_files_preserved": true,
+  "identical_2026_targets": true,
+  "test_scored": false
+}

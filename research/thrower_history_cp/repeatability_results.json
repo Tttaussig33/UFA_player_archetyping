@@ -1,0 +1,499 @@
+{
+  "completed_at_utc": "2026-11-30T23:31:02.793382+00:00",
+  "protocol_sha256": "00fbe8b30d8deec78f94b47bc491d39a4e9400a720fc7539398e8607767e26a4",
+  "verified_export_sha256": {
+    "throws": "10fbc9e30efe263bbfdf626a182afd28e7bacc5bc2326f97232e404d02621025",
+    "games": "1fba1f00bff914bd89e358d9cce145767c63c7027945c73957190c527adafef6"
+  },
+  "preserved_previous_output_sha256": {
+    "modeling_results.json": "07e8e69939c9ace22afd827bd409ebb8ffb80acd9b3ea0286fb8812edb76383c",
+    "modeling_results.md": "738fd12f85de567558c805f3f414acd0b73ccfeb26659d155d205d78639fd1fd",
+    "validation_selection.json": "5d30d77b0e3ab0c2dad063bfc261d6ae18af4629df83ddba38c028658349a214",
+    "xgboost_results.json": "079f251d96d688406fba49e4a6b989f765c0815dea8150354263bf75794b38b0",
+    "xgboost_results.md": "8382d8f06ccc3c6a6c8b8299f68cf8a7520dc5fba4825c270e7c5e9784db76fb",
+    "history_comparison_results.json": "53ebd0f89fff6c5d7cb3e2fb1da9497f9a11966b09ecb08508bb77745d7e8704",
+    "history_comparison_results.md": "4e8a288d2e21bafc7039dacfbcd9dfcde2f83bb79da0e4af4e3b084eeb9877bd",
+    "artifacts/validation_predictions.csv.gz": "f29a00f353955f1dfb783d8ced096c45537ed82352b39a93e6970a9db7b7fc6e",
+    "artifacts/xgboost/validation_predictions.csv.gz": "a11dbdf17b6407efa2cc2cec38e25fcf58d19abdfaeccabc06d7c3933cf00d42",
+    "artifacts/xgboost/X0.ubj": "86eed5aa605b5b886c456e0a6960ca65c169390549cbd8e99d018f3162007563",
+    "artifacts/xgboost/X1.ubj": "b03d3c7b921debd45dfc9ce3f8febe536d3e3df723c953e358e2ba48faeff89c",
+    "artifacts/xgboost/X2.ubj": "8ca8c3d16019e75d8c7e0d44da34bf6d09f84b4ac6e58de17061f59ff7a86059"
+  },
+  "source_sha256": {
+    "check_repeatability.py": "cdf045d5bc29bfd65a415f4de5a54e41512cc7e8320e03288e1dad7d365a088d",
+    "test_repeatability.py": "51dda509c53253566f7c1ea0ba615cfb24a044ad5bafd2dcedc4b0487bd3b070",
+    "modeling_data.py": "a8ac6b655b67baad8896f6438376054da61d2bf1b9c7ac24d79f1d7c604db0a2",
+    "modeling_models.py": "6a5c1a5805f6a386ed5e19341814d7c453f0dd21f075af1a97388112fd13f268",
+    "modeling_evaluation.py": "bab479d4845648040353a57015644d8d0675327a7bc2e1057fa8c1590f936ea5",
+    "xgboost_models.py": "8f5ada8331e65b935cab3fba635d82431a4cca42f745e8acae00447b4ec0de13"
+  },
+  "data": {
+    "season_records": 78847,
+    "physical_attempts": 78784,
+    "missing_cp_physical": 18,
+    "all_distances_with_cp": 78766,
+    "cohort_throws": 77686,
+    "cohort_games": 142,
+    "known_players": 746,
+    "unknown_thrower_attempts": 9,
+    "splits": {
+      "fit": {
+        "throws": 43791,
+        "games": 80,
+        "first_date": "2026-04-24",
+        "last_date": "2026-06-14"
+      },
+      "validation": {
+        "throws": 15737,
+        "games": 29,
+        "first_date": "2026-06-18",
+        "last_date": "2026-07-05"
+      },
+      "test": {
+        "throws": 18158,
+        "games": 33,
+        "first_date": "2026-07-10",
+        "last_date": "2026-08-28"
+      }
+    }
+  },
+  "groups": {
+    "above": {
+      "players_assigned_from_fitting": 374,
+      "named_players_in_validation": 270,
+      "validation_throws": 9116,
+      "validation_games": 29,
+      "prior_throws_for_returning_players": 22306,
+      "median_prior_throws_per_returning_player": 58.5,
+      "returning_players_with_fewer_than_50_prior_throws": 120,
+      "earlier_above_xcp_percentage_points": 1.8133400187461104,
+      "later_above_xcp_percentage_points": 0.6679277622675888,
+      "later_above_X0_percentage_points": 0.7542584746906034,
+      "later_mean_xcp": 0.9492224336542001,
+      "later_completion_credit_rate": 0.9559017112768758
+    },
+    "at_or_below": {
+      "players_assigned_from_fitting": 309,
+      "named_players_in_validation": 232,
+      "validation_throws": 6115,
+      "validation_games": 29,
+      "prior_throws_for_returning_players": 15144,
+      "median_prior_throws_per_returning_player": 44.5,
+      "returning_players_with_fewer_than_50_prior_throws": 120,
+      "earlier_above_xcp_percentage_points": -2.672047630843658,
+      "later_above_xcp_percentage_points": -0.45160262499911064,
+      "later_above_X0_percentage_points": -0.37765690881701053,
+      "later_mean_xcp": 0.9485879804609477,
+      "later_completion_credit_rate": 0.9440719542109567
+    },
+    "no_history": {
+      "players_assigned_from_fitting": 0,
+      "named_players_in_validation": 38,
+      "validation_throws": 506,
+      "validation_games": 24,
+      "prior_throws_for_returning_players": 0,
+      "median_prior_throws_per_returning_player": 0.0,
+      "returning_players_with_fewer_than_50_prior_throws": 38,
+      "earlier_above_xcp_percentage_points": null,
+      "later_above_xcp_percentage_points": 0.5633038469165974,
+      "later_above_X0_percentage_points": 0.6235062958223546,
+      "later_mean_xcp": 0.9390309931513874,
+      "later_completion_credit_rate": 0.9446640316205533
+    }
+  },
+  "group_contrasts": {
+    "original_xCP": {
+      "game": {
+        "difference_percentage_points": 1.1195303872666995,
+        "interval_95_percentage_points": [
+          -0.02916481518582893,
+          2.3766949451536337
+        ],
+        "clusters": 29,
+        "valid_replicates": 10000,
+        "direction": "Earlier above-xCP group minus earlier at-or-below-xCP group; positive favors persistence"
+      },
+      "player": {
+        "difference_percentage_points": 1.1195303872666995,
+        "interval_95_percentage_points": [
+          0.3840599234135859,
+          1.854834464247653
+        ],
+        "clusters": 502,
+        "valid_replicates": 10000,
+        "direction": "Earlier above-xCP group minus earlier at-or-below-xCP group; positive favors persistence"
+      }
+    },
+    "X0": {
+      "game": {
+        "difference_percentage_points": 1.131915383507614,
+        "interval_95_percentage_points": [
+          -0.012535869368383485,
+          2.3823291590063103
+        ],
+        "clusters": 29,
+        "valid_replicates": 10000,
+        "direction": "Earlier above-xCP group minus earlier at-or-below-xCP group; positive favors persistence"
+      },
+      "player": {
+        "difference_percentage_points": 1.131915383507614,
+        "interval_95_percentage_points": [
+          0.39584558900857963,
+          1.8657039689304347
+        ],
+        "clusters": 502,
+        "valid_replicates": 10000,
+        "direction": "Earlier above-xCP group minus earlier at-or-below-xCP group; positive favors persistence"
+      }
+    }
+  },
+  "model_contrasts": {
+    "C1_frozen_minus_B": {
+      "game": {
+        "replicates": 10000,
+        "seed": 20261130,
+        "direction": "new minus reference; negative favors new",
+        "limitation": "Exploratory validation interval conditional on fitted models and fixed earlier history. Resampling games separately does not jointly account for game and player dependence.",
+        "metrics": {
+          "log_loss": {
+            "difference": -0.0007937632806808955,
+            "game_bootstrap_95_interval": [
+              -0.0019290342345454478,
+              0.00012794732849236552
+            ],
+            "equal_game_weight_difference": -0.0008767106035292986,
+            "equal_game_weight_95_interval": [
+              -0.0021450502198597852,
+              0.0001225445057250757
+            ]
+          },
+          "brier": {
+            "difference": -0.00021726335196935455,
+            "game_bootstrap_95_interval": [
+              -0.0005415734626570625,
+              5.308436319737977e-05
+            ],
+            "equal_game_weight_difference": -0.00023494509981941222,
+            "equal_game_weight_95_interval": [
+              -0.0005929165556437674,
+              5.3400399234630825e-05
+            ]
+          }
+        },
+        "clusters": 29,
+        "cluster_unit": "game"
+      },
+      "player": {
+        "replicates": 10000,
+        "seed": 20261130,
+        "direction": "new minus reference; negative favors new",
+        "limitation": "Exploratory validation interval conditional on fitted models and fixed earlier history. Resampling players separately does not jointly account for game and player dependence.",
+        "metrics": {
+          "log_loss": {
+            "difference": -0.0007937632806808956,
+            "cluster_bootstrap_95_interval": [
+              -0.0015001076820875606,
+              -0.00012569144790156747
+            ],
+            "equal_cluster_weight_difference": 0.00032515646046949413,
+            "equal_cluster_weight_95_interval": [
+              -0.0003019725797816076,
+              0.0009552707277835725
+            ]
+          },
+          "brier": {
+            "difference": -0.00021726335196935458,
+            "cluster_bootstrap_95_interval": [
+              -0.00039234671433826856,
+              -4.208931509413082e-05
+            ],
+            "equal_cluster_weight_difference": 8.382300047568233e-05,
+            "equal_cluster_weight_95_interval": [
+              -8.243139088437895e-05,
+              0.0002525719941912257
+            ]
+          }
+        },
+        "clusters": 541,
+        "cluster_unit": "player"
+      }
+    },
+    "X2_frozen_minus_X1_frozen": {
+      "game": {
+        "replicates": 10000,
+        "seed": 20261130,
+        "direction": "new minus reference; negative favors new",
+        "limitation": "Exploratory validation interval conditional on fitted models and fixed earlier history. Resampling games separately does not jointly account for game and player dependence.",
+        "metrics": {
+          "log_loss": {
+            "difference": -0.0006951776147694834,
+            "game_bootstrap_95_interval": [
+              -0.0014195493162218278,
+              -7.841491843360735e-05
+            ],
+            "equal_game_weight_difference": -0.0007400331817935301,
+            "equal_game_weight_95_interval": [
+              -0.0015555846544071219,
+              -7.950720593792643e-05
+            ]
+          },
+          "brier": {
+            "difference": -0.00024152320194872876,
+            "game_bootstrap_95_interval": [
+              -0.00044958764184147964,
+              -5.957510939098658e-05
+            ],
+            "equal_game_weight_difference": -0.0002504169347353475,
+            "equal_game_weight_95_interval": [
+              -0.00047622547624883116,
+              -5.956979353408709e-05
+            ]
+          }
+        },
+        "clusters": 29,
+        "cluster_unit": "game"
+      },
+      "player": {
+        "replicates": 10000,
+        "seed": 20261130,
+        "direction": "new minus reference; negative favors new",
+        "limitation": "Exploratory validation interval conditional on fitted models and fixed earlier history. Resampling players separately does not jointly account for game and player dependence.",
+        "metrics": {
+          "log_loss": {
+            "difference": -0.0006951776147694834,
+            "cluster_bootstrap_95_interval": [
+              -0.0011745499670646315,
+              -0.0002209610118109221
+            ],
+            "equal_cluster_weight_difference": 5.353910593751255e-05,
+            "equal_cluster_weight_95_interval": [
+              -0.0006984977493587908,
+              0.0007518327190072498
+            ]
+          },
+          "brier": {
+            "difference": -0.0002415232019487288,
+            "cluster_bootstrap_95_interval": [
+              -0.00039194242446293794,
+              -9.300453267563667e-05
+            ],
+            "equal_cluster_weight_difference": 4.67911865155945e-05,
+            "equal_cluster_weight_95_interval": [
+              -0.00012833530716932623,
+              0.00022943511258379046
+            ]
+          }
+        },
+        "clusters": 541,
+        "cluster_unit": "player"
+      }
+    },
+    "X2_frozen_minus_X0": {
+      "game": {
+        "replicates": 10000,
+        "seed": 20261130,
+        "direction": "new minus reference; negative favors new",
+        "limitation": "Exploratory validation interval conditional on fitted models and fixed earlier history. Resampling games separately does not jointly account for game and player dependence.",
+        "metrics": {
+          "log_loss": {
+            "difference": -0.0006828684966741594,
+            "game_bootstrap_95_interval": [
+              -0.0013190128963785058,
+              -9.845900045799504e-05
+            ],
+            "equal_game_weight_difference": -0.0007459659468759194,
+            "equal_game_weight_95_interval": [
+              -0.0014273574104329081,
+              -0.00013114397445109362
+            ]
+          },
+          "brier": {
+            "difference": -0.00018799625147190852,
+            "game_bootstrap_95_interval": [
+              -0.000364228432044195,
+              -2.7991305569189435e-05
+            ],
+            "equal_game_weight_difference": -0.0002018704432299323,
+            "equal_game_weight_95_interval": [
+              -0.00038981133958483085,
+              -3.542638865726086e-05
+            ]
+          }
+        },
+        "clusters": 29,
+        "cluster_unit": "game"
+      },
+      "player": {
+        "replicates": 10000,
+        "seed": 20261130,
+        "direction": "new minus reference; negative favors new",
+        "limitation": "Exploratory validation interval conditional on fitted models and fixed earlier history. Resampling players separately does not jointly account for game and player dependence.",
+        "metrics": {
+          "log_loss": {
+            "difference": -0.0006828684966741595,
+            "cluster_bootstrap_95_interval": [
+              -0.0011478831520127563,
+              -0.00021762438283109162
+            ],
+            "equal_cluster_weight_difference": 8.731433335757188e-05,
+            "equal_cluster_weight_95_interval": [
+              -0.0005190110607861371,
+              0.0006818822644888298
+            ]
+          },
+          "brier": {
+            "difference": -0.00018799625147190852,
+            "cluster_bootstrap_95_interval": [
+              -0.00031748597460540436,
+              -6.223231498938649e-05
+            ],
+            "equal_cluster_weight_difference": 8.303319273198728e-06,
+            "equal_cluster_weight_95_interval": [
+              -0.000143854235598576,
+              0.00016638991166408176
+            ]
+          }
+        },
+        "clusters": 541,
+        "cluster_unit": "player"
+      }
+    },
+    "X2_frozen_minus_C1_frozen": {
+      "game": {
+        "replicates": 10000,
+        "seed": 20261130,
+        "direction": "new minus reference; negative favors new",
+        "limitation": "Exploratory validation interval conditional on fitted models and fixed earlier history. Resampling games separately does not jointly account for game and player dependence.",
+        "metrics": {
+          "log_loss": {
+            "difference": -0.0002484019403782443,
+            "game_bootstrap_95_interval": [
+              -0.0006896877279110498,
+              0.00023563200715598029
+            ],
+            "equal_game_weight_difference": -0.00020108401883905534,
+            "equal_game_weight_95_interval": [
+              -0.000667510629149354,
+              0.00031527009292676755
+            ]
+          },
+          "brier": {
+            "difference": -6.717887472378906e-05,
+            "game_bootstrap_95_interval": [
+              -0.00019428681404864504,
+              7.62123871918787e-05
+            ],
+            "equal_game_weight_difference": -5.7604912234668e-05,
+            "equal_game_weight_95_interval": [
+              -0.00019212078654082493,
+              9.667036143197272e-05
+            ]
+          }
+        },
+        "clusters": 29,
+        "cluster_unit": "game"
+      },
+      "player": {
+        "replicates": 10000,
+        "seed": 20261130,
+        "direction": "new minus reference; negative favors new",
+        "limitation": "Exploratory validation interval conditional on fitted models and fixed earlier history. Resampling players separately does not jointly account for game and player dependence.",
+        "metrics": {
+          "log_loss": {
+            "difference": -0.0002484019403782442,
+            "cluster_bootstrap_95_interval": [
+              -0.0006347431374167843,
+              0.00015893081044837437
+            ],
+            "equal_cluster_weight_difference": -0.0006006482343737274,
+            "equal_cluster_weight_95_interval": [
+              -0.001251914618229955,
+              -3.9906220436951015e-06
+            ]
+          },
+          "brier": {
+            "difference": -6.717887472378909e-05,
+            "cluster_bootstrap_95_interval": [
+              -0.0001723477425217617,
+              3.673070271244023e-05
+            ],
+            "equal_cluster_weight_difference": -6.906023652548216e-05,
+            "equal_cluster_weight_95_interval": [
+              -0.00022754528334162366,
+              9.328092033523864e-05
+            ]
+          }
+        },
+        "clusters": 541,
+        "cluster_unit": "player"
+      }
+    }
+  },
+  "scores": {
+    "A": {
+      "n": 15737,
+      "log_loss": 0.15354251776387756,
+      "brier": 0.03991409009805891,
+      "mean_prediction": 0.9486482104749943,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.22954255420356562,
+      "calibration_intercept": 0.05278477894722531,
+      "calibration_slope": 1.0019430772240185
+    },
+    "B": {
+      "n": 15737,
+      "log_loss": 0.15363132592501946,
+      "brier": 0.039897932641228345,
+      "mean_prediction": 0.9476698992733691,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.32737367436608267,
+      "calibration_intercept": 0.02441725701439226,
+      "calibration_slope": 1.0248589839197375
+    },
+    "C1_frozen": {
+      "n": 15737,
+      "log_loss": 0.1528375626443386,
+      "brier": 0.039680669289258994,
+      "mean_prediction": 0.9480941945254769,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.2849441491552973,
+      "calibration_intercept": 0.00840807664780919,
+      "calibration_slope": 1.027534957542925
+    },
+    "X0": {
+      "n": 15737,
+      "log_loss": 0.1532720292006345,
+      "brier": 0.03980148666600711,
+      "mean_prediction": 0.9478414294696895,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.31022065473403915,
+      "calibration_intercept": -0.005266760012736011,
+      "calibration_slope": 1.0362832845709375
+    },
+    "X1_frozen": {
+      "n": 15737,
+      "log_loss": 0.1532843383187298,
+      "brier": 0.039855013616483935,
+      "mean_prediction": 0.9489139030555717,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.20297329614582527,
+      "calibration_intercept": 0.03608324917165984,
+      "calibration_slope": 1.0064288837031645
+    },
+    "X2_frozen": {
+      "n": 15737,
+      "log_loss": 0.15258916070396034,
+      "brier": 0.0396134904145352,
+      "mean_prediction": 0.9491659825329345,
+      "completion_credit_rate": 0.9509436360170299,
+      "observed_minus_predicted_percentage_points": 0.17776534840954206,
+      "calibration_intercept": -0.04330780453038384,
+      "calibration_slope": 1.038634190482853
+    }
+  },
+  "test_predictions_produced": false,
+  "test_metrics_produced": false,
+  "new_model_fits": 0,
+  "new_hyperparameter_trials": 0,
+  "interpretation": "Exploratory development diagnostic on already-used validation games. This does not identify a pure causal skill effect or a percentage of skill that persists. Earlier and later measurements are noisy, histories vary in length, and selection/roles/unrecorded context may contribute."
+}
