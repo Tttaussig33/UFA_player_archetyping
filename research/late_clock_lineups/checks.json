@@ -1,0 +1,236 @@
+{
+  "checks": {
+    "recorded_game_stream_pairs": 890,
+    "regulation_games": 821,
+    "audited_regulation_points": 35040,
+    "ot2_line_conflicts_after_timeout": 1,
+    "games_with_throws": 901,
+    "throw_export_q6_candidates": 18,
+    "first_throw_lineup_matches": 34,
+    "matched_eligible_regulation_points": 25818,
+    "matched_eligible_regulation_games": 821,
+    "universe_points": 17,
+    "checked_lineup_role_counts": 51670,
+    "independent_huck_count_mismatches": 3,
+    "alternate_leader_sets_changed": 4,
+    "alternate_lineup_leader_flags_changed": 44,
+    "completed_hucks_with_known_thrower_in_leader_history": 9291,
+    "completed_hucks_with_known_catcher_in_leader_history": 9284
+  },
+  "matched_same_game": {
+    "Pull": {
+      "top_catcher": 0.5555555555555556,
+      "top_thrower": 0.24154589371980675,
+      "no_crossover": 0.20933977455716588,
+      "top_catcher_early": 0.14621712448418067,
+      "top_thrower_early": 0.07203128105740768,
+      "no_crossover_early": 0.6890334802445648
+    },
+    "Receive": {
+      "top_catcher": 0.6908212560386473,
+      "top_thrower": 0.7616747181964574,
+      "no_crossover": 0.2528180354267311,
+      "top_catcher_early": 0.6919679929155436,
+      "top_thrower_early": 0.7324072958971378,
+      "no_crossover_early": 0.7325109838827781
+    }
+  },
+  "exact_clocks": [
+    {
+      "clock": "1-10",
+      "side": "Pull",
+      "lineups": 621,
+      "any_crossover": 0.7906602254428341,
+      "role_from_early_points_only": 0.8067632850241546,
+      "catch_leader": 0.5555555555555556,
+      "throw_leader": 0.24154589371980675
+    },
+    {
+      "clock": "1-10",
+      "side": "Receive",
+      "lineups": 621,
+      "any_crossover": 0.7471819645732689,
+      "role_from_early_points_only": 0.7552334943639292,
+      "catch_leader": 0.6908212560386473,
+      "throw_leader": 0.7616747181964574
+    },
+    {
+      "clock": "61+",
+      "side": "Pull",
+      "lineups": 23269,
+      "any_crossover": 0.32799002965318663,
+      "role_from_early_points_only": 0.34371911126391336,
+      "catch_leader": 0.13631870729296489,
+      "throw_leader": 0.08156775108513473
+    },
+    {
+      "clock": "61+",
+      "side": "Receive",
+      "lineups": 23269,
+      "any_crossover": 0.2661480940306846,
+      "role_from_early_points_only": 0.2803300528600284,
+      "catch_leader": 0.6679702608620912,
+      "throw_leader": 0.7340667841333963
+    }
+  ],
+  "same_band_clocks": [
+    {
+      "clock": "1-10",
+      "side": "Pull",
+      "lineups": 747,
+      "any_crossover": 0.8018741633199464,
+      "role_from_early_points_only": 0.8165997322623829,
+      "catch_leader": 0.5515394912985274,
+      "throw_leader": 0.23694779116465864
+    },
+    {
+      "clock": "1-10",
+      "side": "Receive",
+      "lineups": 747,
+      "any_crossover": 0.7429718875502008,
+      "role_from_early_points_only": 0.749665327978581,
+      "catch_leader": 0.6867469879518072,
+      "throw_leader": 0.7469879518072289
+    },
+    {
+      "clock": "61+",
+      "side": "Pull",
+      "lineups": 30838,
+      "any_crossover": 0.32832868538815746,
+      "role_from_early_points_only": 0.350314546987483,
+      "catch_leader": 0.1413840067449251,
+      "throw_leader": 0.09060250340489007
+    },
+    {
+      "clock": "61+",
+      "side": "Receive",
+      "lineups": 30838,
+      "any_crossover": 0.27427200207536157,
+      "role_from_early_points_only": 0.2892859459108892,
+      "catch_leader": 0.6661586354497697,
+      "throw_leader": 0.7193073480770478
+    }
+  ],
+  "close_fourth": [
+    {
+      "clock": "1-10",
+      "side": "Pull",
+      "lineups": 35,
+      "any_crossover": 0.8285714285714286,
+      "role_from_early_points_only": 0.8571428571428571,
+      "catch_leader": 0.5428571428571428,
+      "throw_leader": 0.37142857142857144
+    },
+    {
+      "clock": "1-10",
+      "side": "Receive",
+      "lineups": 35,
+      "any_crossover": 0.6571428571428571,
+      "role_from_early_points_only": 0.6857142857142857,
+      "catch_leader": 0.8,
+      "throw_leader": 0.8571428571428571
+    },
+    {
+      "clock": "61+",
+      "side": "Pull",
+      "lineups": 1039,
+      "any_crossover": 0.383060635226179,
+      "role_from_early_points_only": 0.3946102021174206,
+      "catch_leader": 0.17709335899903753,
+      "throw_leader": 0.109720885466795
+    },
+    {
+      "clock": "61+",
+      "side": "Receive",
+      "lineups": 1039,
+      "any_crossover": 0.22906641000962463,
+      "role_from_early_points_only": 0.24254090471607315,
+      "catch_leader": 0.7285851780558229,
+      "throw_leader": 0.7882579403272377
+    }
+  ],
+  "first_three_quarters": [
+    {
+      "clock": "1-10",
+      "side": "Pull",
+      "lineups": 499,
+      "any_crossover": 0.8236472945891784,
+      "role_from_early_points_only": 0.8396793587174348,
+      "catch_leader": 0.591182364729459,
+      "throw_leader": 0.23847695390781562
+    },
+    {
+      "clock": "1-10",
+      "side": "Receive",
+      "lineups": 499,
+      "any_crossover": 0.7895791583166333,
+      "role_from_early_points_only": 0.7955911823647295,
+      "catch_leader": 0.6893787575150301,
+      "throw_leader": 0.7715430861723447
+    },
+    {
+      "clock": "61+",
+      "side": "Pull",
+      "lineups": 17369,
+      "any_crossover": 0.3189014911624158,
+      "role_from_early_points_only": 0.33456157522021995,
+      "catch_leader": 0.1329379929759917,
+      "throw_leader": 0.07783982958143819
+    },
+    {
+      "clock": "61+",
+      "side": "Receive",
+      "lineups": 17369,
+      "any_crossover": 0.25919742069203755,
+      "role_from_early_points_only": 0.2733605849501986,
+      "catch_leader": 0.6717715470090391,
+      "throw_leader": 0.7371754274857505
+    }
+  ],
+  "no_timeouts": [
+    {
+      "clock": "1-10",
+      "side": "Pull",
+      "lineups": 609,
+      "any_crossover": 0.7881773399014779,
+      "role_from_early_points_only": 0.8045977011494253,
+      "catch_leader": 0.555008210180624,
+      "throw_leader": 0.24302134646962234
+    },
+    {
+      "clock": "1-10",
+      "side": "Receive",
+      "lineups": 609,
+      "any_crossover": 0.7454844006568144,
+      "role_from_early_points_only": 0.7553366174055829,
+      "catch_leader": 0.6929392446633826,
+      "throw_leader": 0.7635467980295566
+    },
+    {
+      "clock": "61+",
+      "side": "Pull",
+      "lineups": 20853,
+      "any_crossover": 0.32848990552918045,
+      "role_from_early_points_only": 0.34503428763247496,
+      "catch_leader": 0.13782189613005322,
+      "throw_leader": 0.08248213686280152
+    },
+    {
+      "clock": "61+",
+      "side": "Receive",
+      "lineups": 20853,
+      "any_crossover": 0.2629837433462811,
+      "role_from_early_points_only": 0.2778497098738791,
+      "catch_leader": 0.6695919052414521,
+      "throw_leader": 0.7358173883853643
+    }
+  ],
+  "notes": [
+    "Tied regulation and first-overtime points are excluded from sudden death. Two of the 17 double overtimes were playoff games.",
+    "The throws export has one extra apparent Q6 in LA at Oakland on 2023-07-15. A repeated end-of-third-quarter marker accounts for it. Neither side started a point after OT1.",
+    "One opening lineup had an actor conflict only after a later timeout. All 34 opening sevens agree with the first throw.",
+    "Two Oakland games in May 2025 differ between the event logs and the throws export. The event logs determine huck leaders. Switching sources changes 44 presence flags across both metrics, none in the final 10 seconds.",
+    "One early first-possession throw lacks valid field coordinates and contributes no detected huck.",
+    "2026-07-18-PIT-CHI is a 0-0 schedule entry without throws or events. The throws export covers the 11 playoff games in 2026 without local event logs and none includes a sixth period."
+  ]
+}

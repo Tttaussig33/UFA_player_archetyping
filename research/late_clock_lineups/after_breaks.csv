@@ -1,0 +1,409 @@
+seasons,filter,team,replacements,opportunities,starts,fraction,games,holds,hold_rate,four_or_more_D,D_per_seven
+2021-26,"Linked, no timeout",League,0,3974,538,0.13537997,353,379,0.704460967,2,0.232342007
+2021-26,"Linked, no timeout",League,1-3,3974,1270,0.319577252,562,934,0.735433071,6,0.588976378
+2021-26,"Linked, no timeout",League,4-6,3974,872,0.219426271,459,589,0.675458716,246,2.48853211
+2021-26,"Linked, no timeout",League,7,3974,1294,0.325616507,514,823,0.636012365,633,3.3137558
+2021-26,"Linked, no timeout",Atlanta Hustle,0,107,7,0.0654205607,5,5,0.714285714,0,0
+2021-26,"Linked, no timeout",Atlanta Hustle,1-3,107,58,0.542056075,37,48,0.827586207,0,0.775862069
+2021-26,"Linked, no timeout",Atlanta Hustle,4-6,107,42,0.392523364,27,35,0.833333333,0,2.02380952
+2021-26,"Linked, no timeout",Atlanta Hustle,7,107,0,0,0,0,,0,
+2021-26,"Linked, no timeout",Austin Sol,0,160,10,0.0625,6,6,0.6,0,0.1
+2021-26,"Linked, no timeout",Austin Sol,1-3,160,48,0.3,30,39,0.8125,0,1.5625
+2021-26,"Linked, no timeout",Austin Sol,4-6,160,75,0.46875,43,58,0.773333333,24,2.8
+2021-26,"Linked, no timeout",Austin Sol,7,160,27,0.16875,18,19,0.703703704,13,3.81481481
+2021-26,"Linked, no timeout",Boston Glory,0,132,23,0.174242424,19,19,0.826086957,0,0.130434783
+2021-26,"Linked, no timeout",Boston Glory,1-3,132,73,0.553030303,45,55,0.753424658,0,0.424657534
+2021-26,"Linked, no timeout",Boston Glory,4-6,132,24,0.181818182,15,18,0.75,10,2.95833333
+2021-26,"Linked, no timeout",Boston Glory,7,132,12,0.0909090909,10,8,0.666666667,11,4.75
+2021-26,"Linked, no timeout",Carolina Flyers,0,108,18,0.166666667,17,14,0.777777778,0,0
+2021-26,"Linked, no timeout",Carolina Flyers,1-3,108,53,0.490740741,36,41,0.773584906,1,0.849056604
+2021-26,"Linked, no timeout",Carolina Flyers,4-6,108,19,0.175925926,12,13,0.684210526,12,3.94736842
+2021-26,"Linked, no timeout",Carolina Flyers,7,108,18,0.166666667,14,11,0.611111111,15,4.16666667
+2021-26,"Linked, no timeout",Chicago Union,0,152,38,0.25,29,31,0.815789474,0,0.0789473684
+2021-26,"Linked, no timeout",Chicago Union,1-3,152,42,0.276315789,26,32,0.761904762,0,0.214285714
+2021-26,"Linked, no timeout",Chicago Union,4-6,152,25,0.164473684,19,16,0.64,12,3.44
+2021-26,"Linked, no timeout",Chicago Union,7,152,47,0.309210526,29,30,0.638297872,30,4.55319149
+2021-26,"Linked, no timeout",Colorado Apex,0,140,57,0.407142857,38,42,0.736842105,0,0.403508772
+2021-26,"Linked, no timeout",Colorado Apex,1-3,140,14,0.1,12,11,0.785714286,0,1.21428571
+2021-26,"Linked, no timeout",Colorado Apex,4-6,140,38,0.271428571,20,25,0.657894737,1,1.63157895
+2021-26,"Linked, no timeout",Colorado Apex,7,140,31,0.221428571,14,14,0.451612903,5,2.4516129
+2021-26,"Linked, no timeout",DC Breeze,0,137,5,0.0364963504,5,5,1,0,0.2
+2021-26,"Linked, no timeout",DC Breeze,1-3,137,115,0.839416058,55,96,0.834782609,0,0.286956522
+2021-26,"Linked, no timeout",DC Breeze,4-6,137,16,0.116788321,11,13,0.8125,2,2.625
+2021-26,"Linked, no timeout",DC Breeze,7,137,1,0.00729927007,1,1,1,1,5
+2021-26,"Linked, no timeout",Dallas Legion,0,170,8,0.0470588235,8,6,0.75,0,0
+2021-26,"Linked, no timeout",Dallas Legion,1-3,170,34,0.2,20,23,0.676470588,0,0.470588235
+2021-26,"Linked, no timeout",Dallas Legion,4-6,170,53,0.311764706,31,37,0.698113208,6,2.0754717
+2021-26,"Linked, no timeout",Dallas Legion,7,170,75,0.441176471,28,49,0.653333333,18,2.34666667
+2021-26,"Linked, no timeout",Detroit Mechanix,0,235,55,0.234042553,29,25,0.454545455,1,0.181818182
+2021-26,"Linked, no timeout",Detroit Mechanix,1-3,235,85,0.361702128,36,50,0.588235294,1,0.2
+2021-26,"Linked, no timeout",Detroit Mechanix,4-6,235,28,0.119148936,12,14,0.5,2,0.5
+2021-26,"Linked, no timeout",Detroit Mechanix,7,235,67,0.285106383,27,32,0.47761194,32,2.56716418
+2021-26,"Linked, no timeout",Houston Havoc,0,133,2,0.015037594,2,1,0.5,0,0
+2021-26,"Linked, no timeout",Houston Havoc,1-3,133,2,0.015037594,2,2,1,0,0
+2021-26,"Linked, no timeout",Houston Havoc,4-6,133,25,0.187969925,15,12,0.48,1,0.56
+2021-26,"Linked, no timeout",Houston Havoc,7,133,104,0.781954887,39,66,0.634615385,2,0.778846154
+2021-26,"Linked, no timeout",Indianapolis AlleyCats,0,178,32,0.179775281,20,21,0.65625,0,0.375
+2021-26,"Linked, no timeout",Indianapolis AlleyCats,1-3,178,38,0.213483146,23,26,0.684210526,0,0.684210526
+2021-26,"Linked, no timeout",Indianapolis AlleyCats,4-6,178,49,0.275280899,30,31,0.632653061,22,2.85714286
+2021-26,"Linked, no timeout",Indianapolis AlleyCats,7,178,59,0.331460674,26,35,0.593220339,12,2.11864407
+2021-26,"Linked, no timeout",LA Aviators,0,153,18,0.117647059,16,14,0.777777778,0,0.277777778
+2021-26,"Linked, no timeout",LA Aviators,1-3,153,63,0.411764706,36,41,0.650793651,1,0.873015873
+2021-26,"Linked, no timeout",LA Aviators,4-6,153,31,0.202614379,18,21,0.677419355,13,3.35483871
+2021-26,"Linked, no timeout",LA Aviators,7,153,41,0.267973856,24,21,0.512195122,34,4.36585366
+2021-26,"Linked, no timeout",Madison Radicals,0,160,3,0.01875,3,1,0.333333333,0,0
+2021-26,"Linked, no timeout",Madison Radicals,1-3,160,1,0.00625,1,1,1,0,0
+2021-26,"Linked, no timeout",Madison Radicals,4-6,160,11,0.06875,9,5,0.454545455,10,4.72727273
+2021-26,"Linked, no timeout",Madison Radicals,7,160,145,0.90625,63,110,0.75862069,108,4.63448276
+2021-26,"Linked, no timeout",Minnesota Wind Chill,0,122,0,0,0,0,,0,
+2021-26,"Linked, no timeout",Minnesota Wind Chill,1-3,122,7,0.0573770492,7,4,0.571428571,0,0.428571429
+2021-26,"Linked, no timeout",Minnesota Wind Chill,4-6,122,14,0.114754098,14,12,0.857142857,9,3.85714286
+2021-26,"Linked, no timeout",Minnesota Wind Chill,7,122,101,0.827868852,53,75,0.742574257,66,3.98019802
+2021-26,"Linked, no timeout",Montreal Royal,0,163,32,0.196319018,25,20,0.625,0,0.375
+2021-26,"Linked, no timeout",Montreal Royal,1-3,163,55,0.337423313,35,40,0.727272727,0,0.6
+2021-26,"Linked, no timeout",Montreal Royal,4-6,163,25,0.153374233,19,16,0.64,11,2.8
+2021-26,"Linked, no timeout",Montreal Royal,7,163,51,0.312883436,33,31,0.607843137,35,4.11764706
+2021-26,"Linked, no timeout",New York Empire,0,113,38,0.336283186,25,35,0.921052632,0,0.0263157895
+2021-26,"Linked, no timeout",New York Empire,1-3,113,56,0.495575221,33,47,0.839285714,0,0.517857143
+2021-26,"Linked, no timeout",New York Empire,4-6,113,7,0.0619469027,6,6,0.857142857,5,4.14285714
+2021-26,"Linked, no timeout",New York Empire,7,113,12,0.10619469,8,9,0.75,12,5.41666667
+2021-26,"Linked, no timeout",Oakland Spiders,0,129,9,0.0697674419,7,4,0.444444444,0,0.111111111
+2021-26,"Linked, no timeout",Oakland Spiders,1-3,129,21,0.162790698,12,18,0.857142857,0,0.619047619
+2021-26,"Linked, no timeout",Oakland Spiders,4-6,129,59,0.457364341,37,43,0.728813559,37,4.18644068
+2021-26,"Linked, no timeout",Oakland Spiders,7,129,40,0.310077519,23,29,0.725,33,5.4
+2021-26,"Linked, no timeout",Oregon Steel,0,227,20,0.0881057269,15,16,0.8,0,0.2
+2021-26,"Linked, no timeout",Oregon Steel,1-3,227,130,0.572687225,49,87,0.669230769,1,0.6
+2021-26,"Linked, no timeout",Oregon Steel,4-6,227,32,0.140969163,19,12,0.375,3,1.96875
+2021-26,"Linked, no timeout",Oregon Steel,7,227,45,0.198237885,22,34,0.755555556,27,3.73333333
+2021-26,"Linked, no timeout",Ottawa Outlaws,0,55,2,0.0363636364,2,1,0.5,0,0
+2021-26,"Linked, no timeout",Ottawa Outlaws,1-3,55,36,0.654545455,17,27,0.75,0,0.611111111
+2021-26,"Linked, no timeout",Ottawa Outlaws,4-6,55,10,0.181818182,7,7,0.7,3,2.1
+2021-26,"Linked, no timeout",Ottawa Outlaws,7,55,7,0.127272727,3,3,0.428571429,6,4.14285714
+2021-26,"Linked, no timeout",Philadelphia Phoenix,0,191,24,0.12565445,18,12,0.5,0,0.375
+2021-26,"Linked, no timeout",Philadelphia Phoenix,1-3,191,70,0.366492147,35,53,0.757142857,0,0.542857143
+2021-26,"Linked, no timeout",Philadelphia Phoenix,4-6,191,37,0.193717277,26,29,0.783783784,2,1.37837838
+2021-26,"Linked, no timeout",Philadelphia Phoenix,7,191,60,0.314136126,36,37,0.616666667,32,3.7
+2021-26,"Linked, no timeout",Pittsburgh Thunderbirds,0,215,67,0.311627907,44,46,0.686567164,0,0.23880597
+2021-26,"Linked, no timeout",Pittsburgh Thunderbirds,1-3,215,57,0.265116279,37,34,0.596491228,1,0.456140351
+2021-26,"Linked, no timeout",Pittsburgh Thunderbirds,4-6,215,24,0.111627907,17,15,0.625,11,3
+2021-26,"Linked, no timeout",Pittsburgh Thunderbirds,7,215,67,0.311627907,39,45,0.671641791,46,4.17910448
+2021-26,"Linked, no timeout",Salt Lake Shred,0,105,18,0.171428571,13,17,0.944444444,0,0.111111111
+2021-26,"Linked, no timeout",Salt Lake Shred,1-3,105,64,0.60952381,36,51,0.796875,0,0.34375
+2021-26,"Linked, no timeout",Salt Lake Shred,4-6,105,6,0.0571428571,5,4,0.666666667,5,4.66666667
+2021-26,"Linked, no timeout",Salt Lake Shred,7,105,17,0.161904762,10,12,0.705882353,13,4.70588235
+2021-26,"Linked, no timeout",San Diego Growlers,0,147,4,0.0272108844,4,2,0.5,0,0.25
+2021-26,"Linked, no timeout",San Diego Growlers,1-3,147,52,0.353741497,35,44,0.846153846,0,0.961538462
+2021-26,"Linked, no timeout",San Diego Growlers,4-6,147,67,0.455782313,43,45,0.671641791,15,2.56716418
+2021-26,"Linked, no timeout",San Diego Growlers,7,147,24,0.163265306,19,18,0.75,17,4.20833333
+2021-26,"Linked, no timeout",Seattle Cascades,0,175,6,0.0342857143,4,2,0.333333333,0,0.666666667
+2021-26,"Linked, no timeout",Seattle Cascades,1-3,175,50,0.285714286,34,35,0.7,1,1.02
+2021-26,"Linked, no timeout",Seattle Cascades,4-6,175,95,0.542857143,50,66,0.694736842,19,2.18947368
+2021-26,"Linked, no timeout",Seattle Cascades,7,175,24,0.137142857,12,14,0.583333333,12,3.75
+2021-26,"Linked, no timeout",Tampa Bay Cannons,0,87,9,0.103448276,7,7,0.777777778,0,0.444444444
+2021-26,"Linked, no timeout",Tampa Bay Cannons,1-3,87,19,0.218390805,8,11,0.578947368,0,0.421052632
+2021-26,"Linked, no timeout",Tampa Bay Cannons,4-6,87,16,0.183908046,12,11,0.6875,0,0.875
+2021-26,"Linked, no timeout",Tampa Bay Cannons,7,87,43,0.494252874,16,24,0.558139535,1,1.37209302
+2021-26,"Linked, no timeout",Toronto Rush,0,177,29,0.163841808,25,26,0.896551724,1,0.448275862
+2021-26,"Linked, no timeout",Toronto Rush,1-3,177,18,0.101694915,16,13,0.722222222,0,0.333333333
+2021-26,"Linked, no timeout",Toronto Rush,4-6,177,23,0.129943503,18,14,0.608695652,11,2.91304348
+2021-26,"Linked, no timeout",Toronto Rush,7,177,107,0.604519774,49,69,0.644859813,50,3.51401869
+2021-26,"Linked, no timeout",Vegas Bighorns,0,103,4,0.0388349515,4,1,0.25,0,0
+2021-26,"Linked, no timeout",Vegas Bighorns,1-3,103,9,0.0873786408,8,5,0.555555556,0,0
+2021-26,"Linked, no timeout",Vegas Bighorns,4-6,103,21,0.203883495,12,11,0.523809524,0,0.428571429
+2021-26,"Linked, no timeout",Vegas Bighorns,7,103,69,0.669902913,23,27,0.391304348,2,0.797101449
+2021-26,Timeouts included,League,0,5958,628,0.105404498,386,421,0.670382166,3,0.222929936
+2021-26,Timeouts included,League,1-3,5958,1495,0.250923129,598,1043,0.697658863,9,0.606688963
+2021-26,Timeouts included,League,4-6,5958,1280,0.214837194,570,827,0.64609375,305,2.16796875
+2021-26,Timeouts included,League,7,5958,2555,0.42883518,756,1601,0.626614481,781,2.14050881
+2021-26,Timeouts included,Atlanta Hustle,0,180,7,0.0388888889,5,5,0.714285714,0,0
+2021-26,Timeouts included,Atlanta Hustle,1-3,180,72,0.4,40,57,0.791666667,0,0.791666667
+2021-26,Timeouts included,Atlanta Hustle,4-6,180,63,0.35,35,50,0.793650794,0,1.74603175
+2021-26,Timeouts included,Atlanta Hustle,7,180,38,0.211111111,29,25,0.657894737,0,0.210526316
+2021-26,Timeouts included,Austin Sol,0,235,12,0.0510638298,8,6,0.5,0,0.0833333333
+2021-26,Timeouts included,Austin Sol,1-3,235,61,0.259574468,34,44,0.721311475,2,1.67213115
+2021-26,Timeouts included,Austin Sol,4-6,235,106,0.45106383,55,75,0.70754717,28,2.43396226
+2021-26,Timeouts included,Austin Sol,7,235,56,0.238297872,38,38,0.678571429,14,2.07142857
+2021-26,Timeouts included,Boston Glory,0,211,30,0.142180095,25,22,0.733333333,0,0.133333333
+2021-26,Timeouts included,Boston Glory,1-3,211,87,0.412322275,50,61,0.701149425,0,0.436781609
+2021-26,Timeouts included,Boston Glory,4-6,211,30,0.142180095,20,22,0.733333333,11,2.7
+2021-26,Timeouts included,Boston Glory,7,211,64,0.303317536,42,47,0.734375,13,1.203125
+2021-26,Timeouts included,Carolina Flyers,0,166,19,0.114457831,18,15,0.789473684,0,0.0526315789
+2021-26,Timeouts included,Carolina Flyers,1-3,166,64,0.385542169,38,45,0.703125,1,0.796875
+2021-26,Timeouts included,Carolina Flyers,4-6,166,28,0.168674699,18,20,0.714285714,14,3.28571429
+2021-26,Timeouts included,Carolina Flyers,7,166,55,0.331325301,34,36,0.654545455,20,2.03636364
+2021-26,Timeouts included,Chicago Union,0,231,42,0.181818182,30,34,0.80952381,0,0.0714285714
+2021-26,Timeouts included,Chicago Union,1-3,231,51,0.220779221,31,37,0.725490196,0,0.215686275
+2021-26,Timeouts included,Chicago Union,4-6,231,50,0.216450216,36,32,0.64,16,2.28
+2021-26,Timeouts included,Chicago Union,7,231,88,0.380952381,43,56,0.636363636,34,2.88636364
+2021-26,Timeouts included,Colorado Apex,0,209,69,0.330143541,42,48,0.695652174,0,0.347826087
+2021-26,Timeouts included,Colorado Apex,1-3,209,27,0.129186603,19,21,0.777777778,0,1.11111111
+2021-26,Timeouts included,Colorado Apex,4-6,209,62,0.296650718,32,39,0.629032258,3,1.61290323
+2021-26,Timeouts included,Colorado Apex,7,209,51,0.244019139,23,28,0.549019608,5,1.84313725
+2021-26,Timeouts included,DC Breeze,0,212,5,0.0235849057,5,5,1,0,0.2
+2021-26,Timeouts included,DC Breeze,1-3,212,131,0.617924528,58,103,0.786259542,0,0.305343511
+2021-26,Timeouts included,DC Breeze,4-6,212,25,0.117924528,17,19,0.76,2,1.8
+2021-26,Timeouts included,DC Breeze,7,212,51,0.240566038,39,44,0.862745098,1,0.333333333
+2021-26,Timeouts included,Dallas Legion,0,219,8,0.0365296804,8,6,0.75,0,0
+2021-26,Timeouts included,Dallas Legion,1-3,219,38,0.173515982,21,23,0.605263158,0,0.5
+2021-26,Timeouts included,Dallas Legion,4-6,219,65,0.296803653,37,44,0.676923077,6,1.92307692
+2021-26,Timeouts included,Dallas Legion,7,219,108,0.493150685,38,65,0.601851852,19,1.84259259
+2021-26,Timeouts included,Detroit Mechanix,0,320,66,0.20625,31,28,0.424242424,1,0.151515152
+2021-26,Timeouts included,Detroit Mechanix,1-3,320,94,0.29375,38,52,0.553191489,2,0.255319149
+2021-26,Timeouts included,Detroit Mechanix,4-6,320,40,0.125,17,18,0.45,6,0.825
+2021-26,Timeouts included,Detroit Mechanix,7,320,120,0.375,47,52,0.433333333,40,1.83333333
+2021-26,Timeouts included,Houston Havoc,0,208,2,0.00961538462,2,1,0.5,0,0
+2021-26,Timeouts included,Houston Havoc,1-3,208,3,0.0144230769,3,2,0.666666667,0,0
+2021-26,Timeouts included,Houston Havoc,4-6,208,36,0.173076923,19,14,0.388888889,1,0.694444444
+2021-26,Timeouts included,Houston Havoc,7,208,167,0.802884615,42,95,0.568862275,2,0.634730539
+2021-26,Timeouts included,Indianapolis AlleyCats,0,284,39,0.137323944,24,23,0.58974359,0,0.333333333
+2021-26,Timeouts included,Indianapolis AlleyCats,1-3,284,43,0.151408451,25,29,0.674418605,0,0.744186047
+2021-26,Timeouts included,Indianapolis AlleyCats,4-6,284,64,0.225352113,34,41,0.640625,24,2.453125
+2021-26,Timeouts included,Indianapolis AlleyCats,7,284,138,0.485915493,58,87,0.630434783,17,1.31884058
+2021-26,Timeouts included,LA Aviators,0,234,23,0.0982905983,21,18,0.782608696,0,0.304347826
+2021-26,Timeouts included,LA Aviators,1-3,234,72,0.307692308,38,46,0.638888889,1,0.791666667
+2021-26,Timeouts included,LA Aviators,4-6,234,40,0.170940171,22,26,0.65,14,2.725
+2021-26,Timeouts included,LA Aviators,7,234,99,0.423076923,46,59,0.595959596,41,2.38383838
+2021-26,Timeouts included,Madison Radicals,0,238,3,0.012605042,3,1,0.333333333,0,0
+2021-26,Timeouts included,Madison Radicals,1-3,238,1,0.00420168067,1,1,1,0,0
+2021-26,Timeouts included,Madison Radicals,4-6,238,25,0.105042017,19,12,0.48,15,3.2
+2021-26,Timeouts included,Madison Radicals,7,238,209,0.878151261,67,155,0.741626794,128,3.81339713
+2021-26,Timeouts included,Minnesota Wind Chill,0,198,0,0,0,0,,0,
+2021-26,Timeouts included,Minnesota Wind Chill,1-3,198,7,0.0353535354,7,4,0.571428571,0,0.428571429
+2021-26,Timeouts included,Minnesota Wind Chill,4-6,198,21,0.106060606,19,17,0.80952381,11,3.23809524
+2021-26,Timeouts included,Minnesota Wind Chill,7,198,170,0.858585859,66,119,0.7,84,3.02352941
+2021-26,Timeouts included,Montreal Royal,0,247,37,0.149797571,30,21,0.567567568,0,0.351351351
+2021-26,Timeouts included,Montreal Royal,1-3,247,65,0.263157895,37,45,0.692307692,0,0.584615385
+2021-26,Timeouts included,Montreal Royal,4-6,247,38,0.153846154,26,24,0.631578947,11,2.10526316
+2021-26,Timeouts included,Montreal Royal,7,247,107,0.433198381,48,63,0.588785047,44,2.57009346
+2021-26,Timeouts included,New York Empire,0,184,46,0.25,29,41,0.891304348,0,0.0434782609
+2021-26,Timeouts included,New York Empire,1-3,184,64,0.347826087,35,55,0.859375,0,0.515625
+2021-26,Timeouts included,New York Empire,4-6,184,21,0.114130435,17,17,0.80952381,6,1.76190476
+2021-26,Timeouts included,New York Empire,7,184,53,0.288043478,37,37,0.698113208,14,1.62264151
+2021-26,Timeouts included,Oakland Spiders,0,218,13,0.0596330275,11,7,0.538461538,0,0.153846154
+2021-26,Timeouts included,Oakland Spiders,1-3,218,25,0.114678899,14,19,0.76,0,0.72
+2021-26,Timeouts included,Oakland Spiders,4-6,218,82,0.376146789,41,54,0.658536585,51,4.03658537
+2021-26,Timeouts included,Oakland Spiders,7,218,98,0.449541284,49,68,0.693877551,39,2.65306122
+2021-26,Timeouts included,Oregon Steel,0,317,22,0.0694006309,15,16,0.727272727,1,0.363636364
+2021-26,Timeouts included,Oregon Steel,1-3,317,151,0.476340694,51,95,0.629139073,1,0.609271523
+2021-26,Timeouts included,Oregon Steel,4-6,317,57,0.179810726,32,25,0.438596491,4,1.77192982
+2021-26,Timeouts included,Oregon Steel,7,317,87,0.27444795,40,56,0.643678161,38,2.72413793
+2021-26,Timeouts included,Ottawa Outlaws,0,81,2,0.024691358,2,1,0.5,0,0
+2021-26,Timeouts included,Ottawa Outlaws,1-3,81,41,0.50617284,17,30,0.731707317,0,0.609756098
+2021-26,Timeouts included,Ottawa Outlaws,4-6,81,18,0.222222222,11,13,0.722222222,3,1.77777778
+2021-26,Timeouts included,Ottawa Outlaws,7,81,20,0.24691358,12,11,0.55,8,1.85
+2021-26,Timeouts included,Philadelphia Phoenix,0,286,26,0.0909090909,19,12,0.461538462,0,0.346153846
+2021-26,Timeouts included,Philadelphia Phoenix,1-3,286,81,0.283216783,37,61,0.75308642,0,0.567901235
+2021-26,Timeouts included,Philadelphia Phoenix,4-6,286,51,0.178321678,29,38,0.745098039,2,1.29411765
+2021-26,Timeouts included,Philadelphia Phoenix,7,286,128,0.447552448,60,81,0.6328125,39,2.265625
+2021-26,Timeouts included,Pittsburgh Thunderbirds,0,318,77,0.242138365,47,52,0.675324675,0,0.207792208
+2021-26,Timeouts included,Pittsburgh Thunderbirds,1-3,318,62,0.194968553,39,36,0.580645161,1,0.435483871
+2021-26,Timeouts included,Pittsburgh Thunderbirds,4-6,318,40,0.125786164,27,24,0.6,15,2.475
+2021-26,Timeouts included,Pittsburgh Thunderbirds,7,318,139,0.437106918,56,82,0.589928058,61,2.75539568
+2021-26,Timeouts included,Salt Lake Shred,0,165,20,0.121212121,14,17,0.85,0,0.1
+2021-26,Timeouts included,Salt Lake Shred,1-3,165,73,0.442424242,39,54,0.739726027,0,0.328767123
+2021-26,Timeouts included,Salt Lake Shred,4-6,165,13,0.0787878788,9,7,0.538461538,7,3
+2021-26,Timeouts included,Salt Lake Shred,7,165,59,0.357575758,34,34,0.576271186,20,2.10169492
+2021-26,Timeouts included,San Diego Growlers,0,228,4,0.0175438596,4,2,0.5,0,0.25
+2021-26,Timeouts included,San Diego Growlers,1-3,228,65,0.285087719,40,50,0.769230769,0,0.923076923
+2021-26,Timeouts included,San Diego Growlers,4-6,228,100,0.438596491,51,66,0.66,19,2.24
+2021-26,Timeouts included,San Diego Growlers,7,228,59,0.25877193,39,45,0.762711864,20,2.03389831
+2021-26,Timeouts included,Seattle Cascades,0,246,6,0.0243902439,4,2,0.333333333,0,0.666666667
+2021-26,Timeouts included,Seattle Cascades,1-3,246,54,0.219512195,37,36,0.666666667,1,1.05555556
+2021-26,Timeouts included,Seattle Cascades,4-6,246,120,0.487804878,55,78,0.65,23,2.10833333
+2021-26,Timeouts included,Seattle Cascades,7,246,66,0.268292683,36,43,0.651515152,17,1.83333333
+2021-26,Timeouts included,Tampa Bay Cannons,0,123,11,0.0894308943,9,7,0.636363636,0,0.363636364
+2021-26,Timeouts included,Tampa Bay Cannons,1-3,123,27,0.219512195,10,15,0.555555556,0,0.37037037
+2021-26,Timeouts included,Tampa Bay Cannons,4-6,123,23,0.18699187,14,14,0.608695652,0,0.739130435
+2021-26,Timeouts included,Tampa Bay Cannons,7,123,62,0.504065041,19,33,0.532258065,2,1.12903226
+2021-26,Timeouts included,Toronto Rush,0,265,35,0.132075472,28,30,0.857142857,1,0.428571429
+2021-26,Timeouts included,Toronto Rush,1-3,265,24,0.0905660377,22,16,0.666666667,0,0.541666667
+2021-26,Timeouts included,Toronto Rush,4-6,265,31,0.116981132,23,20,0.64516129,13,2.67741935
+2021-26,Timeouts included,Toronto Rush,7,265,175,0.660377358,62,111,0.634285714,58,2.65714286
+2021-26,Timeouts included,Vegas Bighorns,0,135,4,0.0296296296,4,1,0.25,0,0
+2021-26,Timeouts included,Vegas Bighorns,1-3,135,12,0.0888888889,9,6,0.5,0,0
+2021-26,Timeouts included,Vegas Bighorns,4-6,135,31,0.22962963,16,18,0.580645161,0,0.516129032
+2021-26,Timeouts included,Vegas Bighorns,7,135,88,0.651851852,24,31,0.352272727,3,0.784090909
+2026,"Linked, no timeout",League,0,639,64,0.100156495,47,39,0.609375,1,0.28125
+2026,"Linked, no timeout",League,1-3,639,144,0.225352113,69,100,0.694444444,0,0.277777778
+2026,"Linked, no timeout",League,4-6,639,165,0.258215962,81,99,0.6,54,2.43030303
+2026,"Linked, no timeout",League,7,639,266,0.41627543,97,165,0.620300752,130,3.35338346
+2026,"Linked, no timeout",Atlanta Hustle,0,18,0,0,0,0,,0,
+2026,"Linked, no timeout",Atlanta Hustle,1-3,18,8,0.444444444,3,6,0.75,0,0.625
+2026,"Linked, no timeout",Atlanta Hustle,4-6,18,10,0.555555556,6,6,0.6,0,1.9
+2026,"Linked, no timeout",Atlanta Hustle,7,18,0,0,0,0,,0,
+2026,"Linked, no timeout",Austin Sol,0,23,2,0.0869565217,2,2,1,0,0
+2026,"Linked, no timeout",Austin Sol,1-3,23,4,0.173913043,4,3,0.75,0,0.75
+2026,"Linked, no timeout",Austin Sol,4-6,23,11,0.47826087,8,10,0.909090909,8,4.27272727
+2026,"Linked, no timeout",Austin Sol,7,23,6,0.260869565,5,4,0.666666667,6,6
+2026,"Linked, no timeout",Boston Glory,0,12,4,0.333333333,3,4,1,0,0
+2026,"Linked, no timeout",Boston Glory,1-3,12,4,0.333333333,3,2,0.5,0,0
+2026,"Linked, no timeout",Boston Glory,4-6,12,0,0,0,0,,0,
+2026,"Linked, no timeout",Boston Glory,7,12,4,0.333333333,3,3,0.75,4,5.25
+2026,"Linked, no timeout",Carolina Flyers,0,23,3,0.130434783,3,3,1,0,0
+2026,"Linked, no timeout",Carolina Flyers,1-3,23,6,0.260869565,4,5,0.833333333,0,0.5
+2026,"Linked, no timeout",Carolina Flyers,4-6,23,11,0.47826087,6,6,0.545454545,7,4.18181818
+2026,"Linked, no timeout",Carolina Flyers,7,23,3,0.130434783,3,2,0.666666667,3,4.33333333
+2026,"Linked, no timeout",Chicago Union,0,41,3,0.0731707317,3,3,1,0,0
+2026,"Linked, no timeout",Chicago Union,1-3,41,15,0.365853659,8,10,0.666666667,0,0.0666666667
+2026,"Linked, no timeout",Chicago Union,4-6,41,4,0.0975609756,3,2,0.5,1,3.25
+2026,"Linked, no timeout",Chicago Union,7,41,19,0.463414634,9,13,0.684210526,3,2.89473684
+2026,"Linked, no timeout",Colorado Apex,0,52,4,0.0769230769,4,1,0.25,0,0
+2026,"Linked, no timeout",Colorado Apex,1-3,52,0,0,0,0,,0,
+2026,"Linked, no timeout",Colorado Apex,4-6,52,26,0.5,11,16,0.615384615,0,1.26923077
+2026,"Linked, no timeout",Colorado Apex,7,52,22,0.423076923,8,7,0.318181818,1,1.81818182
+2026,"Linked, no timeout",DC Breeze,0,33,2,0.0606060606,2,2,1,0,0
+2026,"Linked, no timeout",DC Breeze,1-3,33,30,0.909090909,11,23,0.766666667,0,0.3
+2026,"Linked, no timeout",DC Breeze,4-6,33,1,0.0303030303,1,1,1,0,3
+2026,"Linked, no timeout",DC Breeze,7,33,0,0,0,0,,0,
+2026,"Linked, no timeout",Houston Havoc,0,40,2,0.05,2,1,0.5,0,0
+2026,"Linked, no timeout",Houston Havoc,1-3,40,2,0.05,2,2,1,0,0
+2026,"Linked, no timeout",Houston Havoc,4-6,40,17,0.425,8,6,0.352941176,1,0.764705882
+2026,"Linked, no timeout",Houston Havoc,7,40,19,0.475,7,10,0.526315789,2,1.78947368
+2026,"Linked, no timeout",Indianapolis AlleyCats,0,24,6,0.25,3,4,0.666666667,0,0.666666667
+2026,"Linked, no timeout",Indianapolis AlleyCats,1-3,24,3,0.125,2,2,0.666666667,0,1
+2026,"Linked, no timeout",Indianapolis AlleyCats,4-6,24,9,0.375,6,6,0.666666667,6,4
+2026,"Linked, no timeout",Indianapolis AlleyCats,7,24,6,0.25,3,3,0.5,6,4.83333333
+2026,"Linked, no timeout",Madison Radicals,0,27,1,0.037037037,1,0,0,0,0
+2026,"Linked, no timeout",Madison Radicals,1-3,27,1,0.037037037,1,1,1,0,0
+2026,"Linked, no timeout",Madison Radicals,4-6,27,4,0.148148148,3,1,0.25,4,5
+2026,"Linked, no timeout",Madison Radicals,7,27,21,0.777777778,10,17,0.80952381,21,5.71428571
+2026,"Linked, no timeout",Minnesota Wind Chill,0,17,0,0,0,0,,0,
+2026,"Linked, no timeout",Minnesota Wind Chill,1-3,17,0,0,0,0,,0,
+2026,"Linked, no timeout",Minnesota Wind Chill,4-6,17,2,0.117647059,2,2,1,1,3
+2026,"Linked, no timeout",Minnesota Wind Chill,7,17,15,0.882352941,10,15,1,12,4.33333333
+2026,"Linked, no timeout",Montreal Royal,0,23,4,0.173913043,4,4,1,0,0.5
+2026,"Linked, no timeout",Montreal Royal,1-3,23,4,0.173913043,2,3,0.75,0,0
+2026,"Linked, no timeout",Montreal Royal,4-6,23,5,0.217391304,4,4,0.8,0,1
+2026,"Linked, no timeout",Montreal Royal,7,23,10,0.434782609,7,6,0.6,3,3
+2026,"Linked, no timeout",New York Empire,0,16,1,0.0625,1,1,1,0,0
+2026,"Linked, no timeout",New York Empire,1-3,16,2,0.125,2,2,1,0,0.5
+2026,"Linked, no timeout",New York Empire,4-6,16,4,0.25,3,3,0.75,3,4
+2026,"Linked, no timeout",New York Empire,7,16,9,0.5625,5,7,0.777777778,9,5.44444444
+2026,"Linked, no timeout",Oakland Spiders,0,9,0,0,0,0,,0,
+2026,"Linked, no timeout",Oakland Spiders,1-3,9,0,0,0,0,,0,
+2026,"Linked, no timeout",Oakland Spiders,4-6,9,1,0.111111111,1,1,1,1,5
+2026,"Linked, no timeout",Oakland Spiders,7,9,8,0.888888889,5,6,0.75,8,5.875
+2026,"Linked, no timeout",Oregon Steel,0,45,4,0.0888888889,3,3,0.75,0,0.25
+2026,"Linked, no timeout",Oregon Steel,1-3,45,13,0.288888889,7,8,0.615384615,0,0.307692308
+2026,"Linked, no timeout",Oregon Steel,4-6,45,4,0.0888888889,1,0,0,0,2.5
+2026,"Linked, no timeout",Oregon Steel,7,45,24,0.533333333,8,17,0.708333333,15,3.66666667
+2026,"Linked, no timeout",Philadelphia Phoenix,0,46,10,0.217391304,6,4,0.4,0,0.4
+2026,"Linked, no timeout",Philadelphia Phoenix,1-3,46,7,0.152173913,3,5,0.714285714,0,0.428571429
+2026,"Linked, no timeout",Philadelphia Phoenix,4-6,46,10,0.217391304,5,8,0.8,0,0
+2026,"Linked, no timeout",Philadelphia Phoenix,7,46,19,0.413043478,8,8,0.421052632,8,2.73684211
+2026,"Linked, no timeout",Pittsburgh Thunderbirds,0,51,12,0.235294118,7,3,0.25,0,0.166666667
+2026,"Linked, no timeout",Pittsburgh Thunderbirds,1-3,51,18,0.352941176,9,10,0.555555556,0,0.166666667
+2026,"Linked, no timeout",Pittsburgh Thunderbirds,4-6,51,10,0.196078431,7,4,0.4,2,1.8
+2026,"Linked, no timeout",Pittsburgh Thunderbirds,7,51,11,0.215686275,5,7,0.636363636,4,2.72727273
+2026,"Linked, no timeout",Salt Lake Shred,0,21,1,0.0476190476,1,1,1,0,0
+2026,"Linked, no timeout",Salt Lake Shred,1-3,21,13,0.619047619,7,8,0.615384615,0,0.0769230769
+2026,"Linked, no timeout",Salt Lake Shred,4-6,21,3,0.142857143,2,2,0.666666667,2,4
+2026,"Linked, no timeout",Salt Lake Shred,7,21,4,0.19047619,4,3,0.75,4,6.5
+2026,"Linked, no timeout",San Diego Growlers,0,21,0,0,0,0,,0,
+2026,"Linked, no timeout",San Diego Growlers,1-3,21,5,0.238095238,4,5,1,0,0.8
+2026,"Linked, no timeout",San Diego Growlers,4-6,21,5,0.238095238,4,4,0.8,2,3.4
+2026,"Linked, no timeout",San Diego Growlers,7,21,11,0.523809524,8,7,0.636363636,6,3.90909091
+2026,"Linked, no timeout",Seattle Cascades,0,19,0,0,0,0,,0,
+2026,"Linked, no timeout",Seattle Cascades,1-3,19,3,0.157894737,3,2,0.666666667,0,0
+2026,"Linked, no timeout",Seattle Cascades,4-6,19,14,0.736842105,7,10,0.714285714,13,4.42857143
+2026,"Linked, no timeout",Seattle Cascades,7,19,2,0.105263158,1,1,0.5,0,3
+2026,"Linked, no timeout",Toronto Rush,0,26,2,0.0769230769,2,2,1,1,2.5
+2026,"Linked, no timeout",Toronto Rush,1-3,26,1,0.0384615385,1,1,1,0,0
+2026,"Linked, no timeout",Toronto Rush,4-6,26,4,0.153846154,3,2,0.5,3,4.25
+2026,"Linked, no timeout",Toronto Rush,7,26,19,0.730769231,10,15,0.789473684,14,4.47368421
+2026,"Linked, no timeout",Vegas Bighorns,0,52,3,0.0576923077,3,1,0.333333333,0,0
+2026,"Linked, no timeout",Vegas Bighorns,1-3,52,5,0.0961538462,4,2,0.4,0,0
+2026,"Linked, no timeout",Vegas Bighorns,4-6,52,10,0.192307692,5,5,0.5,0,0.3
+2026,"Linked, no timeout",Vegas Bighorns,7,52,34,0.653846154,11,14,0.411764706,1,0.676470588
+2026,Timeouts included,League,0,946,71,0.0750528541,52,45,0.633802817,1,0.295774648
+2026,Timeouts included,League,1-3,946,165,0.174418605,76,110,0.666666667,0,0.278787879
+2026,Timeouts included,League,4-6,946,229,0.242071882,94,128,0.558951965,64,2.14847162
+2026,Timeouts included,League,7,946,481,0.50845666,120,293,0.609147609,168,2.41787942
+2026,Timeouts included,Atlanta Hustle,0,33,0,0,0,0,,0,
+2026,Timeouts included,Atlanta Hustle,1-3,33,11,0.333333333,4,8,0.727272727,0,0.636363636
+2026,Timeouts included,Atlanta Hustle,4-6,33,15,0.454545455,8,8,0.533333333,0,1.46666667
+2026,Timeouts included,Atlanta Hustle,7,33,7,0.212121212,5,4,0.571428571,0,0.142857143
+2026,Timeouts included,Austin Sol,0,32,2,0.0625,2,2,1,0,0
+2026,Timeouts included,Austin Sol,1-3,32,4,0.125,4,3,0.75,0,0.75
+2026,Timeouts included,Austin Sol,4-6,32,14,0.4375,8,12,0.857142857,9,3.85714286
+2026,Timeouts included,Austin Sol,7,32,12,0.375,10,9,0.75,7,3.58333333
+2026,Timeouts included,Boston Glory,0,24,6,0.25,4,5,0.833333333,0,0.166666667
+2026,Timeouts included,Boston Glory,1-3,24,6,0.25,5,3,0.5,0,0.166666667
+2026,Timeouts included,Boston Glory,4-6,24,0,0,0,0,,0,
+2026,Timeouts included,Boston Glory,7,24,12,0.5,7,8,0.666666667,5,2.16666667
+2026,Timeouts included,Carolina Flyers,0,27,4,0.148148148,4,4,1,0,0.25
+2026,Timeouts included,Carolina Flyers,1-3,27,6,0.222222222,4,5,0.833333333,0,0.5
+2026,Timeouts included,Carolina Flyers,4-6,27,12,0.444444444,7,7,0.583333333,7,4
+2026,Timeouts included,Carolina Flyers,7,27,5,0.185185185,5,4,0.8,3,2.6
+2026,Timeouts included,Chicago Union,0,62,4,0.064516129,4,4,1,0,0
+2026,Timeouts included,Chicago Union,1-3,62,16,0.258064516,8,10,0.625,0,0.0625
+2026,Timeouts included,Chicago Union,4-6,62,8,0.129032258,6,3,0.375,1,1.875
+2026,Timeouts included,Chicago Union,7,62,34,0.548387097,11,23,0.676470588,3,1.94117647
+2026,Timeouts included,Colorado Apex,0,65,4,0.0615384615,4,1,0.25,0,0
+2026,Timeouts included,Colorado Apex,1-3,65,0,0,0,0,,0,
+2026,Timeouts included,Colorado Apex,4-6,65,28,0.430769231,11,17,0.607142857,0,1.25
+2026,Timeouts included,Colorado Apex,7,65,33,0.507692308,9,13,0.393939394,1,1.63636364
+2026,Timeouts included,DC Breeze,0,44,2,0.0454545455,2,2,1,0,0
+2026,Timeouts included,DC Breeze,1-3,44,33,0.75,11,24,0.727272727,0,0.272727273
+2026,Timeouts included,DC Breeze,4-6,44,4,0.0909090909,3,2,0.5,0,1
+2026,Timeouts included,DC Breeze,7,44,5,0.113636364,4,5,1,0,0
+2026,Timeouts included,Houston Havoc,0,57,2,0.0350877193,2,1,0.5,0,0
+2026,Timeouts included,Houston Havoc,1-3,57,3,0.0526315789,3,2,0.666666667,0,0
+2026,Timeouts included,Houston Havoc,4-6,57,23,0.403508772,8,6,0.260869565,1,0.956521739
+2026,Timeouts included,Houston Havoc,7,57,29,0.50877193,9,17,0.586206897,2,1.34482759
+2026,Timeouts included,Indianapolis AlleyCats,0,44,6,0.136363636,3,4,0.666666667,0,0.666666667
+2026,Timeouts included,Indianapolis AlleyCats,1-3,44,6,0.136363636,4,4,0.666666667,0,0.833333333
+2026,Timeouts included,Indianapolis AlleyCats,4-6,44,13,0.295454545,8,10,0.769230769,6,2.84615385
+2026,Timeouts included,Indianapolis AlleyCats,7,44,19,0.431818182,9,11,0.578947368,8,2.10526316
+2026,Timeouts included,Madison Radicals,0,44,1,0.0227272727,1,0,0,0,0
+2026,Timeouts included,Madison Radicals,1-3,44,1,0.0227272727,1,1,1,0,0
+2026,Timeouts included,Madison Radicals,4-6,44,10,0.227272727,6,4,0.4,7,3.5
+2026,Timeouts included,Madison Radicals,7,44,32,0.727272727,12,26,0.8125,26,4.625
+2026,Timeouts included,Minnesota Wind Chill,0,35,0,0,0,0,,0,
+2026,Timeouts included,Minnesota Wind Chill,1-3,35,0,0,0,0,,0,
+2026,Timeouts included,Minnesota Wind Chill,4-6,35,2,0.0571428571,2,2,1,1,3
+2026,Timeouts included,Minnesota Wind Chill,7,35,33,0.942857143,12,28,0.848484848,17,2.78787879
+2026,Timeouts included,Montreal Royal,0,35,4,0.114285714,4,4,1,0,0.5
+2026,Timeouts included,Montreal Royal,1-3,35,4,0.114285714,2,3,0.75,0,0
+2026,Timeouts included,Montreal Royal,4-6,35,7,0.2,5,5,0.714285714,0,0.857142857
+2026,Timeouts included,Montreal Royal,7,35,20,0.571428571,8,9,0.45,3,2
+2026,Timeouts included,New York Empire,0,27,2,0.0740740741,2,2,1,0,0
+2026,Timeouts included,New York Empire,1-3,27,2,0.0740740741,2,2,1,0,0.5
+2026,Timeouts included,New York Empire,4-6,27,5,0.185185185,3,4,0.8,3,3.6
+2026,Timeouts included,New York Empire,7,27,18,0.666666667,10,14,0.777777778,11,3.44444444
+2026,Timeouts included,Oakland Spiders,0,17,0,0,0,0,,0,
+2026,Timeouts included,Oakland Spiders,1-3,17,0,0,0,0,,0,
+2026,Timeouts included,Oakland Spiders,4-6,17,1,0.0588235294,1,1,1,1,5
+2026,Timeouts included,Oakland Spiders,7,17,16,0.941176471,8,12,0.75,9,3.3125
+2026,Timeouts included,Oregon Steel,0,64,4,0.0625,3,3,0.75,0,0.25
+2026,Timeouts included,Oregon Steel,1-3,64,15,0.234375,7,9,0.6,0,0.266666667
+2026,Timeouts included,Oregon Steel,4-6,64,5,0.078125,2,1,0.2,0,2.6
+2026,Timeouts included,Oregon Steel,7,64,40,0.625,11,24,0.6,22,3.1
+2026,Timeouts included,Philadelphia Phoenix,0,63,10,0.158730159,6,4,0.4,0,0.4
+2026,Timeouts included,Philadelphia Phoenix,1-3,63,7,0.111111111,3,5,0.714285714,0,0.428571429
+2026,Timeouts included,Philadelphia Phoenix,4-6,63,14,0.222222222,5,11,0.785714286,0,0
+2026,Timeouts included,Philadelphia Phoenix,7,63,32,0.507936508,9,13,0.40625,10,2.09375
+2026,Timeouts included,Pittsburgh Thunderbirds,0,63,13,0.206349206,7,4,0.307692308,0,0.153846154
+2026,Timeouts included,Pittsburgh Thunderbirds,1-3,63,19,0.301587302,9,11,0.578947368,0,0.157894737
+2026,Timeouts included,Pittsburgh Thunderbirds,4-6,63,14,0.222222222,8,6,0.428571429,2,1.57142857
+2026,Timeouts included,Pittsburgh Thunderbirds,7,63,17,0.26984127,8,8,0.470588235,6,2.29411765
+2026,Timeouts included,Salt Lake Shred,0,38,1,0.0263157895,1,1,1,0,0
+2026,Timeouts included,Salt Lake Shred,1-3,38,15,0.394736842,8,8,0.533333333,0,0.0666666667
+2026,Timeouts included,Salt Lake Shred,4-6,38,4,0.105263158,2,2,0.5,2,3.25
+2026,Timeouts included,Salt Lake Shred,7,38,18,0.473684211,8,11,0.611111111,7,2.55555556
+2026,Timeouts included,San Diego Growlers,0,35,0,0,0,0,,0,
+2026,Timeouts included,San Diego Growlers,1-3,35,5,0.142857143,4,5,1,0,0.8
+2026,Timeouts included,San Diego Growlers,4-6,35,12,0.342857143,6,6,0.5,4,2.66666667
+2026,Timeouts included,San Diego Growlers,7,35,18,0.514285714,10,12,0.666666667,8,3
+2026,Timeouts included,Seattle Cascades,0,31,0,0,0,0,,0,
+2026,Timeouts included,Seattle Cascades,1-3,31,3,0.0967741935,3,2,0.666666667,0,0
+2026,Timeouts included,Seattle Cascades,4-6,31,18,0.580645161,9,11,0.611111111,16,4.27777778
+2026,Timeouts included,Seattle Cascades,7,31,10,0.322580645,6,6,0.6,3,2
+2026,Timeouts included,Toronto Rush,0,40,3,0.075,3,3,1,1,2
+2026,Timeouts included,Toronto Rush,1-3,40,2,0.05,2,2,1,0,0.5
+2026,Timeouts included,Toronto Rush,4-6,40,6,0.15,4,3,0.5,4,3.66666667
+2026,Timeouts included,Toronto Rush,7,40,29,0.725,12,21,0.724137931,15,3.62068966
+2026,Timeouts included,Vegas Bighorns,0,66,3,0.0454545455,3,1,0.333333333,0,0
+2026,Timeouts included,Vegas Bighorns,1-3,66,7,0.106060606,5,3,0.428571429,0,0
+2026,Timeouts included,Vegas Bighorns,4-6,66,14,0.212121212,7,7,0.5,0,0.428571429
+2026,Timeouts included,Vegas Bighorns,7,66,42,0.636363636,12,15,0.357142857,2,0.738095238
