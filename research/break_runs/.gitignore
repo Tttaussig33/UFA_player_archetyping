@@ -1,2 +1,10 @@
 artifacts/
 __pycache__/
+
+# The paper and course submissions are shared separately.
+/paper/
+~$*
+
+# Private call notes and delivery metadata.
+/call_followup.md
+/followup_delivery.json

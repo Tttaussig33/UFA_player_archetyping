@@ -126,7 +126,7 @@ perm = r["permutation_exchangeable_breaks"]
 sim_lines = [f"| {s['shrinkage_pseudo_points']} | {s['mean_null_difference_pp']:+.2f} pp | {s['observed_minus_null_pp']:+.2f} pp | {s['simulation_95_percent_range_pp'][0]:+.2f} to {s['simulation_95_percent_range_pp'][1]:+.2f} pp |" for s in r["state_simulation"]]
 text = f"""# UFA break runs: initial findings
 
-Current research focus, December 6, 2026. This is an exploratory 2026 pilot built from preserved ShownSpace schedule data and UFA point-event logs. The earlier xCP study remains separate.
+This exploratory pilot used the 2026 ShownSpace schedule and UFA point-event logs. The earlier xCP study remains separate.
 
 **Break clustering is visible in the data.** A break followed a break on {pct(base['group_1']['rate'])} of eligible points, compared with {pct(base['group_0']['rate'])} after a hold. The difference is {base['difference_pp']:.1f} percentage points, with a 95% whole-game bootstrap interval of {base['ci95_pp'][0]:.1f}–{base['ci95_pp'][1]:.1f} points. This establishes an observed pattern worth explaining; it does not identify momentum as its cause.
 
@@ -173,7 +173,7 @@ The two halves identify the same harder end in **66 of 127 games**, with a corre
 
 Only **166 post-break pairs across 20 games** meet the conservative requirement of at least 20 resolved possessions in each direction in the other half. The inferred harder-end versus easier-end continuation contrast is {r['direction_proxy']['previous_break_harder_vs_easier']['difference_pp']:+.1f} points, with a wide interval spanning zero. Restricting evaluation to the second half changes its sign. **The pilot has not established the predicted wind effect.** The supporting subset is small and favors games with more possession changes.
 
-No games have independent weather verification yet. Low directional asymmetry is not a verified calm-weather group. Venue orientation plus time-matched wind measurements or video review is needed to test the calm-game comparison in the screenshot.
+The original pilot used turnovers to infer the harder end. The weather follow-up uses independent hourly wind and field orientation for 597 outdoor games. It compares strong wind along the field against calm outdoor conditions. Linking the pulling team to a compass end is the remaining step for an upwind or downwind comparison. [Weather follow-up](wind/README.md)
 
 ### Timeout timing is the main measurement gap
 
@@ -197,7 +197,7 @@ These are simulation ranges, not confidence intervals or calibrated adjusted tes
 
 ## Concrete games for film review
 
-The following runs are supported by both event streams. Scores below are **home–away**. They are candidates for reviewing wind, lineup returns and timeout coding; film and weather have not yet been checked.
+The following runs are supported by both event streams. Scores below are **home–away**. They are candidates for reviewing lineup returns and timeout coding on film. The [weather follow-up](wind/README.md) includes estimates at the starts of all three games.
 
 | Game | Quarter | Team making breaks | Consecutive breaks | Score before → after |
 |---|---:|---|---:|---:|
@@ -232,12 +232,13 @@ Sources: [2026 UFA rules](https://watchufa.com/sites/default/files/UFA%20Rule%20
 """
 focus = HERE / "current_focus.md"
 if focus.exists():
-    text = focus.read_text() + "\n" + text.split("\n", 1)[1]
-(HERE / "README.md").write_text(text)
+    text = focus.read_text().rstrip() + "\n\n## Original pilot, December 6\n" + text.split("\n", 1)[1]
+# The pilot is historical. Keep the main study guide intact on reruns.
+(HERE / "early_findings.md").write_text(text)
 verification = {"validated_pairs_against_both_raw_streams": len(pairs), "unique_matched_points": len(points),
                 "post_break_numerator": int(post["break"].sum()), "post_break_denominator": len(post),
                 "observed_runs_at_least_three": len(runs), "unit_tests": "6 passed; see test_analysis.py",
                 "video_weather_validation": "not performed", "live_multiseason_analysis": "coverage inspection only"}
 (HERE / "verification.json").write_text(json.dumps(verification, indent=2) + "\n")
 print(json.dumps(verification, indent=2))
-print("Saved README.md, break_run_pilot.png, review_examples.json")
+print("Saved early_findings.md, break_run_pilot.png, review_examples.json")

@@ -1,8 +1,10 @@
-# UFA break runs and substitution decisions
+# Early studies of UFA break runs
 
-Updated December 7, 2026 after the written research feedback.
+These December 6–7, 2026 analyses predate the exact substitution counts and offensive depth model. See the [current study](../../Break_Runs/README.md) for the results reported in the paper.
 
-The [ongoing Word report](UFA_Break_Run_Followup_Results.docx) covers **821 audited regular-season games from 2021–2026**. Update this same file in place so the link always opens the latest results. The [full Markdown report](followup_findings.md) contains the detailed analysis.
+## Multiseason follow-up, December 7
+
+The [December 7 report](UFA_Break_Run_Followup_Results.docx) covers **821 audited regular-season games from 2021–2026**. The [full Markdown report](followup_findings.md) contains the detailed analysis.
 
 - **250 versus 252 reconciled:** the original rolling timeout filter removes 41 prior successes and admits 43 later opportunities: **250 − 41 + 43 = 252**. Those rows were separate samples, not a nested funnel. The new linked cohort forbids re-entry within a run; 2026 stages are **822/3,053, 237/643, 78/200, and 33/65** through the fourth break. These are explicitly different cohorts.
 - **Significance:** only the first-to-second-break rate increase is significant in 2026 after correcting three comparisons. The same conclusion holds with the original rolling filter and with timeout-affected points included. These tests do not isolate momentum.
