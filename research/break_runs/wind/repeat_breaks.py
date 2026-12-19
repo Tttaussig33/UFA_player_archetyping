@@ -78,7 +78,17 @@ def adjusted_contrast(pairs):
     b, cov, diagnostics = fit_cluster_ols(X, group['break'], group.game)
     if diagnostics['rank'] != X.shape[1]:
         raise ValueError('Strong wind and calm cannot be distinguished after adjustment')
-    return {**coefficient(b, cov, diagnostics, list(X.columns), 'strong'), 'diagnostics': diagnostics}
+    # Compare predictions over the same set of teams and outdoor game conditions.
+    assert 'other_outdoor' in X
+    weights = X.mean().copy()
+    weights['other_outdoor'] = 0.
+    standardized = {}
+    for condition in OUTDOOR:
+        weights['other_outdoor'] = float(condition == 'other')
+        weights['strong'] = float(condition == 'strong')
+        standardized[condition] = 100 * float(weights.to_numpy() @ b)
+    return {**coefficient(b, cov, diagnostics, list(X.columns), 'strong'), 'diagnostics': diagnostics,
+            'standardized_pct':standardized}
 
 
 def summarize_teams(games, eligible):

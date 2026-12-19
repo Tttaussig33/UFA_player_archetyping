@@ -45,7 +45,7 @@ def load_scored():
 
 def rates_by_game(z):
     # One row per game. The denominators for the conditional rates include
-    # every point with an O-line turnover once, even if possession changed again.
+    # every point with an offensive turnover once, even if possession changed again.
     return z.groupby('game').agg(points=('game', 'size'), chances=('opportunity', 'sum'),
                                  breaks=('break', 'sum')).astype(int)
 
@@ -96,10 +96,10 @@ def report():
         print(z.groupby('prior_breaks')['break'].agg(['sum', 'size', 'mean']))
         stage_comparison(z)
         nxt = z[z.prior_breaks == 1]
-        print('Repeat breaks on the first D-line possession and on later possessions')
+        print('Repeat breaks on the defense’s first possession and on later possessions')
         first_pass = nxt.on_first_possession.sum()
         print(first_pass, nxt['break'].sum() - first_pass)
-        print('Repeat breaks by season and whether the receiving team trailed')
+        print('Repeat breaks by season and whether the offense trailed')
         print(nxt.groupby(['season', nxt.score_margin_receiving.lt(0)])['break'].agg(['sum', 'size', 'mean']))
         assert nxt.prior_possessions.notna().all() and (nxt.prior_possessions % 2 == 0).all()
         for key in (nxt.score_margin_receiving.lt(0), nxt.prior_possessions.ge(4)):
@@ -107,7 +107,7 @@ def report():
         known = nxt[nxt.o_substitutions.notna()]
         print('Minnesota lineup counts after one break')
         print(known.loc[known.receiving_team == 'windchill'].groupby('o_substitutions').hold.agg(['sum', 'size']))
-        print(known.assign(full=known.o_substitutions.eq(7)).groupby('prior_point_seconds_band').full.agg(['sum','size','mean']))
+        print(known.assign(full=known.o_substitutions.eq(7)).groupby('prior_total_throws_band').full.agg(['sum','size','mean']))
         print(known[known.o_substitutions.eq(7)].groupby(known.receiving_team.eq('windchill')).hold.agg(['sum','size','mean']))
 
 

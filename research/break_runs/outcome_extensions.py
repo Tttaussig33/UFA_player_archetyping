@@ -96,14 +96,15 @@ def yearly(f):
     return out
 
 
-def lineup_design(z,skill='good',weather=True,grouped=False):
+def lineup_design(z,skill='good',weather=True,grouped=False,*,duration=True):
     keys=GROUPS if grouped else list(map(str,range(8)))
     category=z.sub_group_requested if grouped else z.o_substitutions.astype(int).astype(str)
     num={'sub'+g:category.eq(g).astype(float) for g in keys[1:]}
     if z.prior_breaks.nunique()>1:
         num['two']=z.prior_breaks.eq(2).astype(float)
     num.update(home=z.home,score=z.score_margin_receiving,minutes=(720-z.elapsed)/60,
-               duration=z.prior_point_seconds/60,throws=np.log1p(z.prior_total_throws),
+               **({'duration': z.prior_point_seconds / 60} if duration else {}),
+               throws=np.log1p(z.prior_total_throws),
                possessions=np.log1p(z.prior_possessions),prior_o=z.form_o,prior_d=z.form_d,
                rotation=z.rotation)
     if weather:
@@ -141,8 +142,8 @@ def evaluate(model,z,keys,cat):
     return res
 
 
-def lineup(z,skill='good',weather=True,grouped=False):
-    keys,cat,num,fx=lineup_design(z,skill,weather,grouped)
+def lineup(z,skill='good',weather=True,grouped=False,*,duration=True):
+    keys,cat,num,fx=lineup_design(z,skill,weather,grouped,duration=duration)
     model=fit(z,'hold',num,fx)
     return evaluate(model,z,keys,cat)
 
@@ -161,10 +162,10 @@ def modifiers(z,field='skilled',skill='good',grouped=True):
                                           for q in [x.quantile(.25),x.quantile(.75)]]}
 
 
-def sensitivity(z):
+def sensitivity(z, *, duration=True):
     from scipy.special import expit
     from scipy.optimize import minimize
-    keys,cat,num,fx=lineup_design(z)
+    keys,cat,num,fx=lineup_design(z,duration=duration)
     basic=fit(z,'hold',num,fx)
     x=pd.concat([pd.DataFrame({'intercept':1.,**num},index=z.index),indicators(z,fx)],axis=1)[basic[3]]
     # Marginal probabilities from a logistic model on the identical points.
@@ -187,8 +188,9 @@ def sensitivity(z):
                for i in ('3','5')}
     # Model nonlinear duration and time, clock extremes, same team in each separate season.
     var=dict(num)
-    for q in (.5,1,2):
-        var['d'+str(q)]=(var['duration']-q).clip(lower=0)
+    if duration:
+        for q in (.5,1,2):
+            var['d'+str(q)]=(var['duration']-q).clip(lower=0)
     var['final_minute']=z.elapsed.ge(660).astype(float)
     var['clock_final']=(1-var['minutes']).clip(lower=0)
     var['prior_margin_abs']=abs(var['score'])
@@ -207,7 +209,7 @@ def sensitivity(z):
             'team_games':pairs.groupby(['receiving_team','game']).ngroups,'points':len(pairs),'mean_paired_pp':float(100*paired.mean())}
     folds={}
     for yr in sorted(z.season.unique()):
-        res=lineup(z.loc[z.season!=yr])
+        res=lineup(z.loc[z.season!=yr],duration=duration)
         folds[str(yr)]={'rates':[r['standardized_pct'] for r in res['rates']],
                         'top':max(res['rates'],key=lambda r:r['standardized_pct'])['changes']}
     return dict(logistic_rates=logistic,logistic_grad=float(max(abs(fitted.jac))),

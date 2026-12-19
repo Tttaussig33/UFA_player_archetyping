@@ -73,6 +73,11 @@
       "normal_equation_error": 7.652545264136279e-11,
       "prediction_below_zero": 34,
       "prediction_above_one": 0
+    },
+    "standardized_pct": {
+      "calm": 32.320194344884676,
+      "other": 30.273703789835025,
+      "strong": 37.4883141513885
     }
   },
   "including_timeouts": {
